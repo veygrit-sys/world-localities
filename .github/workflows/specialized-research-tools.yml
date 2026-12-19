@@ -1,0 +1,20 @@
+name: Specialized research tools
+# Reference candidates (not downloaded): Apache Sedona; PMTiles
+# Review licenses, access conditions and versions before data or model acquisition.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install scoped research packages
+        run: |
+          python -m pip install --retries 2 --timeout 30 geoarrow-pyarrow pystac
+          python -m pip check
+          python -m pip freeze
