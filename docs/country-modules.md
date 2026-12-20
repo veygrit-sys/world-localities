@@ -37,6 +37,20 @@ python -m localities country restore --country JP --output /tmp/JP-country-resto
 
 従来の `python scripts/country_modules.py validate` は保存パスの整合検査として維持します。国別一覧の同期は `python scripts/render_country_index.py --check` で確認できます。
 
+## World-Profiles との照合
+
+`profile-refs` は国別原典、住所書式、郵便観測の3台帳をオフラインで結合し、250収集コードの参照を JSON（`world-localities/profile-refs/v1`）で標準出力に返します。外部ファイルは任意です。
+
+```bash
+python -m localities profile-refs
+python -m localities profile-refs --world-profiles /tmp/world-profiles.json
+python -m unittest discover -s tests -p test_world_profiles.py
+```
+
+`world-profiles/v1` を渡すとコード集合の一致、ISO3の書式・一意性を検査します。`links.localities` があれば `inventory_state`、`address_template_source`、`postal_collection_status`、`distinct_codes` を照合します。不一致、住所書式の循環参照、台帳の国選択の不一致は終了コード2になります。
+
+例えば AX は FI の基本書式を参照します。AX 固有の補正と原典の選択条件はそのまま残ります。`pending_source` や観測数0から郵便番号制度の有無は判断できません。配達可否は判定せず、原典の検査は引き続き `country verify` で実行します。
+
 ## 更新と品質の管理
 
 1. `inspect` で保存済みの版・不足・次の作業を確認する。
