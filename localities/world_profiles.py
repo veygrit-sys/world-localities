@@ -106,7 +106,14 @@ def export_references(root=ROOT, world_profiles=None):
         raise ValueError("unsupported address or postal schema")
     countries = _index(modules["countries"], "code")
     records = _index(postal["countries"], "country_code")
-    if (len(countries) != 250 or countries.keys() != records.keys()
+    # A newly registered code is eligible only when included in the country inventory.
+    inventory = root / "countries/catalog.json"
+    if inventory.is_file():
+        if countries.keys() != _index(_read(inventory)["countries"], "code").keys():
+            raise ValueError("country module scope differs from inventory")
+    elif len(countries) != 250:
+        raise ValueError("unexpected standalone country scope")
+    if (not countries or countries.keys() != records.keys()
             or not countries.keys() <= set(addresses["country_codes"])):
         raise ValueError("inconsistent country scope")
     if sum(r["distinct_codes"] for r in records.values()) != postal["summary"]["country_code_pairs"]:
@@ -119,8 +126,10 @@ def export_references(root=ROOT, world_profiles=None):
         source = _template_source(code, addresses["profiles"])
         record = records[code]
         count, rows = record["distinct_codes"], record["source_rows"]
+        lookup = record["lookup_source_rows"]
         status = record["collection_status"]
         if (type(count) is not int or type(rows) is not int or not 0 <= count <= rows
+                or type(lookup) is not int or not 0 <= lookup <= rows
                 or status not in {"stored_source_observations", "pending_source"}
                 or (status == "pending_source") != (rows == 0)):
             raise ValueError(f"inconsistent postal observations for {code}")
@@ -131,6 +140,8 @@ def export_references(root=ROOT, world_profiles=None):
             "address_template_inherited": source != code,
             "postal_collection_status": status,
             "distinct_codes": count,
+            "source_rows": rows,
+            "lookup_source_rows": lookup,
             "postal_system_status": record["postal_system_status"],
             "national_completeness_verified": record["national_completeness_verified"],
         }
@@ -142,6 +153,7 @@ def export_references(root=ROOT, world_profiles=None):
         "postal_snapshot": postal["snapshot_label"],
         "summary": {
             "countries": len(refs),
+            "with_lookup_rows": sum(r["lookup_source_rows"] > 0 for r in refs.values()),
             "inventory": dict(Counter(r["inventory_state"] for r in refs.values())),
             "template_direct": sum(not r["address_template_inherited"] for r in refs.values()),
             "template_inherited": sum(r["address_template_inherited"] for r in refs.values()),
