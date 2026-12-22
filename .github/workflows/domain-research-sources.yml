@@ -1,4 +1,5 @@
 name: Domain research upstream acquisition check
+# Generated from geo-upstreams.json. Local copy, no cross-repository credentials.
 on:
   workflow_dispatch:
 permissions:
@@ -11,25 +12,7 @@ jobs:
       - name: Check upstream HEAD availability
         run: |
           failed=0
-          git ls-remote --exit-code https://github.com/openvenues/libpostal.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/GRAAL-Research/deepparse.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/openaddresses/openaddresses.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/mirumee/google-i18n-address.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/OpenCageData/address-formatting.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/pelias/pelias.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/osm-search/Nominatim.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/komoot/photon.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/whosonfirst/whosonfirst-data.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/uber/h3.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/google/s2geometry.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/sahrk/DGGRID.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/OSGeo/PROJ.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/OSGeo/gdal.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/libgeos/geos.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/postgis/postgis.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/geographiclib/geographiclib.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/gboeing/osmnx.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/apache/sedona.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/opengeospatial/geoparquet.git HEAD || failed=1
-          git ls-remote --exit-code https://github.com/felt/tippecanoe.git HEAD || failed=1
+          for project in openvenues/libpostal GRAAL-Research/deepparse openaddresses/openaddresses mirumee/google-i18n-address OpenCageData/address-formatting pelias/pelias osm-search/Nominatim komoot/photon whosonfirst/whosonfirst-data uber/h3 google/s2geometry sahrk/DGGRID OSGeo/PROJ OSGeo/gdal libgeos/geos postgis/postgis geographiclib/geographiclib gboeing/osmnx apache/sedona opengeospatial/geoparquet felt/tippecanoe; do
+            git ls-remote --exit-code "https://github.com/$project.git" HEAD || failed=1
+          done
           exit "$failed"
