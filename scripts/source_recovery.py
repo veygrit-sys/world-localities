@@ -4,12 +4,18 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import errno
 import hashlib
+from http.client import HTTPException, IncompleteRead, RemoteDisconnected
 import json
 import lzma
 from pathlib import Path
+import socket
 import sys
 import tempfile
+import time
+from urllib.error import HTTPError, URLError
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -94,6 +100,77 @@ def verify_saved_snapshots(root=ROOT):
     return results
 
 
+# Limit each source to three attempts. Never start the whole collection over.
+RETRY_DELAYS = (2, 5)
+MAX_RETRY_WAIT = 30
+NETWORK_ERRORS = {
+    errno.ENETUNREACH, errno.EHOSTUNREACH, errno.ENETDOWN, errno.ECONNRESET,
+    errno.ECONNABORTED, errno.ECONNREFUSED, errno.ETIMEDOUT, errno.EPIPE,
+}
+
+
+def _failure(error):
+    """Classify transport failures narrowly. Validation and local I/O are terminal."""
+    if isinstance(error, HTTPError):
+        return "http", error.code in {408, 429, 500, 502, 503, 504}
+    cause = error.reason if isinstance(error, URLError) else error
+    if isinstance(cause, socket.gaierror):
+        return "dns", cause.errno == socket.EAI_AGAIN
+    if (isinstance(cause, (TimeoutError, RemoteDisconnected, IncompleteRead))
+            or isinstance(cause, OSError) and cause.errno in NETWORK_ERRORS):
+        return "transfer", True
+    if isinstance(error, (URLError, HTTPException)):
+        return "transfer", False
+    if isinstance(error, ValueError):
+        return "validation", False
+    return "local_io", False
+
+
+def _delay(error, attempt):
+    if attempt >= len(RETRY_DELAYS):
+        return None
+    delay = RETRY_DELAYS[attempt]
+    if isinstance(error, HTTPError) and error.headers:
+        value = error.headers.get("Retry-After")
+        if value is not None:
+            # Respect provider throttling. Do not retry early on a long or unreadable hold.
+            try:
+                if value.isdecimal():
+                    wait = int(value)
+                else:
+                    when = parsedate_to_datetime(value)
+                    wait = (when - datetime.now(timezone.utc)).total_seconds()
+            except (ValueError, TypeError, OverflowError):
+                return None
+            if wait > MAX_RETRY_WAIT:
+                return None
+            delay = max(delay, wait)
+    return delay
+
+
+def _acquire(download, source, directory):
+    result = {"source": source, "started_at": datetime.now(timezone.utc).isoformat(),
+              "failures": []}
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        result["attempts"] = attempt + 1
+        try:
+            pin = download(source, directory)
+        except (OSError, HTTPException, ValueError) as error:
+            kind, transient = _failure(error)
+            wait = _delay(error, attempt) if transient else None
+            failure = {"error_type": type(error).__name__, "error": str(error),
+                       "category": kind, "retry_in_seconds": wait}
+            if isinstance(error, HTTPError):
+                failure["http_status"] = error.code
+                error.close()
+            result["failures"].append(failure)
+            if wait is None:
+                return dict(result, status="failed", **failure)
+        else:
+            return dict(result, status="downloaded", pin=pin)
+        time.sleep(wait)
+
+
 def download_europe(collection, directory, report_path):
     """Attempt every selected source; a failed download never counts as intake."""
     from scripts import crown_four_localities as crown, europe_microstates as micro
@@ -109,16 +186,7 @@ def download_europe(collection, directory, report_path):
     report_path.parent.mkdir(parents=True, exist_ok=True)
     results = []
     for source in sources:
-        started = datetime.now(timezone.utc).isoformat()
-        try:
-            pin = module.download(source, directory)
-        except (OSError, ValueError) as error:
-            results.append({"source": source, "started_at": started,
-                            "status": "failed", "error_type": type(error).__name__,
-                            "error": str(error)})
-        else:
-            results.append({"source": source, "started_at": started,
-                            "status": "downloaded", "pin": pin})
+        results.append(_acquire(module.download, source, directory))
         # Persist progress even if a later source or the runner fails.
         report = {"schema_version": 1, "collection": collection,
                   "completed": len(results) == len(sources), "results": results,

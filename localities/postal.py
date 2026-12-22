@@ -348,7 +348,10 @@ def iter_postal_records(source: Mapping[str, Any], root: Path = ROOT) -> Iterato
 def build_postal_catalog(root: Path = ROOT) -> dict[str, Any]:
     """Count stored observations for every managed country, without upgrading claims."""
     root = Path(root)
-    manifest = load_sources(root)
+    return _build_catalog(root, load_sources(root))
+
+
+def _build_catalog(root: Path, manifest: dict[str, Any]) -> dict[str, Any]:
     countries = _countries(root)
     codes = {item["code"]: set() for item in countries}
     counts = {item["code"]: Counter() for item in countries}
@@ -465,6 +468,32 @@ def lookup_postcode(country: str, code: str, root: Path = ROOT, limit: int = 20,
         "total": total, "rows": selected, "limit": limit, "offset": offset,
         "has_more": total > offset + len(selected),
         "complete_postcode_verified": False, "deliverability_verified": False,
+    }
+
+
+def verify_postal_sources(source_ids: set[str], root: Path = ROOT) -> dict[str, Any]:
+    """Replay a nonempty selection with the same hash, row and kind checks as a full build."""
+    root = Path(root)
+    manifest = load_sources(root)
+    selected = [s for s in manifest["sources"] if s["id"] in source_ids]
+    if not selected or len(selected) != len(source_ids):
+        raise ValueError("empty or unknown postal source selection")
+    saved = json.loads((root / "postal/catalog.json").read_text(encoding="utf-8"))
+    expected = [s for s in saved["sources"] if s["id"] in source_ids]
+    computed = _build_catalog(root, {**manifest, "sources": selected})
+    if computed["sources"] != expected:
+        raise ValueError("selected postal sources differ from saved replay")
+    # Only compare country-wide distinct counts when all contributors were replayed.
+    complete = [row for row in saved["countries"] if row["source_counts"]
+                and set(row["source_counts"]) <= source_ids]
+    by_code = {row["country_code"]: row for row in computed["countries"]}
+    if any(by_code[row["country_code"]] != row for row in complete):
+        raise ValueError("selected postal country totals differ from saved replay")
+    return {
+        "status": "passed", "source_ids": sorted(source_ids),
+        "source_rows": computed["summary"]["source_rows"],
+        "lookup_source_rows": computed["summary"]["lookup_source_rows"],
+        "all_contributors_replayed": sorted(row["country_code"] for row in complete),
     }
 
 

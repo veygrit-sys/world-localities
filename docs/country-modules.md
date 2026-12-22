@@ -37,6 +37,40 @@ python -m localities country restore --country JP --output /tmp/JP-country-resto
 
 従来の `python scripts/country_modules.py validate` は保存パスの整合検査として維持します。国別一覧の同期は `python scripts/render_country_index.py --check` で確認できます。
 
+## World-Profiles との照合
+
+`profile-refs` は国別原典、住所書式、郵便観測の3台帳をオフラインで結合し、250収集コードの参照を JSON（`world-localities/profile-refs/v1`）で標準出力に返します。外部ファイルは任意です。
+
+```bash
+python -m localities profile-refs
+python -m localities profile-refs --world-profiles /tmp/world-profiles.json
+python -m unittest discover -s tests -p test_world_profiles.py
+```
+
+`world-profiles/v1` を渡すとコード集合の一致、ISO3の書式・一意性を検査します。`links.localities` があれば `inventory_state`、`address_template_source`、`postal_collection_status`、`distinct_codes` を照合します。不一致、住所書式の循環参照、台帳の国選択の不一致は終了コード2になります。
+
+例えば AX は FI の基本書式を参照します。AX 固有の補正と原典の選択条件はそのまま残ります。`pending_source` や観測数0から郵便番号制度の有無は判断できません。配達可否は判定せず、原典の検査は引き続き `country verify` で実行します。
+
+## 変更の影響と選択検査
+
+`update-check` は固定した台帳間で、国別の原典件数と検索対象件数を原典別報告から再計算します。取得は行いません。既定では検査計画を返し、`--verify` を付けると原本を再生します。
+
+```bash
+python -m localities update-check --country FR
+python -m localities update-check --changed-path registries/north-america/admin-seeds.json --verify
+python -m localities update-check --source official-ba-postal-directory-20261118 --verify
+python -m localities update-check --baseline /tmp/previous --world-profiles /tmp/world-profiles.json --verify
+python -m localities update-check --resume retry_source
+python -m localities update-check --all --verify
+python -m unittest discover -s tests -p test_locality_update.py
+```
+
+- `--baseline` は前版の `countries/modules.json`、`addressing/profiles.json`、`postal/catalog.json`、`postal/sources.json` を同じ構成で置いたディレクトリです。住所書式本文、言語別の上書き、郵便原本の版・利用条件・件数を比較し、新旧の利用先を展開します。`lookup_delta` は前版なしの場合は null です。
+- 原本やコードの変更は `--changed-path` でリポジトリ相対パスを列挙します。国の追加、共通コードや判定不能なファイルの変更では全件を検査します。`--country` は地域の検査と書式の継承先、`--source` は郵便原典IDとその利用国を指定します。いずれも反復指定できます。
+- FR は12の継承先、北米の共有行政名ファイルは BM・GL・PM が対象です。郵便原典は同じ原本を一度だけ再生し、ハッシュ、行数、種別を照合します。全寄与原典を再生した地域のみ国別の異なる番号数を照合します。BA の保存済み556行は検索対象0行です。検索対象行があっても、個別番号への一致や配達可否は確定しません。
+- [原典の復旧台帳](plans/source-recovery-20261124.json)のP1は `--resume retry_source`（再取得候補）、`permission_review`（許諾確認）、`extraction_review`（抽出確認）で作業を選べます。取得前に対象の `next_action` を確認し、許諾待ちを自動取得へ回さないでください。
+- `verification.countries` には原典ごとの個別検査結果が残ります。書式のみの国は `unsupported` です。国別検査の失敗は終了コード1、入力・郵便原本・台帳の不一致は2です。選択検査後もリリース前の全原本再生と通常CIは維持します。
+
 ## 更新と品質の管理
 
 1. `inspect` で保存済みの版・不足・次の作業を確認する。

@@ -24,6 +24,17 @@ def main() -> None:
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("layout", help="validate registry paths and duplicate-code rules")
     add_cli(commands)
+    profiles = commands.add_parser("profile-refs", help="export country references for World-Profiles")
+    profiles.add_argument("--world-profiles", metavar="FILE", help="cross-check a local world-profiles/v1 snapshot")
+    update = commands.add_parser("update-check", help="select impacted countries and replay pinned inputs")
+    update.add_argument("--country", action="append", default=[], help="country code (repeatable)")
+    update.add_argument("--source", action="append", default=[], help="postal source ID (repeatable)")
+    update.add_argument("--changed-path", action="append", default=[], help="repository path (repeatable)")
+    update.add_argument("--baseline", help="previous catalogue checkout for automatic change selection")
+    update.add_argument("--resume", choices=("retry_source", "permission_review", "extraction_review"))
+    update.add_argument("--world-profiles", metavar="FILE")
+    update.add_argument("--all", action="store_true", help="replay all countries and postal inputs")
+    update.add_argument("--verify", action="store_true", help="run selected offline verifiers")
     balkan = commands.add_parser("balkan", help="audit and index the 11-country Balkan/Central Europe layer")
     balkan.add_argument("balkan_args", nargs=argparse.REMAINDER)
     microstates = commands.add_parser("microstates", help="audit and build six sovereign European microstates")
@@ -37,6 +48,28 @@ def main() -> None:
     restore.add_argument("--registry", choices=sorted(roots), required=True)
     restore.add_argument("--country", required=True)
     args = parser.parse_args()
+
+    if args.command == "update-check":
+        from .update_check import update_check
+        try:
+            result = update_check(countries=args.country, sources=args.source, paths=args.changed_path,
+                                  baseline=args.baseline, resume=args.resume, world_profiles=args.world_profiles,
+                                  full=args.all, verify=args.verify)
+        except (ValueError, OSError, KeyError, TypeError) as error:
+            parser.exit(2, str(error) + "\n")
+        print(json.dumps(result, ensure_ascii=False, sort_keys=True, indent=2))
+        if result["status"] == "failed":
+            parser.exit(1)
+        return
+
+    if args.command == "profile-refs":
+        from .world_profiles import export_references
+        try:
+            result = export_references(world_profiles=args.world_profiles)
+        except (ValueError, OSError, KeyError, TypeError) as error:
+            parser.exit(2, str(error) + "\n")
+        print(json.dumps(result, ensure_ascii=False, sort_keys=True, indent=2))
+        return
 
     if args.command == "country":
         try:
