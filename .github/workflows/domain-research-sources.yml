@@ -12,7 +12,7 @@ jobs:
       - name: Check upstream HEAD availability
         run: |
           failed=0
-          for project in openvenues/libpostal GRAAL-Research/deepparse openaddresses/openaddresses mirumee/google-i18n-address OpenCageData/address-formatting pelias/pelias osm-search/Nominatim komoot/photon whosonfirst/whosonfirst-data uber/h3 google/s2geometry sahrk/DGGRID OSGeo/PROJ OSGeo/gdal libgeos/geos postgis/postgis geographiclib/geographiclib gboeing/osmnx apache/sedona opengeospatial/geoparquet felt/tippecanoe; do
+          for project in openvenues/libpostal GRAAL-Research/deepparse openaddresses/openaddresses mirumee/google-i18n-address OpenCageData/address-formatting pelias/pelias osm-search/Nominatim komoot/photon whosonfirst-data/whosonfirst-data uber/h3 google/s2geometry sahrk/DGGRID OSGeo/PROJ OSGeo/gdal libgeos/geos postgis/postgis geographiclib/geographiclib gboeing/osmnx apache/sedona opengeospatial/geoparquet felt/tippecanoe; do
             git ls-remote --exit-code "https://github.com/$project.git" HEAD || failed=1
           done
           exit "$failed"
