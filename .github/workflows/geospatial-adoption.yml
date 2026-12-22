@@ -16,6 +16,6 @@ jobs:
           python-version: '3.11'
       - name: Acquire scoped libraries
         run: |
-          python -m pip install --retries 2 --timeout 30 pyosmium pyogrio pandera
+          python -m pip install --retries 2 --timeout 30 osmium pyogrio pandera
           python -m pip check
           python -m pip freeze
