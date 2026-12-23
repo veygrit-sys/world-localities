@@ -8,3 +8,9 @@
 - Metadata links to geoBoundaries, INEC, and GADM are references only. geoBoundaries is GRID3-derived for NGA ADM1/2. No GADM data redistributed.
 
 Country-level source URLs, dates, checksums, and exact selection criteria are in each metadata.json.
+
+### Democratic Republic of the Congo (CD)
+- OCHA DRC/HDX COD-AB, GRID3/CIESIN, Ministry of Public Health, WHO: tabular health/humanitarian hierarchy, CC BY 3.0 IGO, source URLs in country metadata. No legal civil ADM3/4 inferred.
+- GRID3/CIESIN, Columbia University, Ministry of Public Health, Settlement Names v10.0 / Health Zones v10.0: CC BY 4.0, with the settlement dataset's IPIS-derived exception; three IPIS records excluded. Health Areas v10.0 has mixed-source terms, so only non-reconstructive SHA-256 membership fingerprints are retained from that area source. No original area table or polygon distributed. Source-specific named public locality types only; no vulnerable camp/farm/mine classes or unrelated fields.
+- Référentiel Géographique Commun (RGC) via HDX, historical 2017 point observations, ODbL 1.0; historical civil labels are separately licensed. RGC/GRID3 cross-source candidate table is ODbL 1.0 with GRID3 CC BY 4.0 attribution. Do not treat historic RGC data as current legal boundaries.
+- Ministry of Budget October 2015 geographic nomenclature, and CENI corrected 2024 cartography: factual administrative codes and names only; original documents, voting sites, electoral data and personal details not redistributed. CENI evidence is partial (Masi-Manimba and Yakoma only).

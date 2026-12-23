@@ -15,3 +15,7 @@ python -m localities country verify --country CR
 ```
 
 The original sources are not certified address or delivery registries. A rise in unresolved parent count is explicitly retained, not hidden. New/changed rows, corroboration, and OSM points are separate metrics, not summable as unique addresses. Large HOT files and contradictory OSM identities are recorded in the quality queue rather than accepted blindly. Full street, building, postal routing and authoritative border verification remain separate work.
+
+## DRC (CD) — civil and health namespaces
+
+[DRC source details](countries/CD/README.md): GRID3 v10 settlement names, OCHA COD-AB health / humanitarian hierarchy, RGC 2017 civil label observations, the 2015 Ministry of Budget geographic codes, CENI 2024 Groupement/Quartier observations and conservative cross-source candidates. Current civil ADM4 boundaries and authoritative village assignment are not claimed.

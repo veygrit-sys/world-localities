@@ -38,6 +38,171 @@
       "bytes": 419454,
       "sha256": "0ae0fb5b86e6b04255b03abcf1acbd23fcae275027b4ccbc49ee2a3f5c4a90d6",
       "projection_sha256": "9dcb3542e219cb2465eec3432c5f3895a373fe8ea10f94fc8b8bec4c3167b09d"
+    },
+    "drc-ocha-health-hierarchy.json.gz": {
+      "bytes": 117172,
+      "sha256": "9449eb0f7d3c3847da8a0e8d10bb74c082f37c713e3ce57da4efc0ef63df3f1d",
+      "projection_sha256": "6737bd4c492b2def07b4ce2ed4d66a1f2f7476169c20837ce8100d8014a830fb"
+    },
+    "drc-grid3-zone-evidence.json.gz": {
+      "bytes": 8719,
+      "sha256": "09c386cbac6a429c047fe35aabb1652f1841cf94bc0796719da6872113041fa4",
+      "projection_sha256": "85d4fcda9692ec2f8db6d02df65389c83055fe1f786fe62edfd21c74108c2d38"
+    },
+    "drc-grid3-area-fingerprints.json.gz": {
+      "bytes": 366388,
+      "sha256": "58c1911055ae94016f1b2bf7348a614f45dfc8794f63509d942aa3c40bc92675",
+      "projection_sha256": "4d542870b2b234d58e1f30125f29496a4963c7b6b35ed40a7fec0f03e6e9481a"
+    },
+    "drc-grid3-settlements-01.json.gz": {
+      "bytes": 113125,
+      "sha256": "ff50f14aec7375e9baa99f285424879ddc019588fd7dfe62016f9081fc82f55a",
+      "projection_sha256": "460a3bd1ad9ccbe7f2e9dad202b53f137c060454bd407a8cd252ea4d31f1a01b"
+    },
+    "drc-grid3-settlements-02.json.gz": {
+      "bytes": 237697,
+      "sha256": "9472d1560211326956db8aaf5150a0f4d98ee4c58c64d53a8b05409708584b5d",
+      "projection_sha256": "a1beb0064bc1408232d45f12a2eb2a1249d289f902778df645bfb59fd5e5f364"
+    },
+    "drc-grid3-settlements-03.json.gz": {
+      "bytes": 327862,
+      "sha256": "7c23440c1258d410f786012dd1e7188c1af89e8fef7a99681fa39760fbb80aa5",
+      "projection_sha256": "c7f8c06c2edc15f4a9387a748409eade3d51d9bf217935d05b629fbd6fe18c66"
+    },
+    "drc-grid3-settlements-04.json.gz": {
+      "bytes": 271903,
+      "sha256": "432cb88be1adda1af6a83d6d4fea5f17341da694292b3a21721553b820e4a2a6",
+      "projection_sha256": "369a908892a1ad7f93ea42e07d5c0675c93e0d1467502cd10dabe1f1664b72ac"
+    },
+    "drc-grid3-settlements-05.json.gz": {
+      "bytes": 173735,
+      "sha256": "71ff4c6b6d83f5c822331bf7b7b2967ac32b6034e4f597d88477cf229ec629cd",
+      "projection_sha256": "e6a63fccc7c81550823621e80b4dfde97117cee85a43f0b5576f05d768bc1d04"
+    },
+    "drc-grid3-settlements-06.json.gz": {
+      "bytes": 343435,
+      "sha256": "d64055cef31b9b7896e6b81240fedc06f4400a2b9073a3602d21efcbc043e243",
+      "projection_sha256": "e7d6b57079339314333b180b702e37603378feba5289f861e70d59c3481b0fab"
+    },
+    "drc-grid3-settlements-07.json.gz": {
+      "bytes": 291393,
+      "sha256": "42f08b90f96dfec6cc315bef73be58b4b308a1a0d4208837ffab15827abdb528",
+      "projection_sha256": "31ff1feadec6fe1843a93b6168564dc046cb0697bd175dadaafaeab48e9f1936"
+    },
+    "drc-grid3-settlements-08.json.gz": {
+      "bytes": 352842,
+      "sha256": "acb7fa9c04ddcec1e4852a1bbffbd44ac45e6b3a455ea69de1d7ccf7f8009cfc",
+      "projection_sha256": "24ba9396f8877437ada3604eac0c277fb6507d40fd8013d184d46bbfce5c3ca3"
+    },
+    "drc-grid3-settlements-09.json.gz": {
+      "bytes": 144112,
+      "sha256": "6a4c44ad2ef7fce95c682f716d3b82849507dbbe35fb8eaf34b2790212251337",
+      "projection_sha256": "f6d66b9e8390f2ff85c2e48b99f351ed3bb926dc168489a0472c8264d2a2079f"
+    },
+    "drc-grid3-settlements-10.json.gz": {
+      "bytes": 748728,
+      "sha256": "d4615c579f488f85042c81c5feb0765fd34c456c0fc23c10bb844b1059400ebe",
+      "projection_sha256": "351c94bb5c0d9ea73b4911da0c319476dc6e1fcfc929ff1f5eb2738d8788722a"
+    },
+    "drc-grid3-settlements-11.json.gz": {
+      "bytes": 518534,
+      "sha256": "f91126b51b676f180d661ffc6247f63eb62a53e327594ea1394b5a8000fe2135",
+      "projection_sha256": "7a9ee3c1f613515479369e782620f8eeb3ded3653773ad1797acd7e5220eb355"
+    },
+    "drc-grid3-settlements-12.json.gz": {
+      "bytes": 236780,
+      "sha256": "2fdd362f37e43d50593629e57c13bfa312f317a250f709394ef1861f87d155d2",
+      "projection_sha256": "b58c505d7918309c569f783c1ff3a0de861d17cf77a94a5e82acb6121bd57e72"
+    },
+    "drc-grid3-settlements-13.json.gz": {
+      "bytes": 531011,
+      "sha256": "31961d18525fc21f8f03ab683a96d4c5e20f79a43f4133646ad59f48a00d0bb6",
+      "projection_sha256": "7ae6f0200e4f6c6e7c8c914d38bd8edba8ba05beec3bcea3358adbd60fb2fdd8"
+    },
+    "drc-grid3-settlements-14.json.gz": {
+      "bytes": 220810,
+      "sha256": "f804dfa7c79fcd1c58d20d46e378083a8938053c9d3b5e5243d7ee6a447697b8",
+      "projection_sha256": "d5330edde0f21846ac0532b726bc0cea4b670f1f67040416a7120a272a0fe0de"
+    },
+    "drc-grid3-settlements-15.json.gz": {
+      "bytes": 315506,
+      "sha256": "7d5cfad0700f61e31ae5bf0c4cf5f6d2e8c324cc12b26fcf7d1c85b4cdf19d1d",
+      "projection_sha256": "a43df2323ea3847053262a9272969f54fdc50ac05f839ebaf5f21c247789577f"
+    },
+    "drc-grid3-settlements-16.json.gz": {
+      "bytes": 148209,
+      "sha256": "a7fd9a9c85ab2f46a3e1921c5f157744ef8cea455a1be9d35c291c4152049128",
+      "projection_sha256": "9edb3f0374bfbb78ac7b004c6be8b6e8122562cef4b338be5e6cf02fac8f63db"
+    },
+    "drc-grid3-settlements-17.json.gz": {
+      "bytes": 294400,
+      "sha256": "344b8cdda9088b42fd91d9c8067ec8e81e0ae86b951989685d4c49f7a09b97fd",
+      "projection_sha256": "084f02857dce3b11707c278d8e8cad9898ece7c9e7d39784c8d50d8ec5600122"
+    },
+    "drc-grid3-settlements-18.json.gz": {
+      "bytes": 162547,
+      "sha256": "cc198d1be8ed734e489e1358c7f5ae15404fa377044aad856980501290e5c523",
+      "projection_sha256": "e4eb6ac06d957474ce2ac18b2006bd8244f78bc5e0ef33e52eab656652f980f2"
+    },
+    "drc-grid3-settlements-19.json.gz": {
+      "bytes": 440932,
+      "sha256": "5a8f6f299c6de95b1a8f2561f5e7afb81c17b555021fd720c5ac1a9d2f15c17e",
+      "projection_sha256": "c1aee7ffb9d04ee3ccec8bc39adff66fae7b91d0aa262509eef7f9b9d7de714b"
+    },
+    "drc-grid3-settlements-20.json.gz": {
+      "bytes": 128250,
+      "sha256": "d6f8bb189f45883725c3b62b3a99ff02c69a87b7a1e28ab6ee3beab3b3e9859c",
+      "projection_sha256": "0fd8594d3e44858ce76cd8b5858125601ebc26717ced23ef35c6a2dcb823dc00"
+    },
+    "drc-grid3-settlements-21.json.gz": {
+      "bytes": 173002,
+      "sha256": "d8cadc519c5678ed9e892e374f99f184733520718ac8ae52c7db352f3b7f0977",
+      "projection_sha256": "938666336d8d1e48e258039f76c0829aece8e2601acfbbad8d55cad5349c5381"
+    },
+    "drc-grid3-settlements-22.json.gz": {
+      "bytes": 382285,
+      "sha256": "7966c6f75064129c685564dcec408e4f6f79be990a6e04d6a9579517ceaa13be",
+      "projection_sha256": "4d7a25283319ebd90f52f763a480cdaff4a9260bdb04a39bf0a7d9f60e411fbc"
+    },
+    "drc-grid3-settlements-23.json.gz": {
+      "bytes": 194360,
+      "sha256": "ae976d9d50822714ec3882f264dc99128afda9eb04611a4b74c461666fdbcfc7",
+      "projection_sha256": "43373696ef358a63c42072087fd652ae130ac37bf95ff3a8c53685e607192c98"
+    },
+    "drc-grid3-settlements-24.json.gz": {
+      "bytes": 437276,
+      "sha256": "d56679083e6383759cee2c254c196efebc1983c6fb1f7f1147ab3ca86b0912ea",
+      "projection_sha256": "0d306520efbc5cdc7bd993724b51ce4c810fffdd63bca219b0dc35c7db4dee35"
+    },
+    "drc-grid3-settlements-25.json.gz": {
+      "bytes": 282274,
+      "sha256": "c84332b7bddd493b4c6f5d49aec4f1e915be3b5dc1571c67c064e1d4f175214f",
+      "projection_sha256": "83e297a51f2d55ee3089a208a15a5ae2e465846b1fd3759b6b299c01d71b02da"
+    },
+    "drc-grid3-settlements-26.json.gz": {
+      "bytes": 165755,
+      "sha256": "792c4fdfc54f4bf3e135e0e0f5b0a381bcbe985aebdf4ecce5289f017f44af3e",
+      "projection_sha256": "2ee795eca929ac548fae43ef228b3e958223a097e058d7ad78b3ab149fd79399"
+    },
+    "drc-civil-budget2015.json.gz": {
+      "bytes": 20478,
+      "sha256": "f39d69c1fcb6ae25002b5d99d3e84602108ac094ac8ade1b9ea64e29b4ae6007",
+      "projection_sha256": "7877e502bcb1c1de12b358348d6da608ce81c02d29667e174b41be89259a6eed"
+    },
+    "drc-ceni-groupements2024.json.gz": {
+      "bytes": 1060,
+      "sha256": "cf37f4c3cc0cfa06f81e9b1922b816147ed1239eb5e5a9149d48897ebb5abf93",
+      "projection_sha256": "2d9839b81cd381757f4fab418333c0377a89dfd582bbe9c6ca8038f2b5f64bc9"
+    },
+    "drc-rgc-localites2017.json.gz": {
+      "bytes": 1301859,
+      "sha256": "ee9a579cfb3ce4cbab23943c02b13fa354c626f727aae9807cbce213ad36cc4d",
+      "projection_sha256": "2b88b428d79b824b019983dcddd9529c75adf49ec3c4f91284317e88d44984fa"
+    },
+    "drc-rgc-grid3-candidates.json.gz": {
+      "bytes": 77812,
+      "sha256": "f2b654891ba12ae2c48fece72fe6f34aed129fc0326841c87fbb1e3545da5561",
+      "projection_sha256": "bad7a58cf531f8724f91f151ad183ea4d25a0ae1a0ccd429e9ef31d16d4fa320"
     }
   },
   "national_completeness_verified": false,
@@ -72,6 +237,411 @@
       "unique_name_near_candidates": 4660,
       "ambiguous_candidates": 13,
       "no_name_near_candidate": 11755
+    }
+  },
+  "priority_sources": {
+    "ocha_health_hierarchy": {
+      "package_url": "https://data.humdata.org/dataset/cod-ab-cod",
+      "source": {
+        "url": "https://data.humdata.org/dataset/f42132b9-8cc6-4201-b020-9259c56e8868/resource/426de26f-aeb4-4c32-b578-5b2d9dcedb9b/download/cod_admin_boundaries.xlsx",
+        "bytes": 1786623,
+        "sha256": "4de8c979c7c80b1afc249d7f1ac4cb263f83764b0ceb9b6cb85c728bf3c182f8"
+      },
+      "publisher": "GRID3 (CIESIN, Columbia University) and Ministère de la Santé Publique, Hygiène et Prévention (MSPHP), Democratic Republic of the Congo; modified with WHO; OCHA DRC / HDX",
+      "license": "CC-BY-3.0-IGO",
+      "dataset_date": "[2026-11-26T00:00:00 TO 2026-11-26T23:59:59]",
+      "level_counts": [
+        1,
+        26,
+        165,
+        519,
+        9566
+      ],
+      "metadata_adm2_types": {
+        "Territoire": 145,
+        "Ville": 20
+      },
+      "xlsx_raw_type_all_null": true,
+      "pcode_note": "XLSX P-code uses COD dot namespace; CD+digits is the original source ID. Scope health/humanitarian, not full civil hierarchy. Source valid from 2026-11-26; XLSX updated 2026-12-18. Geometry not downloaded: source ZIP 333502496 bytes."
+    },
+    "grid3_health_zone_reference": {
+      "item_url": "https://www.arcgis.com/home/item.html?id=031644de57aa43e6a66d53c9891dbeb1",
+      "service": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/arcgis/rest/services/GRID3_COD_health_zones_v10_0/FeatureServer",
+      "publisher": "GRID3 / CIESIN, Columbia University / DRC MPSHP",
+      "license_info_sha256": "543591808eeeb814ac1d597e3f66894962b70305a94e3eaf4c6626af58451153",
+      "source_query": "1=1",
+      "license": "CC-BY-4.0",
+      "count": 519,
+      "source_projection_sha256": "c2426782b34e3c4367462654e775acc59f89d4b6679c02cdecab0fc78c52bc59"
+    },
+    "grid3_health_area_reference": {
+      "item_url": "https://www.arcgis.com/home/item.html?id=7877042441da4c1781cc9e0d6c8502cd",
+      "service": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/arcgis/rest/services/GRID3_COD_health_areas_v10_0/FeatureServer",
+      "publisher": "GRID3 / CIESIN, Columbia University / DRC MPSHP",
+      "license_info_sha256": "6045ab3f11d6c844ec1f495eee3095bdf973e49811375618c87702f5f1bd688a",
+      "source_query": "1=1",
+      "license": "CC-BY-4.0 except IPIS-derived records subject to original terms",
+      "count": 9808,
+      "unique_nonempty_uid_fingerprints": 9733,
+      "ambiguous_uid_count": 25,
+      "missing_uid_count": 6,
+      "source_projection_sha256": "085013501ac87f42b0163b9fc431fb8d505d4d5c0dd82fede215f052ebc52631",
+      "scope": "non-reconstructive SHA-256 membership fingerprints only; no health-area source table or geometry redistributed"
+    },
+    "grid3_settlements": {
+      "item_url": "https://www.arcgis.com/home/item.html?id=40854ce3cb21438fb456e2874e835e3e",
+      "service": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/arcgis/rest/services/GRID3_COD_settlement_names_v10_0/FeatureServer",
+      "publisher": "GRID3 / CIESIN, Columbia University / DRC MPSHP",
+      "license_info_sha256": "0299115d3ca4863236d982d10814a7a924aa2d5914e43c02c29e0fac6a67743b",
+      "source_query": "1=1",
+      "license": "CC-BY-4.0 excluding IPIS-derived records",
+      "source_count": 136755,
+      "raw_type_counts": {
+        "Village": 110048,
+        "Campement": 7940,
+        "Quaŕtier": 5151,
+        "Avenue": 6460,
+        "Ferme": 1625,
+        "Bloc": 2916,
+        "Autre": 1385,
+        "Minière": 76,
+        "Îlot": 804,
+        "Hameau": 350
+      },
+      "raw_source_counts": {
+        "CIESIN MSPHP": 22123,
+        "PNLP SANRU": 58461,
+        "ESPK GRID3 CIESIN": 36231,
+        "GRID3 PEV Acasus": 4138,
+        "IOM": 559,
+        "OMS GPEI": 290,
+        "PEV Acasus": 620,
+        "MONUC GNS": 434,
+        "PNLP IMA": 9380,
+        "GRID3 PEV": 2090,
+        "OMS ISS": 109,
+        "ESPK": 160,
+        "DSNIS": 455,
+        "RGC": 196,
+        "ESPK UCLA": 1492,
+        "GRID3": 14,
+        "IPIS": 3
+      },
+      "excluded_counts": {
+        "non_public_or_uncertain_locality_type": 11026,
+        "license_ipis_or_unknown": 3
+      },
+      "verified_counts": {
+        "accepted": 125726,
+        "ocha_province_name_candidate": 125726,
+        "ocha_health_zone_name_candidate": 118021,
+        "ocha_health_area_name_candidate": 115426,
+        "grid3_zone_uid_tuple_verified": 125726,
+        "exact_uid_tuple": 125554,
+        "ambiguous_uid": 140,
+        "missing_uid": 32
+      },
+      "partitions": {
+        "drc-grid3-settlements-01.json.gz": {
+          "province": "Bas-Uele",
+          "count": 1684
+        },
+        "drc-grid3-settlements-02.json.gz": {
+          "province": "Equateur",
+          "count": 3300
+        },
+        "drc-grid3-settlements-03.json.gz": {
+          "province": "Haut-Katanga",
+          "count": 5849
+        },
+        "drc-grid3-settlements-04.json.gz": {
+          "province": "Haut-Lomami",
+          "count": 4049
+        },
+        "drc-grid3-settlements-05.json.gz": {
+          "province": "Haut-Uele",
+          "count": 2452
+        },
+        "drc-grid3-settlements-06.json.gz": {
+          "province": "Ituri",
+          "count": 6455
+        },
+        "drc-grid3-settlements-07.json.gz": {
+          "province": "Kasaï",
+          "count": 5478
+        },
+        "drc-grid3-settlements-08.json.gz": {
+          "province": "Kasaï-Central",
+          "count": 6546
+        },
+        "drc-grid3-settlements-09.json.gz": {
+          "province": "Kasaï-Oriental",
+          "count": 2601
+        },
+        "drc-grid3-settlements-10.json.gz": {
+          "province": "Kinshasa",
+          "count": 10716
+        },
+        "drc-grid3-settlements-11.json.gz": {
+          "province": "Kongo-Central",
+          "count": 9719
+        },
+        "drc-grid3-settlements-12.json.gz": {
+          "province": "Kwango",
+          "count": 3513
+        },
+        "drc-grid3-settlements-13.json.gz": {
+          "province": "Kwilu",
+          "count": 7762
+        },
+        "drc-grid3-settlements-14.json.gz": {
+          "province": "Lomami",
+          "count": 3683
+        },
+        "drc-grid3-settlements-15.json.gz": {
+          "province": "Lualaba",
+          "count": 5647
+        },
+        "drc-grid3-settlements-16.json.gz": {
+          "province": "Mai-Ndombe",
+          "count": 2377
+        },
+        "drc-grid3-settlements-17.json.gz": {
+          "province": "Maniema",
+          "count": 5553
+        },
+        "drc-grid3-settlements-18.json.gz": {
+          "province": "Mongala",
+          "count": 3126
+        },
+        "drc-grid3-settlements-19.json.gz": {
+          "province": "Nord-Kivu",
+          "count": 5591
+        },
+        "drc-grid3-settlements-20.json.gz": {
+          "province": "Nord-Ubangi",
+          "count": 2404
+        },
+        "drc-grid3-settlements-21.json.gz": {
+          "province": "Sankuru",
+          "count": 3159
+        },
+        "drc-grid3-settlements-22.json.gz": {
+          "province": "Sud-Kivu",
+          "count": 5799
+        },
+        "drc-grid3-settlements-23.json.gz": {
+          "province": "Sud-Ubangi",
+          "count": 3338
+        },
+        "drc-grid3-settlements-24.json.gz": {
+          "province": "Tanganyika",
+          "count": 6561
+        },
+        "drc-grid3-settlements-25.json.gz": {
+          "province": "Tshopo",
+          "count": 5505
+        },
+        "drc-grid3-settlements-26.json.gz": {
+          "province": "Tshuapa",
+          "count": 2859
+        }
+      },
+      "source_oid_roster_sha256": "e1825ed50660c864b04176b4f1419f0cb7d70034076f682a3fcbae1667c8f66b",
+      "source_page_sha256": [
+        "0d94939153d7b959fea36a1c9ac5407bc731b5f86a7b9abb9192e6abb0e784bb",
+        "83b756ebb6f804a8b206ebfc883c7c7a216026d35e8768fef33eaf980fe69691",
+        "ba75bac050107eb4546ebdf950709362efecf023988e8e44bd801dbd294a7c50",
+        "6e2206ce944e7a28251d81c597a9368ebb3848db485ba5c896d24dc45d009f77",
+        "0584cde84f25887e50bf605a4dfae4ae6f3f32f360305aa3936af2202eea7914",
+        "ed0b6c88a59f8f93049343378ffa99a19a6641807ed4207f10c9575b3ab1718b",
+        "0fe4bed727f4c7d890ae3cd369fa8152bd69b79563f7aef04dc43ae69c66a4f7",
+        "d216774e67843b5c8f94da8bf5bddf698a796381c46a15a5fa511fda16ec2fb8",
+        "39c2513ab0722d5d5cf4252afed4043ce5322e61696e56f9172bd71e445b8055",
+        "594029b325bfe218b15a3707eef02e9f4a565a60a84aaf9ee6bed415a4afb862",
+        "51b5ac35bf1d1909c355dfd8c74cd3b994c136b5034a1b0abcd6e69805a54290",
+        "3df0d70f1a5548db2cddc2c7c539795b78bc2c5a965db672f60110dbb525dd86",
+        "a685c23588b6279b75f27083f809987f232d1088793c60428e735a6fe8dfddc2",
+        "e997dc55d60e512bee5399805f77ad61bb27561c6815413e68554e2a96f1e1c9",
+        "ace0b8086bcd89f17ffc77210169f7644a514783d4d076dd4dc0096669263d21",
+        "c0665876c744345d3a2cb82228d77babda88f3ffca5375cbd8572ff76b14160a",
+        "1fdbd5bb56aba5a19af9cb6ea63613577deb8b9d7b417ae09cefdd122d1a6a9d",
+        "63c2c2ca361fe075967e09aee1a830ba6abc94231236846cf6ed0367a6981231",
+        "2dd0d3ba51224ca256ebabed525e0cd9eb363f3fd0cebeae747ba284fbd9271c",
+        "7fd8360fd1c74f65fb4113eb9f1de8c230636d028ea24a554e0841a5b2e70447",
+        "8e5d41a40e71149d26288513d635d81e152e97ba313e746c146ad43a02078b98",
+        "5e5ba1b92349251b83bfebffe9b1d7e0bd71e9f85134f993ffde40e8bd7216c9",
+        "3ef1e932acfc2d012d7edb29e3c3e56f5c50957533429640b3426cad2ae985cb",
+        "65a9cdb8e6146d992c005203e8a0c437997359586bac51c6037b8eacfb36919c",
+        "92e757b236106ab61ad7e516fb340b4d9ea5da6d667372fa209b4aa92c6e5730",
+        "dfe6b2a20c0c6e0dbd4701f7a8e941cd396368260e587f448ea84d7a61d88d32",
+        "cddd3820308c01ec67ea8e9baa3ed6c9decbfc9057742f8c2d081bf701d1a119",
+        "e935b8a608740f79b12dee4c6540cd2f62928cf14f0357e89debf32d28a199dd",
+        "30be2ce6f11bccd6dab030ce780a032002c9323ff48eb742b20c117a9fd848f7",
+        "305542fed1431c11a45109b189ce29c621ed1edca303c7136c01047b211561a6",
+        "ddc32b2c8ce0f0b0499e3b7d69ebe4ccadafe41fd7d7384a05bf19323edaea47",
+        "159492a5f4c7de23e383b0d638450ead8bd8fe7acb1ce054fbfb727b5244855b",
+        "c56fd7b8dbb7ba0bae6fb2d128a6f7c75ff409d169e210cba99ca2a3e47c367b",
+        "a8c488a3e31e09fc9e43aeae25b90c5094acf20464259238e4985c4314b1d265",
+        "d1bb3b797ff666bd60c0aa589cc381990c621788a6cb8546ad2304ab96fa4b9d",
+        "ef573d05fb57684edb6cc0ed2935abff289af698931e3231574345ef760da749",
+        "96a3c9c378ac93138bb720c530023cfd24d4d96642d532721f95000882aa39e5",
+        "f71efa99cb4babc68cb49f31c7e16c832b351acd71b170911a85b9ea0addccbb",
+        "ebfc32f961704ff10dcba63ab7e8015d91a79db77249b891e0506a1cd8c84d8e",
+        "0c8e2c7a0ffa6c5d39d8366d8b46aac0ebbc4f6631f656db4828904def9a6619",
+        "01634d66a20044b11e6df6a1e858bb80983323c76e61131c5821a49388922faf",
+        "7e4560f87bd6cad2307ce5d1bd84d59b81df1c4384c48a4b196f9087aeb0d2dc",
+        "b8a898534d015b59e3450799b6526cad739a295a154d4a1a9e2e4d09e8f28364",
+        "795d4c3de76f1570b269fb2d798e2b42dbef2efaba837b3f4769e8aa69768624",
+        "8ddb4186358ae666aecdd4143f1fe423d83760b4259eedee0e05abdad77665b0",
+        "63f88e1d31875bfe4ba96ce297b24497d36bf27c0dfe0467171b3b36a66b7be5",
+        "3b48780d4346b63459048e98092826f20266b9ec3da86d4716166eddbb34d898",
+        "9e85eae868bac4055c2dbfa3900b255a6c9959b826e0490ce2cf1e98404ad1f0",
+        "2d3310b3fed180bdfae04ac59adc7410b6412382ddce4522556c8e724b7621de",
+        "a133f92dcb4d8429e59b6d70a2103cfdd959da7a7bade69d6fa4220097d7fbf4",
+        "d6feb58e39850a35f72e6968c017c8cac9ee1c469e69cd4c4cf670a5f6fd8f07",
+        "4799f02500bb02cb2c2b2498f7808cdc395eb442756be93b3f03a29c6125ce03",
+        "89fa4d016c3b0088ae4d7b7aa8f96bbba0e6c464e0fb4bb9fddd7a6c3d788426",
+        "e0576c3175d3b41f836436c3e3be51e1173b3d2f5caa7ff35570b13c9a1b5a8d",
+        "f1eadd5a41cd1c4d78e79f91aa2158cec062dc3b287fcccf7ba546397aab357e",
+        "cf12a3446e14805ca871fe5c337359b27b1f6234e657ad7cfaec3c8b02126fbd",
+        "2cec5754e08c7e0a7747fa60040db402cd75b365187f6ea511e86d60d23d17a1",
+        "58c6ea806678e6174b5bf93d9638717674e7c489dae9092d0c0e4c5b548e785c",
+        "13a67b0248ecd2ff036dae382e0b59d74b58d49ff20e00aab442a2cf09ff09f3",
+        "f3193aacef1f04ed2f6685ee66b33cf57c32814e2eb75f57042ef8dfeb2a5574",
+        "4e3a417a70af297687e6f756edbdc4cfefe01fd6800bb22ea6c0ba2274d97e49",
+        "d5c58eaae208510955814d048a0ccc337f372ea194d7b53ca122a88fd7032ddd",
+        "f0b76fcdb41abe9711c5887fad0c31f07a26b420f51530b4a2d25f86a7d13485",
+        "4d19782c3f3b63fb5c72a08a9804a06b24ab768a2b3bdfe68a27caa1670eed90",
+        "427f78b643850df342c8eaeaaa636fac5adf82bb7107ccef293349ee2bfdaa2e",
+        "d243541d7a14ea159077a2b6ed7249e1bf318fe54e938da3a61aa19a631e22c6",
+        "4d4e314a69a0884be9be60b0c57a40985a1f3a2b6b6f7b1abc62954628681605",
+        "e885f429347b3a87b74b1a5c091174c60a012560b9d5b89833241d0bdbbf9a2e",
+        "10b7014f299f3934d55c6d5d60d8934a8cb789725a5ca98c3a000312ae500718"
+      ],
+      "scope": "26 provinces; public named village, avenue, quartier, bloc, îlot or hameau observations only; skip ambiguous/camp/farm/mine classes. Source UID is not OCHA P-code. All civil assignments remain unverified."
+    },
+    "civil_budget2015": {
+      "publisher": "Ministère du Budget, République Démocratique du Congo, Edition octobre 2015",
+      "source": {
+        "url": "https://odep-rdc.com/wp-content/uploads/2023/12/nomenclature_budgetaire_rdc.pdf",
+        "bytes": 1374903,
+        "sha256": "656b83a9b5cf8d95cb4efac67769826cbe822d11337366f63e4894400a9ea8aa"
+      },
+      "scope": "Historical fiscal-geographic codes, pages 56–74; factual codes/names only, no original publication redistributed. Not present-day legal boundary inventory. Leading zeros kept; duplicate 131300 and missing 131100, and type/code conflicts 060400/060401 preserved; no corrected code invented.",
+      "count": 1596,
+      "kind_counts": {
+        "chefferie": 242,
+        "territoire": 145,
+        "commune": 576,
+        "province": 26,
+        "capital_reference": 26,
+        "ville": 97,
+        "secteur": 484
+      },
+      "parent_status_counts": {
+        "unique_prefix_parent": 1557,
+        "root": 26,
+        "missing_prefix_parent": 11,
+        "ambiguous_prefix_parent": 2
+      }
+    },
+    "ceni_groupements2024": {
+      "source": {
+        "url": "https://www.ceni.cd/sites/default/files/2024-11/CARTOGRAPHIE_BVD_MASI_YAKOMA_CORRIGEE_28_11_24%20%281%29.pdf",
+        "bytes": 710116,
+        "sha256": "e8c9d05e8184d35f943d6d5bf0cb685d354e6681ff6b3c29755a4ca308ade398"
+      },
+      "publisher": "Commission Électorale Nationale Indépendante; 2024 corrected cartography",
+      "scope": "Only factual administrative name tuples from two territories. No polling locations, site codes, voting records or individual data included. Province labels cross-checked against 2015 budget geography; not complete national register.",
+      "extracted_table_rows": 373,
+      "blank_groupement_rows": 16,
+      "count": 118,
+      "territories": 2
+    },
+    "rgc_localites": {
+      "source": {
+        "url": "https://data.humdata.org/dataset/609a58ef-f2fa-44e2-87f0-6e46dac4d45a/resource/673bb25c-5979-4d3f-91c2-826e318f457f/download/localite.zip",
+        "bytes": 3323162,
+        "sha256": "77448bf0ff28652c2914468e22d664d8f37e2b0540537e651a2359a4ae31c650"
+      },
+      "license": "ODbL-1.0",
+      "publisher": "Référentiel Géographique Commun (RGC) via HDX",
+      "scope": "2017 Localite_p shapefile snapshot; legacy civil labels, codes preserved without current attribution. 2010 Localite layer not combined to avoid overlap. Original World Mercator / WGS84 ellipsoid inverted to geographic degrees; no spatial join. Source rows preserve original record indexes, not canonical IDs.",
+      "source_count": 30272,
+      "excluded_counts": {
+        "name_missing_or_decode_error": 12,
+        "invalid_projected_coordinate_sentinel": 1
+      },
+      "verified_counts": {
+        "accepted": 30259,
+        "province_present": 30259,
+        "territory_present": 28352,
+        "collectivity_present": 25062,
+        "groupement_present": 9778
+      },
+      "coordinate_method": "EPSG:3395 inverse ellipsoid; shape point coordinates, round to 7 decimals",
+      "legacy_code_audit": {
+        "nonempty_unique_code_values": 25978,
+        "duplicate_code_values": 31,
+        "rows_with_duplicate_codes": 114,
+        "missing_or_zero_code_rows": 4198
+      }
+    },
+    "source_gaps": {
+      "civil_hierarchy_reference": "https://unstats.un.org/unsd/ungegn/sessions/2nd_session_2021/documents/GEGN.2_2021_CRP103_4b_attachment_STRUCTURE_TERRITORIALE.pdf",
+      "civil_current_admin4": "No nationally complete licensed civil ADM4 polygon verified. CENI provides sampled factual name tuples, RGC historical source labels. Do not use COD-AB health areas as civil Groupements.",
+      "geoBoundaries": "ADM1 2017 OSM ODbL, ADM2 2019 RGC/OCHA CC BY IGO; ADM3-5 endpoints returned 404; no geometry imported.",
+      "settlement_extent": "GRID3 v4.0 extents separate CC BY-SA reference; not used for named civil assignment",
+      "legal_schema": {
+        "Province": [
+          "Territoire",
+          "Ville"
+        ],
+        "Territoire": [
+          "Secteur",
+          "Chefferie",
+          "Commune rurale"
+        ],
+        "Ville": [
+          "Commune urbaine"
+        ],
+        "Secteur": [
+          "Groupement"
+        ],
+        "Chefferie": [
+          "Groupement"
+        ],
+        "Commune rurale": [
+          "Quartier",
+          "Groupement incorporé"
+        ],
+        "Commune urbaine": [
+          "Quartier",
+          "Groupement incorporé"
+        ],
+        "Groupement": [
+          "Village"
+        ],
+        "Groupement incorporé": [
+          "Village"
+        ],
+        "Quartier": [
+          "Rue"
+        ]
+      }
+    },
+    "rgc_grid3_corroboration": {
+      "license": "ODbL-1.0 (RGC) with GRID3 CC-BY-4.0 attribution",
+      "counts": {
+        "no_near": 120318,
+        "unique_name_province_near": 5378,
+        "unique_with_legacy_territory": 5166,
+        "unique_with_legacy_groupement": 2953,
+        "ambiguous_near": 30,
+        "rgc_ceni_exact_civil_tuple": 611
+      },
+      "scope": "Exact normalized main GRID3 name against RGC main/alternate, same explicit province, geodesic distance <= 2000 metres and unique source row. Historical RGC candidates only, never official assignment. CENI comparison uses exact four-part province/territory/collectivity/groupement label tuple."
     }
   }
 }
