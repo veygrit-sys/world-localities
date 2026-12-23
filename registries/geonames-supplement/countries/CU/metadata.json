@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "country": "CU",
+  "source": "GeoNames",
+  "license": "CC-BY-4.0",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/CU.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:55:59 GMT",
+    "http_status": 200,
+    "bytes": 1172824,
+    "sha256": "37f24100aa363754a472fda394d980dee96356018a0f3fc78532fa47e5f203b5"
+  },
+  "counts": {
+    "raw_rows": 46802,
+    "projected_rows": 16269,
+    "admin_rows": 185,
+    "locality_rows": 16082,
+    "other_admin_rows": 2,
+    "station_references": 0,
+    "address_candidates": 16060,
+    "unresolved_parents": 58,
+    "country_scope_only": 1,
+    "localities_without_adm1": 1,
+    "alternate_country_code_rows": 2
+  },
+  "raw_feature_class_counts": {
+    "A": 187,
+    "H": 4847,
+    "L": 18673,
+    "P": 16082,
+    "R": 41,
+    "S": 3108,
+    "T": 3834,
+    "U": 2,
+    "V": 28
+  },
+  "admin_level_counts": {
+    "1": 16,
+    "2": 167,
+    "3": 2
+  },
+  "parent_relation_counts": {
+    "country_scope_only": 1,
+    "missing_reference": 58,
+    "not_assigned_for_other_feature": 2,
+    "source_admin_code": 16192,
+    "source_country": 16
+  },
+  "projection_sha256": "511b9adacfb8da33bac1e9c9019e7cc03370574bcad2064d1e1b0c3b611b2cd6",
+  "source_modified_min": "1994-01-12",
+  "source_modified_max": "2026-10-27",
+  "known_issues": [
+    {
+      "category": "separate_source_and_delivery",
+      "reason": "旧カリブ海固定版はCU未移行。今回は公開GeoNamesの新規取得であり旧版復元・全国道路や配達の認定ではない。",
+      "next_action": "地方行政機関・郵政原典と照合し、旧固定版を変更せず利用条件を確認。"
+    }
+  ],
+  "current_official_hierarchy_verified": false,
+  "national_completeness_verified": false,
+  "deliverability_verified": false
+}

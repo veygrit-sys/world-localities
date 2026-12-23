@@ -23,7 +23,7 @@ python -m localities country verify --country JP
 | `AL` | Albania | 原典レイヤーあり | [registries/europe/countries/AL](../registries/europe/countries/AL) |
 | `AM` | Armenia | 原典レイヤーあり | [registries/asia/country-archives/AM.zip](../registries/asia/country-archives/AM.zip)、[registries/europe/countries/AM](../registries/europe/countries/AM) |
 | `AO` | Angola | 原典レイヤーあり | [registries/africa/countries/AO](../registries/africa/countries/AO) |
-| `AQ` | Antarctica | 住所形式のみ | 国別inspectで住所形式・未取得を確認 |
+| `AQ` | Antarctica | 限定的な記録 | [registries/geonames-supplement/countries/AQ](../registries/geonames-supplement/countries/AQ) |
 | `AR` | Argentina | 原典レイヤーあり | [registries/south-america/.parts/countries/AR](../registries/south-america/.parts/countries/AR)、[registries/south-america/countries/AR](../registries/south-america/countries/AR) |
 | `AS` | American Samoa | 原典レイヤーあり | [registries/oceania/countries/AS](../registries/oceania/countries/AS) |
 | `AT` | Austria | 原典レイヤーあり | [registries/europe/countries/AT](../registries/europe/countries/AT)、[registries/europe/eurostat-lau/AT](../registries/europe/eurostat-lau/AT) |
@@ -41,7 +41,7 @@ python -m localities country verify --country JP
 | `BI` | Burundi | 原典レイヤーあり | [registries/africa/countries/BI](../registries/africa/countries/BI) |
 | `BJ` | Benin | 原典レイヤーあり | [registries/africa/countries/BJ](../registries/africa/countries/BJ) |
 | `BL` | Saint Barthelemy | 原典レイヤーあり | [registries/caribbean/countries/BL](../registries/caribbean/countries/BL) |
-| `BM` | Bermuda | 限定的な記録 | [registries/north-america/admin-seeds.json](../registries/north-america/admin-seeds.json) |
+| `BM` | Bermuda | 原典レイヤーあり | [registries/north-america/admin-seeds.json](../registries/north-america/admin-seeds.json)、[registries/geonames-supplement/countries/BM](../registries/geonames-supplement/countries/BM) |
 | `BN` | Brunei | 原典レイヤーあり | [registries/asia/country-archives/BN.zip](../registries/asia/country-archives/BN.zip) |
 | `BO` | Bolivia | 原典レイヤーあり | [registries/south-america/.parts/countries/BO](../registries/south-america/.parts/countries/BO)、[registries/south-america/countries/BO](../registries/south-america/countries/BO) |
 | `BQ` | Bonaire, Saint Eustatius and Saba  | 原典レイヤーあり | [registries/caribbean/countries/BQ](../registries/caribbean/countries/BQ) |
@@ -54,7 +54,7 @@ python -m localities country verify --country JP
 | `BZ` | Belize | 原典レイヤーあり | [registries/central-america/countries/BZ](../registries/central-america/countries/BZ)、[registries/central-america/sources/BZ.zip](../registries/central-america/sources/BZ.zip)、[registries/central-america/sources/alternatenames/BZ.json](../registries/central-america/sources/alternatenames/BZ.json)（全参照は台帳） |
 | `CA` | Canada | 原典レイヤーあり | [registries/official/CA](../registries/official/CA)、[registries/official/americas-provenance/registry/countries/CA.json](../registries/official/americas-provenance/registry/countries/CA.json) |
 | `CC` | Cocos Islands | 原典レイヤーあり | [registries/oceania/countries/CC](../registries/oceania/countries/CC) |
-| `CD` | Democratic Republic of the Congo | 住所形式のみ | 国別inspectで住所形式・未取得を確認 |
+| `CD` | Democratic Republic of the Congo | 原典レイヤーあり | [registries/geonames-supplement/countries/CD](../registries/geonames-supplement/countries/CD) |
 | `CF` | Central African Republic | 原典レイヤーあり | [registries/africa/countries/CF](../registries/africa/countries/CF) |
 | `CG` | Republic of the Congo | 原典レイヤーあり | [registries/africa/countries/CG](../registries/africa/countries/CG) |
 | `CH` | Switzerland | 原典レイヤーあり | [registries/europe/countries/CH](../registries/europe/countries/CH)、[registries/europe/eurostat-lau/CH](../registries/europe/eurostat-lau/CH) |
@@ -64,8 +64,8 @@ python -m localities country verify --country JP
 | `CM` | Cameroon | 原典レイヤーあり | [registries/africa/countries/CM](../registries/africa/countries/CM) |
 | `CN` | China | 原典レイヤーあり | [registries/asia/country-archives/CN.zip.part001](../registries/asia/country-archives/CN.zip.part001)、[registries/asia/country-archives/CN.zip.part002](../registries/asia/country-archives/CN.zip.part002)、[registries/asia/country-archives/CN.zip.part003](../registries/asia/country-archives/CN.zip.part003)（全参照は台帳） |
 | `CO` | Colombia | 原典レイヤーあり | [registries/south-america/.parts/countries/CO](../registries/south-america/.parts/countries/CO)、[registries/south-america/countries/CO](../registries/south-america/countries/CO) |
-| `CR` | Costa Rica | 住所形式のみ | [registries/central-america/enrichment/countries/CR](../registries/central-america/enrichment/countries/CR)、[registries/central-america/enrichment/sources/CR.zip](../registries/central-america/enrichment/sources/CR.zip)、[registries/central-america/enrichment/sources/alternatenames/CR.json](../registries/central-america/enrichment/sources/alternatenames/CR.json)（全参照は台帳） |
-| `CU` | Cuba | 住所形式のみ | 国別inspectで住所形式・未取得を確認 |
+| `CR` | Costa Rica | 原典レイヤーあり | [registries/central-america/enrichment/countries/CR](../registries/central-america/enrichment/countries/CR)、[registries/central-america/enrichment/sources/CR.zip](../registries/central-america/enrichment/sources/CR.zip)、[registries/central-america/enrichment/sources/alternatenames/CR.json](../registries/central-america/enrichment/sources/alternatenames/CR.json)（全参照は台帳） |
+| `CU` | Cuba | 原典レイヤーあり | [registries/geonames-supplement/countries/CU](../registries/geonames-supplement/countries/CU) |
 | `CV` | Cabo Verde | 原典レイヤーあり | [registries/africa/countries/CV](../registries/africa/countries/CV) |
 | `CW` | Curacao | 原典レイヤーあり | [registries/caribbean/countries/CW](../registries/caribbean/countries/CW) |
 | `CX` | Christmas Island | 原典レイヤーあり | [registries/oceania/countries/CX](../registries/oceania/countries/CX) |
@@ -98,7 +98,7 @@ python -m localities country verify --country JP
 | `GG` | Guernsey | 原典レイヤーあり | [registries/europe/countries/GG](../registries/europe/countries/GG) |
 | `GH` | Ghana | 原典レイヤーあり | [registries/africa/countries/GH](../registries/africa/countries/GH)、[registries/africa/reference-boundaries/GHA-ADM1-source-units.csv](../registries/africa/reference-boundaries/GHA-ADM1-source-units.csv)、[registries/africa/reference-boundaries/GHA-ADM2-source-units.csv](../registries/africa/reference-boundaries/GHA-ADM2-source-units.csv) |
 | `GI` | Gibraltar | 原典レイヤーあり | [registries/europe/countries/GI](../registries/europe/countries/GI) |
-| `GL` | Greenland | 限定的な記録 | [registries/north-america/admin-seeds.json](../registries/north-america/admin-seeds.json) |
+| `GL` | Greenland | 原典レイヤーあり | [registries/north-america/admin-seeds.json](../registries/north-america/admin-seeds.json)、[registries/geonames-supplement/countries/GL](../registries/geonames-supplement/countries/GL) |
 | `GM` | Gambia | 原典レイヤーあり | [registries/africa/countries/GM](../registries/africa/countries/GM) |
 | `GN` | Guinea | 原典レイヤーあり | [registries/africa/countries/GN](../registries/africa/countries/GN) |
 | `GP` | Guadeloupe | 原典レイヤーあり | [registries/caribbean/countries/GP](../registries/caribbean/countries/GP) |
@@ -151,12 +151,12 @@ python -m localities country verify --country JP
 | `LU` | Luxembourg | 原典レイヤーあり | [registries/europe/countries/LU](../registries/europe/countries/LU)、[registries/europe/eurostat-lau/LU](../registries/europe/eurostat-lau/LU) |
 | `LV` | Latvia | 原典レイヤーあり | [registries/europe/countries/LV](../registries/europe/countries/LV)、[registries/europe/eurostat-lau/LV](../registries/europe/eurostat-lau/LV) |
 | `LY` | Libya | 原典レイヤーあり | [registries/africa/countries/LY](../registries/africa/countries/LY) |
-| `MA` | Morocco | 住所形式のみ | 国別inspectで住所形式・未取得を確認 |
+| `MA` | Morocco | 原典レイヤーあり | [registries/geonames-supplement/countries/MA](../registries/geonames-supplement/countries/MA) |
 | `MC` | Monaco | 原典レイヤーあり | [registries/europe/countries/MC](../registries/europe/countries/MC) |
 | `MD` | Moldova | 原典レイヤーあり | [registries/europe/countries/MD](../registries/europe/countries/MD) |
 | `ME` | Montenegro | 原典レイヤーあり | [registries/europe/countries/ME](../registries/europe/countries/ME) |
 | `MF` | Saint Martin | 原典レイヤーあり | [registries/caribbean/countries/MF](../registries/caribbean/countries/MF) |
-| `MG` | Madagascar | 住所形式のみ | 国別inspectで住所形式・未取得を確認 |
+| `MG` | Madagascar | 原典レイヤーあり | [registries/geonames-supplement/countries/MG](../registries/geonames-supplement/countries/MG) |
 | `MH` | Marshall Islands | 原典レイヤーあり | [registries/oceania/countries/MH](../registries/oceania/countries/MH) |
 | `MK` | North Macedonia | 原典レイヤーあり | [registries/europe/countries/MK](../registries/europe/countries/MK)、[registries/europe/eurostat-lau/MK](../registries/europe/eurostat-lau/MK) |
 | `ML` | Mali | 原典レイヤーあり | [registries/africa/countries/ML](../registries/africa/countries/ML) |
@@ -178,7 +178,7 @@ python -m localities country verify --country JP
 | `NC` | New Caledonia | 原典レイヤーあり | [registries/oceania/countries/NC](../registries/oceania/countries/NC) |
 | `NE` | Niger | 原典レイヤーあり | [registries/africa/countries/NE](../registries/africa/countries/NE) |
 | `NF` | Norfolk Island | 原典レイヤーあり | [registries/oceania/countries/NF](../registries/oceania/countries/NF) |
-| `NG` | Nigeria | 住所形式のみ | 国別inspectで住所形式・未取得を確認 |
+| `NG` | Nigeria | 原典レイヤーあり | [registries/geonames-supplement/countries/NG](../registries/geonames-supplement/countries/NG) |
 | `NI` | Nicaragua | 原典レイヤーあり | [registries/central-america/countries/NI](../registries/central-america/countries/NI)、[registries/central-america/sources/NI.zip](../registries/central-america/sources/NI.zip)、[registries/central-america/sources/alternatenames/NI.json](../registries/central-america/sources/alternatenames/NI.json)（全参照は台帳） |
 | `NL` | The Netherlands | 原典レイヤーあり | [registries/europe/countries/NL](../registries/europe/countries/NL)、[registries/europe/eurostat-lau/NL](../registries/europe/eurostat-lau/NL) |
 | `NO` | Norway | 原典レイヤーあり | [registries/europe/countries/NO](../registries/europe/countries/NO)、[registries/europe/eurostat-lau/NO](../registries/europe/eurostat-lau/NO) |
@@ -194,7 +194,7 @@ python -m localities country verify --country JP
 | `PH` | Philippines | 原典レイヤーあり | [registries/asia/country-archives/PH.zip](../registries/asia/country-archives/PH.zip) |
 | `PK` | Pakistan | 原典レイヤーあり | [registries/asia/country-archives/PK.zip](../registries/asia/country-archives/PK.zip) |
 | `PL` | Poland | 原典レイヤーあり | [registries/europe/countries/PL](../registries/europe/countries/PL)、[registries/europe/eurostat-lau/PL](../registries/europe/eurostat-lau/PL) |
-| `PM` | Saint Pierre and Miquelon | 限定的な記録 | [registries/north-america/admin-seeds.json](../registries/north-america/admin-seeds.json) |
+| `PM` | Saint Pierre and Miquelon | 原典レイヤーあり | [registries/north-america/admin-seeds.json](../registries/north-america/admin-seeds.json)、[registries/geonames-supplement/countries/PM](../registries/geonames-supplement/countries/PM) |
 | `PN` | Pitcairn | 原典レイヤーあり | [registries/oceania/countries/PN](../registries/oceania/countries/PN) |
 | `PR` | Puerto Rico | 原典レイヤーあり | [registries/caribbean/countries/PR](../registries/caribbean/countries/PR) |
 | `PS` | Palestinian Territory | 原典レイヤーあり | [registries/asia/country-archives/PS.zip](../registries/asia/country-archives/PS.zip) |

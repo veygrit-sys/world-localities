@@ -64,6 +64,12 @@
       "role": "regional_registry",
       "scope": "UN M49 South America",
       "split_materialization": true
+    },
+    {
+      "id": "geonames-supplement",
+      "path": "registries/geonames-supplement",
+      "role": "cross_region_supplement",
+      "scope": "Source-pinned locality gap acquisitions across regions, including Antarctica"
     }
   ],
   "shared_components": [
@@ -74,7 +80,8 @@
         "registries/central-america/build.py",
         "registries/south-america/build.py",
         "registries/south-america/publication.py",
-        "registries/south-america/query.py"
+        "registries/south-america/query.py",
+        "localities/geonames_supplement.py"
       ]
     },
     {
@@ -96,7 +103,8 @@
         "registries/africa/query.py",
         "registries/caribbean/query.py",
         "registries/central-america/query.py",
-        "registries/south-america/query.py"
+        "registries/south-america/query.py",
+        "localities/geonames_supplement.py"
       ]
     }
   ],

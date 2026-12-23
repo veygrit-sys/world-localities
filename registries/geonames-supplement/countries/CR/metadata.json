@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "country": "CR",
+  "source": "GeoNames",
+  "license": "CC-BY-4.0",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/CR.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:55:58 GMT",
+    "http_status": 200,
+    "bytes": 586242,
+    "sha256": "7711e7dda00a227b605cc2648f31eb0608d84979857d5efdf7d44b47f2cf8823"
+  },
+  "counts": {
+    "raw_rows": 21428,
+    "projected_rows": 6466,
+    "admin_rows": 564,
+    "locality_rows": 5901,
+    "other_admin_rows": 1,
+    "station_references": 0,
+    "address_candidates": 5781,
+    "unresolved_parents": 1,
+    "country_scope_only": 0,
+    "localities_without_adm1": 0,
+    "alternate_country_code_rows": 1
+  },
+  "raw_feature_class_counts": {
+    "A": 565,
+    "H": 6801,
+    "L": 798,
+    "P": 5901,
+    "R": 6,
+    "S": 4402,
+    "T": 2908,
+    "U": 3,
+    "V": 44
+  },
+  "admin_level_counts": {
+    "1": 7,
+    "2": 82,
+    "3": 474,
+    "4": 1
+  },
+  "parent_relation_counts": {
+    "missing_code": 1,
+    "not_assigned_for_other_feature": 1,
+    "source_admin_code": 6457,
+    "source_country": 7
+  },
+  "projection_sha256": "fecf1ee396436992a68fd3529302fed59f572d44f7bc46a8e11ffba99dde7ed3",
+  "source_modified_min": "2012-01-18",
+  "source_modified_max": "2026-11-05",
+  "known_issues": [
+    {
+      "category": "administrative_revision",
+      "reason": "既存2026-10の別レイヤーは82 GeoNames ADM2に対し政府CodeSystemは84カントン。最新版の法的区画との対応未確認。",
+      "next_action": "registries/central-america/government-reference/CR/の84コードと同一性・有効日を照合。郵便・番地を別収集。"
+    }
+  ],
+  "current_official_hierarchy_verified": false,
+  "national_completeness_verified": false,
+  "deliverability_verified": false
+}

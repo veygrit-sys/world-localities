@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "country": "AQ",
+  "source": "GeoNames",
+  "license": "CC-BY-4.0",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/AQ.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:54:37 GMT",
+    "http_status": 200,
+    "bytes": 576797,
+    "sha256": "9f550eda48e732e0b43896124e45f335b4aa5414c5761b0f25621b8b2445e7e1"
+  },
+  "counts": {
+    "raw_rows": 18571,
+    "projected_rows": 153,
+    "admin_rows": 0,
+    "locality_rows": 34,
+    "other_admin_rows": 1,
+    "station_references": 118,
+    "address_candidates": 0,
+    "unresolved_parents": 0,
+    "country_scope_only": 34,
+    "localities_without_adm1": 34,
+    "alternate_country_code_rows": 37
+  },
+  "raw_feature_class_counts": {
+    "": 73,
+    "A": 1,
+    "H": 4044,
+    "L": 44,
+    "P": 34,
+    "S": 255,
+    "T": 13798,
+    "U": 322
+  },
+  "admin_level_counts": {},
+  "parent_relation_counts": {
+    "country_scope_only": 34,
+    "not_assigned_for_other_feature": 119
+  },
+  "projection_sha256": "0cfff35686c894dde4d56ad2a22039ac9da3efe30b7f5c944a8a2d74b17827eb",
+  "source_modified_min": "2006-10-29",
+  "source_modified_max": "2026-12-10",
+  "known_issues": [
+    {
+      "category": "special_geography",
+      "reason": "通常の行政・郵便・配達網ではなく観測基地参照。基地の運用状況・季節性・担当機関・輸送可否は未確認。",
+      "next_action": "SCAR Composite Gazetteer/COMNAP facilitiesを別レイヤーで照合し、通常の住所候補には入れない。"
+    }
+  ],
+  "current_official_hierarchy_verified": false,
+  "national_completeness_verified": false,
+  "deliverability_verified": false
+}

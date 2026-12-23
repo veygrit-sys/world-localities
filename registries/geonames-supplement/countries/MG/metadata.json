@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "country": "MG",
+  "source": "GeoNames",
+  "license": "CC-BY-4.0",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/MG.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:47:02 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:58:30 GMT",
+    "http_status": 200,
+    "bytes": 1383183,
+    "sha256": "03245265d81ff700211b87f2784d5e76495864b51d4b4b311f9a0cf0ee269288"
+  },
+  "counts": {
+    "raw_rows": 50973,
+    "projected_rows": 43368,
+    "admin_rows": 19183,
+    "locality_rows": 24174,
+    "other_admin_rows": 11,
+    "station_references": 0,
+    "address_candidates": 24173,
+    "unresolved_parents": 264,
+    "country_scope_only": 1,
+    "localities_without_adm1": 265,
+    "alternate_country_code_rows": 0
+  },
+  "raw_feature_class_counts": {
+    "A": 19194,
+    "H": 3445,
+    "L": 891,
+    "P": 24174,
+    "R": 1,
+    "S": 501,
+    "T": 2632,
+    "U": 2,
+    "V": 133
+  },
+  "admin_level_counts": {
+    "1": 23,
+    "2": 119,
+    "3": 1577,
+    "4": 17464
+  },
+  "parent_relation_counts": {
+    "country_scope_only": 1,
+    "missing_reference": 264,
+    "not_assigned_for_other_feature": 11,
+    "source_admin_code": 43069,
+    "source_country": 23
+  },
+  "projection_sha256": "2f76d19698beda6ce971d10b9353d7d12cc22510e148e64a68b34a4016413410",
+  "source_modified_min": "1993-12-08",
+  "source_modified_max": "2026-12-17",
+  "known_issues": [
+    {
+      "category": "hierarchy_and_postal",
+      "reason": "行政階層に未解決親、郵便番号割当原典の未取得、全国道路番地の未検証が残る。",
+      "next_action": "公式地域・地区・commune/fokontany階層と郵便当局の実割当表をそれぞれ確認。"
+    }
+  ],
+  "current_official_hierarchy_verified": false,
+  "national_completeness_verified": false,
+  "deliverability_verified": false
+}
