@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "country": "MA",
+  "source": "GeoNames",
+  "license": "CC-BY-4.0",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/MA.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:46:04 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:58:27 GMT",
+    "http_status": 200,
+    "bytes": 4201050,
+    "sha256": "0c2a3d84f4812a7e2d92d19969eefc1e80f79989c55edb3146ffd7cc93a1ccb4"
+  },
+  "counts": {
+    "raw_rows": 153873,
+    "projected_rows": 49618,
+    "admin_rows": 2589,
+    "locality_rows": 46946,
+    "other_admin_rows": 83,
+    "station_references": 0,
+    "address_candidates": 46554,
+    "unresolved_parents": 990,
+    "country_scope_only": 1,
+    "localities_without_adm1": 4,
+    "alternate_country_code_rows": 6
+  },
+  "raw_feature_class_counts": {
+    "A": 2672,
+    "H": 24343,
+    "L": 18963,
+    "P": 46946,
+    "R": 261,
+    "S": 25171,
+    "T": 32131,
+    "U": 2,
+    "V": 3384
+  },
+  "admin_level_counts": {
+    "1": 12,
+    "2": 75,
+    "3": 1794,
+    "4": 708
+  },
+  "parent_relation_counts": {
+    "country_scope_only": 1,
+    "missing_code": 929,
+    "missing_reference": 61,
+    "not_assigned_for_other_feature": 83,
+    "source_admin_code": 48532,
+    "source_country": 12
+  },
+  "projection_sha256": "eadf27c9282069e87ea56b553b901055cada975340ee7e3ab8d96e1763256c80",
+  "source_modified_min": "2005-04-12",
+  "source_modified_max": "2026-12-01",
+  "known_issues": [
+    {
+      "category": "source_scope_and_hierarchy",
+      "reason": "西サハラを含む境界・代替国コードは原典のまま保持し、主権・現行行政区画は認定しない。",
+      "next_action": "HCP 2024 communes参照およびEHの独立レイヤーと、境界・行政識別子を出典別に照合。"
+    }
+  ],
+  "current_official_hierarchy_verified": false,
+  "national_completeness_verified": false,
+  "deliverability_verified": false
+}

@@ -194,15 +194,18 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "format_only",
-      "paths": [],
+      "inventory_status": "partial_observations",
+      "paths": [
+        "registries/geonames-supplement/countries/AQ/AQ.zip",
+        "registries/geonames-supplement/countries/AQ/metadata.json"
+      ],
       "release_manifests": [],
       "quality": {
         "national_completeness_verified": false,
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_and_pin_country_source",
+      "next_action": "review_special_geography_and_station_status",
       "module_id": "AQ"
     },
     {
@@ -638,9 +641,11 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "partial_observations",
+      "inventory_status": "source_layers_available",
       "paths": [
-        "registries/north-america/admin-seeds.json"
+        "registries/north-america/admin-seeds.json",
+        "registries/geonames-supplement/countries/BM/BM.zip",
+        "registries/geonames-supplement/countries/BM/metadata.json"
       ],
       "release_manifests": [],
       "quality": {
@@ -648,7 +653,7 @@
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_full_locality_source_and_review_seed_terms",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "BM"
     },
     {
@@ -1000,15 +1005,18 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "format_only",
-      "paths": [],
+      "inventory_status": "source_layers_available",
+      "paths": [
+        "registries/geonames-supplement/countries/CD/CD.zip",
+        "registries/geonames-supplement/countries/CD/metadata.json"
+      ],
       "release_manifests": [],
       "quality": {
         "national_completeness_verified": false,
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_and_pin_country_source",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "CD"
     },
     {
@@ -1235,7 +1243,7 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "format_only",
+      "inventory_status": "source_layers_available",
       "paths": [
         "registries/central-america/enrichment/countries/CR/admin1.csv",
         "registries/central-america/enrichment/countries/CR/entities.csv.gz",
@@ -1248,7 +1256,9 @@
         "registries/central-america/enrichment/sources/alternatenames/CR.zip",
         "registries/central-america/government-reference/CR/cantons.json",
         "registries/central-america/government-reference/CR/manifest.json",
-        "registries/central-america/government-reference/CR/source.json"
+        "registries/central-america/government-reference/CR/source.json",
+        "registries/geonames-supplement/countries/CR/CR.zip",
+        "registries/geonames-supplement/countries/CR/metadata.json"
       ],
       "release_manifests": [],
       "quality": {
@@ -1256,7 +1266,7 @@
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_and_pin_country_source",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "CR"
     },
     {
@@ -1267,15 +1277,18 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "format_only",
-      "paths": [],
+      "inventory_status": "source_layers_available",
+      "paths": [
+        "registries/geonames-supplement/countries/CU/CU.zip",
+        "registries/geonames-supplement/countries/CU/metadata.json"
+      ],
       "release_manifests": [],
       "quality": {
         "national_completeness_verified": false,
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_and_pin_country_source",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "CU"
     },
     {
@@ -2072,9 +2085,11 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "partial_observations",
+      "inventory_status": "source_layers_available",
       "paths": [
-        "registries/north-america/admin-seeds.json"
+        "registries/north-america/admin-seeds.json",
+        "registries/geonames-supplement/countries/GL/GL.zip",
+        "registries/geonames-supplement/countries/GL/metadata.json"
       ],
       "release_manifests": [],
       "quality": {
@@ -2082,7 +2097,7 @@
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_full_locality_source_and_review_seed_terms",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "GL"
     },
     {
@@ -3324,15 +3339,18 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "format_only",
-      "paths": [],
+      "inventory_status": "source_layers_available",
+      "paths": [
+        "registries/geonames-supplement/countries/MA/MA.zip",
+        "registries/geonames-supplement/countries/MA/metadata.json"
+      ],
       "release_manifests": [],
       "quality": {
         "national_completeness_verified": false,
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_and_pin_country_source",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "MA"
     },
     {
@@ -3437,15 +3455,18 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "format_only",
-      "paths": [],
+      "inventory_status": "source_layers_available",
+      "paths": [
+        "registries/geonames-supplement/countries/MG/MG.zip",
+        "registries/geonames-supplement/countries/MG/metadata.json"
+      ],
       "release_manifests": [],
       "quality": {
         "national_completeness_verified": false,
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_and_pin_country_source",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "MG"
     },
     {
@@ -3970,15 +3991,18 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "format_only",
-      "paths": [],
+      "inventory_status": "source_layers_available",
+      "paths": [
+        "registries/geonames-supplement/countries/NG/NG.zip",
+        "registries/geonames-supplement/countries/NG/metadata.json"
+      ],
       "release_manifests": [],
       "quality": {
         "national_completeness_verified": false,
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_and_pin_country_source",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "NG"
     },
     {
@@ -4356,9 +4380,11 @@
         "repository": "veygrit-sys/world-localities",
         "ref": null
       },
-      "inventory_status": "partial_observations",
+      "inventory_status": "source_layers_available",
       "paths": [
-        "registries/north-america/admin-seeds.json"
+        "registries/north-america/admin-seeds.json",
+        "registries/geonames-supplement/countries/PM/PM.zip",
+        "registries/geonames-supplement/countries/PM/metadata.json"
       ],
       "release_manifests": [],
       "quality": {
@@ -4366,7 +4392,7 @@
         "coverage_fraction": null,
         "deliverability_verified": false
       },
-      "next_action": "acquire_full_locality_source_and_review_seed_terms",
+      "next_action": "review_recorded_parent_gaps_and_source_vintages",
       "module_id": "PM"
     },
     {

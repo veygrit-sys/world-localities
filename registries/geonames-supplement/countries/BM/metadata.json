@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "country": "BM",
+  "source": "GeoNames",
+  "license": "CC-BY-4.0",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/BM.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:46:05 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:54:55 GMT",
+    "http_status": 200,
+    "bytes": 24831,
+    "sha256": "b902662fcdd7413e296fb6f1f8d770a0831748aa2687a171de6bc778439917fa"
+  },
+  "counts": {
+    "raw_rows": 677,
+    "projected_rows": 43,
+    "admin_rows": 11,
+    "locality_rows": 31,
+    "other_admin_rows": 1,
+    "station_references": 0,
+    "address_candidates": 31,
+    "unresolved_parents": 0,
+    "country_scope_only": 0,
+    "localities_without_adm1": 0,
+    "alternate_country_code_rows": 1
+  },
+  "raw_feature_class_counts": {
+    "A": 12,
+    "H": 250,
+    "L": 5,
+    "P": 31,
+    "R": 2,
+    "S": 89,
+    "T": 285,
+    "U": 3
+  },
+  "admin_level_counts": {
+    "1": 11
+  },
+  "parent_relation_counts": {
+    "not_assigned_for_other_feature": 1,
+    "source_admin_code": 31,
+    "source_country": 11
+  },
+  "projection_sha256": "9139553d4afdf06abb4fe3b5e48a562d082b4c43266cf5c75b1cc67bb6c7898f",
+  "source_modified_min": "1993-12-22",
+  "source_modified_max": "2026-10-14",
+  "known_issues": [
+    {
+      "category": "official_hierarchy_crosswalk",
+      "reason": "GeoNames ADM1と既存教区・自治体の観測を同一視しない。街路・番地の全国台帳は未検証。",
+      "next_action": "既存north-america/admin-seeds.jsonと公式区画・住所原典をID・基準日付きで照合。"
+    }
+  ],
+  "current_official_hierarchy_verified": false,
+  "national_completeness_verified": false,
+  "deliverability_verified": false
+}

@@ -21,7 +21,7 @@ class CountryOperationTests(unittest.TestCase):
         self.assertEqual(report['countries'], 250)
         for code in ('BM', 'GL', 'PM'):
             result = country.inspect_country(code, ROOT)
-            self.assertEqual(result['inventory_state'], 'partial_observations')
+            self.assertEqual(result['inventory_state'], 'source_layers_available')
             observations = next(e for e in result['layers'] if e['kind'] == 'shared_records')
             self.assertGreater(observations['selected_observations'], 0)
             self.assertEqual(observations['selector']['value'], code)
@@ -52,10 +52,13 @@ class CountryOperationTests(unittest.TestCase):
         self.assertEqual(report['status'], 'passed', report)
         self.assertEqual(next(e for e in report['layers'] if e['id'] == 'europe-gazetteer')['row_integrity'], 'passed')
 
-    def test_format_only_country_does_not_claim_data_verification(self):
+    def test_antarctic_source_is_reference_only_not_delivery(self):
         report = country.verify_country('AQ', ROOT)
-        self.assertEqual(report['status'], 'unsupported')
-        self.assertTrue(all(e['source_integrity'] == 'not_checked' for e in report['layers']))
+        self.assertEqual(report['status'], 'passed')
+        self.assertEqual(report['layers'][0]['row_integrity'], 'passed')
+        self.assertFalse(report['national_completeness_verified'])
+        self.assertFalse(report['deliverability_verified'])
+        self.assertEqual(country.inspect_country('AQ', ROOT)['inventory_state'], 'partial_observations')
 
     def test_unknown_country_and_unsafe_paths_are_rejected(self):
         for code in ('ZZ', 'jp', '../JP'):

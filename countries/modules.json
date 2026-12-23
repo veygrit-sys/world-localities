@@ -148,6 +148,17 @@
       "test_refs": [
         "tests/test_addressing_core.py"
       ]
+    },
+    "geonames-supplement": {
+      "path": "registries/geonames-supplement",
+      "source_refs": [],
+      "notice_refs": [
+        "registries/geonames-supplement/README.md",
+        "registries/geonames-supplement/NOTICE.md"
+      ],
+      "test_refs": [
+        "tests/test_geonames_supplement.py"
+      ]
     }
   },
   "countries": [
@@ -410,8 +421,20 @@
     {
       "code": "AQ",
       "name": "Antarctica",
-      "inventory_state": "format_only",
+      "inventory_state": "partial_observations",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/AQ/AQ.zip",
+          "metadata": "registries/geonames-supplement/countries/AQ/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "AQ"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; AQ station references, never delivery candidates"
+        },
         {
           "id": "address-format",
           "registry": "addressing",
@@ -425,7 +448,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_and_pin_country_source"
+      "next_action": "review_special_geography_and_station_status"
     },
     {
       "code": "AR",
@@ -963,8 +986,20 @@
     {
       "code": "BM",
       "name": "Bermuda",
-      "inventory_state": "partial_observations",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/BM/BM.zip",
+          "metadata": "registries/geonames-supplement/countries/BM/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "BM"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "northern-admin-seeds",
           "registry": "north-america",
@@ -991,7 +1026,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_full_locality_source_and_review_seed_terms"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "BN",
@@ -1376,8 +1411,20 @@
     {
       "code": "CD",
       "name": "Democratic Republic of the Congo",
-      "inventory_state": "format_only",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/CD/CD.zip",
+          "metadata": "registries/geonames-supplement/countries/CD/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "CD"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "address-format",
           "registry": "addressing",
@@ -1391,7 +1438,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_and_pin_country_source"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "CF",
@@ -1673,8 +1720,20 @@
     {
       "code": "CR",
       "name": "Costa Rica",
-      "inventory_state": "format_only",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/CR/CR.zip",
+          "metadata": "registries/geonames-supplement/countries/CR/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "CR"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "address-format",
           "registry": "addressing",
@@ -1688,13 +1747,25 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_and_pin_country_source"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "CU",
       "name": "Cuba",
-      "inventory_state": "format_only",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/CU/CU.zip",
+          "metadata": "registries/geonames-supplement/countries/CU/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "CU"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "address-format",
           "registry": "addressing",
@@ -1708,7 +1779,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_and_pin_country_source"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "CV",
@@ -2748,8 +2819,20 @@
     {
       "code": "GL",
       "name": "Greenland",
-      "inventory_state": "partial_observations",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/GL/GL.zip",
+          "metadata": "registries/geonames-supplement/countries/GL/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "GL"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "northern-admin-seeds",
           "registry": "north-america",
@@ -2776,7 +2859,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_full_locality_source_and_review_seed_terms"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "GM",
@@ -4411,8 +4494,20 @@
     {
       "code": "MA",
       "name": "Morocco",
-      "inventory_state": "format_only",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/MA/MA.zip",
+          "metadata": "registries/geonames-supplement/countries/MA/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "MA"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "address-format",
           "registry": "addressing",
@@ -4426,7 +4521,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_and_pin_country_source"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "MC",
@@ -4555,8 +4650,20 @@
     {
       "code": "MG",
       "name": "Madagascar",
-      "inventory_state": "format_only",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/MG/MG.zip",
+          "metadata": "registries/geonames-supplement/countries/MG/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "MG"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "address-format",
           "registry": "addressing",
@@ -4570,7 +4677,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_and_pin_country_source"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "MH",
@@ -5217,8 +5324,20 @@
     {
       "code": "NG",
       "name": "Nigeria",
-      "inventory_state": "format_only",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/NG/NG.zip",
+          "metadata": "registries/geonames-supplement/countries/NG/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "NG"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "address-format",
           "registry": "addressing",
@@ -5232,7 +5351,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_and_pin_country_source"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "NI",
@@ -5693,8 +5812,20 @@
     {
       "code": "PM",
       "name": "Saint Pierre and Miquelon",
-      "inventory_state": "partial_observations",
+      "inventory_state": "source_layers_available",
       "layers": [
+        {
+          "id": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "kind": "geonames_snapshot",
+          "data": "registries/geonames-supplement/countries/PM/PM.zip",
+          "metadata": "registries/geonames-supplement/countries/PM/metadata.json",
+          "verifier": "geonames_snapshot_replay",
+          "selector": {
+            "country": "PM"
+          },
+          "scope": "pinned GeoNames A/P source-reference rows; not official national address coverage"
+        },
         {
           "id": "northern-admin-seeds",
           "registry": "north-america",
@@ -5721,7 +5852,7 @@
           "scope": "format rules only; not address existence"
         }
       ],
-      "next_action": "acquire_full_locality_source_and_review_seed_terms"
+      "next_action": "review_recorded_parent_gaps_and_source_vintages"
     },
     {
       "code": "PN",

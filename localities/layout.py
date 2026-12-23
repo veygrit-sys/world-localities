@@ -11,7 +11,7 @@ from typing import Any
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = Path(__file__).with_name("registry_catalog.json")
-ROLES = {"official_overlay", "regional_coordinator", "regional_registry"}
+ROLES = {"official_overlay", "regional_coordinator", "regional_registry", "cross_region_supplement"}
 
 
 def load_catalog(path: Path = CATALOG_PATH) -> dict[str, Any]:

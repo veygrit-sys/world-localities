@@ -14,6 +14,7 @@
 | [south-america](south-america/README.md) | 南アメリカ |
 | [americas](americas/README.md) | 上記アメリカ4地域の品質管理・監査。別のデータ全集ではない |
 | [official](official/README.md) | 原典固有の公式コード・名称・郵便対応の追加レイヤー |
+| [geonames-supplement](geonames-supplement/README.md) | 10地域の新規公開原典補完（旧固定版とは独立） |
 
 ## 新しい呼び出し方
 

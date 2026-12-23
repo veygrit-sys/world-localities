@@ -21,10 +21,10 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 KINDS = {'gazetteer_directory', 'country_archive', 'split_archive', 'official_overlay',
-         'shared_records', 'address_format', 'reference_csv'}
+         'shared_records', 'address_format', 'reference_csv', 'geonames_snapshot'}
 ADAPTERS = {'metadata_integrity', 'europe_replay', 'asia_archive_replay',
             'oceania_archive_integrity', 'official_integrity', 'shared_admin_selection',
-            'profile_selection', 'reference_csv_integrity'}
+            'profile_selection', 'reference_csv_integrity', 'geonames_snapshot_replay'}
 MAX_ARCHIVE_BYTES = 100_000_000
 
 
@@ -350,6 +350,15 @@ def _verify_layer(layer, code, root):
             build = _module(_path(root, 'registries/europe/build.py'), 'europe_build')
             report = build.verify_country(_path(root, 'registries/europe'), code)
             result.update(row_integrity='passed', rows=report['rows'], scope='original Europe deterministic country replay')
+    elif adapter == 'geonames_snapshot_replay':
+        if layer['kind'] != 'geonames_snapshot':
+            raise ValueError('geonames_snapshot_replay requires geonames_snapshot kind')
+        from .geonames_supplement import verified_rows
+        _, summary = verified_rows(_path(root, layer['data']),
+                                   _path(root, layer['metadata']), code)
+        result.update(source_integrity='passed', row_integrity='passed',
+                      rows=summary['counts']['projected_rows'],
+                      scope='pinned GeoNames archive and exact locality projection replay; not official or deliverable address evidence')
     elif adapter == 'reference_csv_integrity':
         if layer['kind'] != 'reference_csv':
             raise ValueError('reference_csv_integrity requires reference_csv kind')

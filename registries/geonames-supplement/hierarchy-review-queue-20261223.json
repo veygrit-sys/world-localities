@@ -1,0 +1,3354 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-23",
+  "scope": "pre-existing or newly recorded parent/source-vintage review queue; overlapping counts are not additive; metadata inspection, not full country re-verification",
+  "entries": [
+    {
+      "code": "AL",
+      "name": "Albania",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/AL/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 4433,
+            "admin_rows": 466,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 12,
+            "locality_rows": 4448,
+            "unresolved_parents": 22
+          },
+          "source_dates": {
+            "source_modified_min": "2005-03-31",
+            "source_modified_max": "2026-08-30",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:02.453249+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:51:10 GMT",
+              "url": "https://download.geonames.org/export/dump/AL.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/AM/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 1337,
+            "admin_rows": 94,
+            "ambiguous_parents": 0,
+            "country_scope_only": 17,
+            "localities_without_adm1": 887,
+            "locality_rows": 2271,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "2012-01-17",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:02.868222+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:51:11 GMT",
+              "url": "https://download.geonames.org/export/dump/AM.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "asia-gazetteer",
+          "registry": "asia",
+          "metadata": "registries/asia/archives.json",
+          "recorded_counts": {
+            "address_candidates": 1337,
+            "admin_rows": 94,
+            "ambiguous_parents": 0,
+            "country_scope_only": 17,
+            "localities_without_adm1": 887,
+            "locality_rows": 2271,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "2012-01-17",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-30T16:59:26.221226+00:00",
+              "last_modified": "Wed, 30 Sep 2026 01:52:46 GMT",
+              "url": "https://download.geonames.org/export/dump/AM.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/AO/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 17137,
+            "admin_rows": 184,
+            "ambiguous_parents": 0,
+            "country_scope_only": 154,
+            "localities_without_adm1": 630,
+            "locality_rows": 19727,
+            "unresolved_parents": 477
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-05",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/AO.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "south-america-gazetteer",
+          "registry": "south-america",
+          "metadata": "registries/south-america/countries/AR/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 14850,
+            "admin_rows": 605,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 14889,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-21",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-10-02",
+              "url": "https://download.geonames.org/export/dump/AR.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/AT/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 20869,
+            "admin_rows": 2248,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 8,
+            "locality_rows": 20912,
+            "unresolved_parents": 31
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-05",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:03.241593+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:51:18 GMT",
+              "url": "https://download.geonames.org/export/dump/AT.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/AZ/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 5068,
+            "admin_rows": 96,
+            "ambiguous_parents": 0,
+            "country_scope_only": 16,
+            "localities_without_adm1": 243,
+            "locality_rows": 5295,
+            "unresolved_parents": 4
+          },
+          "source_dates": {
+            "source_modified_min": "2007-05-30",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:10.998748+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:51:25 GMT",
+              "url": "https://download.geonames.org/export/dump/AZ.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "asia-gazetteer",
+          "registry": "asia",
+          "metadata": "registries/asia/archives.json",
+          "recorded_counts": {
+            "address_candidates": 5068,
+            "admin_rows": 96,
+            "ambiguous_parents": 0,
+            "country_scope_only": 16,
+            "localities_without_adm1": 243,
+            "locality_rows": 5295,
+            "unresolved_parents": 4
+          },
+          "source_dates": {
+            "source_modified_min": "2007-05-30",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-30T16:59:48.979776+00:00",
+              "last_modified": "Wed, 30 Sep 2026 01:52:58 GMT",
+              "url": "https://download.geonames.org/export/dump/AZ.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia and Herzegovina",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/BA/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 21412,
+            "admin_rows": 166,
+            "ambiguous_parents": 0,
+            "country_scope_only": 237,
+            "localities_without_adm1": 807,
+            "locality_rows": 21984,
+            "unresolved_parents": 105
+          },
+          "source_dates": {
+            "source_modified_min": "1995-07-20",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:11.190778+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:51:27 GMT",
+              "url": "https://download.geonames.org/export/dump/BA.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/BF/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 10397,
+            "admin_rows": 108,
+            "ambiguous_parents": 0,
+            "country_scope_only": 68,
+            "localities_without_adm1": 95,
+            "locality_rows": 10400,
+            "unresolved_parents": 34
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-30",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/BF.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "action": "Retain source IDs for historical lookup; reconcile with the reformed official regions before using the hierarchy as current. Do not automatically rename or reassign settlements.",
+              "geonames_adm1_count_in_this_snapshot": 13,
+              "official_reference_adm1_count": 17,
+              "official_reference_adm2_count": 47,
+              "reference_date": "2025-07-02",
+              "source_urls": [
+                "https://www.presidencedufaso.bf/conseil-des-ministres-du-2-juillet-2025/",
+                "https://www.igb.bf/les-cartes-administratives/"
+              ],
+              "status": "known_administrative_reform_mismatch"
+            }
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/BG/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 7152,
+            "admin_rows": 2882,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 87,
+            "locality_rows": 7239,
+            "unresolved_parents": 77
+          },
+          "source_dates": {
+            "source_modified_min": "2007-04-05",
+            "source_modified_max": "2026-09-23",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:19.504113+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:51:31 GMT",
+              "url": "https://download.geonames.org/export/dump/BG.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BI",
+      "name": "Burundi",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/BI/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 6977,
+            "admin_rows": 2752,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 6977,
+            "unresolved_parents": 349
+          },
+          "source_dates": {
+            "source_modified_min": "2001-04-20",
+            "source_modified_max": "2026-08-30",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/BI.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "action": "Reconcile source provinces and descendants with the new official hierarchy before current administrative use. Preserve the original source snapshot.",
+              "geonames_adm1_count_in_this_snapshot": 16,
+              "official_reference_adm1_count": 5,
+              "official_reference_adm2_count": 42,
+              "reference_date": "2023-03-16",
+              "source_urls": [
+                "https://www.ceniburundi.bi/wp-content/uploads/2024/06/LOI-n%C2%B05-du-16-mars-2023DETERMINATION-ET-DELIMITATION-DES-PROVINCES-COMMUNES-ZONES-ET-QUARTIERS.pdf"
+              ],
+              "status": "known_administrative_reform_mismatch"
+            }
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BJ",
+      "name": "Benin",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/BJ/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 3760,
+            "admin_rows": 628,
+            "ambiguous_parents": 0,
+            "country_scope_only": 14,
+            "localities_without_adm1": 14,
+            "locality_rows": 3760,
+            "unresolved_parents": 9
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-21",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/BJ.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BM",
+      "name": "Bermuda",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/BM/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 43,
+            "admin_rows": 11,
+            "locality_rows": 31,
+            "address_candidates": 31,
+            "unresolved_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-22",
+            "source_modified_max": "2026-10-14",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:46:05 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:54:55 GMT",
+              "url": "https://download.geonames.org/export/dump/BM.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "official_hierarchy_crosswalk",
+              "reason": "GeoNames ADM1と既存教区・自治体の観測を同一視しない。街路・番地の全国台帳は未検証。",
+              "next_action": "既存north-america/admin-seeds.jsonと公式区画・住所原典をID・基準日付きで照合。"
+            }
+          ]
+        },
+        {
+          "layer": "northern-admin-seeds",
+          "registry": "north-america",
+          "metadata": "registries/north-america/admin-seeds.json",
+          "recorded_counts": {},
+          "source_dates": {
+            "curated_on": "2026-10-15"
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "south-america-gazetteer",
+          "registry": "south-america",
+          "metadata": "registries/south-america/countries/BO/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 25772,
+            "admin_rows": 760,
+            "ambiguous_parents": 0,
+            "country_scope_only": 52,
+            "localities_without_adm1": 52,
+            "locality_rows": 25804,
+            "unresolved_parents": 207
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-12",
+            "source_modified_max": "2026-09-21",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/BO.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "south-america-gazetteer",
+          "registry": "south-america",
+          "metadata": "registries/south-america/countries/BR/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 72377,
+            "admin_rows": 5662,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 72393,
+            "unresolved_parents": 18
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-17",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/BR.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "official-overlay",
+          "registry": "official",
+          "metadata": "registries/official/BR/index.json",
+          "recorded_counts": {},
+          "source_dates": {},
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BS",
+      "name": "Bahamas",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "caribbean-gazetteer",
+          "registry": "caribbean",
+          "metadata": "registries/caribbean/countries/BS/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 352,
+            "admin_rows": 32,
+            "ambiguous_parents": 0,
+            "country_scope_only": 6,
+            "localities_without_adm1": 8,
+            "locality_rows": 354,
+            "unresolved_parents": 2
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-30",
+            "source_modified_max": "2026-08-11",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/BS.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/BY/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 25562,
+            "admin_rows": 241,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1255,
+            "localities_without_adm1": 2487,
+            "locality_rows": 26800,
+            "unresolved_parents": 76
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-27",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:19.820464+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:51:42 GMT",
+              "url": "https://download.geonames.org/export/dump/BY.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CD",
+      "name": "Democratic Republic of the Congo",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/CD/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 37672,
+            "admin_rows": 421,
+            "locality_rows": 37237,
+            "address_candidates": 37144,
+            "unresolved_parents": 170,
+            "country_scope_only": 2,
+            "localities_without_adm1": 2
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-05",
+            "source_modified_max": "2026-12-17",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:46:05 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:55:15 GMT",
+              "url": "https://download.geonames.org/export/dump/CD.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "hierarchy_and_source_coverage",
+              "reason": "省以下の親割当欠落・未解決があり、集落偏り・行政区改編・街路番地の完全性は未検証。",
+              "next_action": "現行の公的州・territoire・secteur等のコードと独立照合。原典欠落は推測しない。"
+            }
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/CF/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 5694,
+            "admin_rows": 92,
+            "ambiguous_parents": 0,
+            "country_scope_only": 18,
+            "localities_without_adm1": 18,
+            "locality_rows": 5707,
+            "unresolved_parents": 118
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-22",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/CF.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CI",
+      "name": "Ivory Coast",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/CI/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 12071,
+            "admin_rows": 281,
+            "ambiguous_parents": 0,
+            "country_scope_only": 41,
+            "localities_without_adm1": 50,
+            "locality_rows": 12076,
+            "unresolved_parents": 60
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-04",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/CI.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/CM/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 14368,
+            "admin_rows": 88,
+            "ambiguous_parents": 0,
+            "country_scope_only": 80,
+            "localities_without_adm1": 81,
+            "locality_rows": 14374,
+            "unresolved_parents": 39
+          },
+          "source_dates": {
+            "source_modified_min": "1994-02-10",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/CM.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "south-america-gazetteer",
+          "registry": "south-america",
+          "metadata": "registries/south-america/countries/CO/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 35929,
+            "admin_rows": 1492,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 1,
+            "locality_rows": 35945,
+            "unresolved_parents": 78
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-08",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/CO.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/CR/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 6466,
+            "admin_rows": 564,
+            "locality_rows": 5901,
+            "address_candidates": 5781,
+            "unresolved_parents": 1,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0
+          },
+          "source_dates": {
+            "source_modified_min": "2012-01-18",
+            "source_modified_max": "2026-11-05",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:55:58 GMT",
+              "url": "https://download.geonames.org/export/dump/CR.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "administrative_revision",
+              "reason": "既存2026-10の別レイヤーは82 GeoNames ADM2に対し政府CodeSystemは84カントン。最新版の法的区画との対応未確認。",
+              "next_action": "registries/central-america/government-reference/CR/の84コードと同一性・有効日を照合。郵便・番地を別収集。"
+            }
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/CU/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 16269,
+            "admin_rows": 185,
+            "locality_rows": 16082,
+            "address_candidates": 16060,
+            "unresolved_parents": 58,
+            "country_scope_only": 1,
+            "localities_without_adm1": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-12",
+            "source_modified_max": "2026-10-27",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:55:59 GMT",
+              "url": "https://download.geonames.org/export/dump/CU.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "separate_source_and_delivery",
+              "reason": "旧カリブ海固定版はCU未移行。今回は公開GeoNamesの新規取得であり旧版復元・全国道路や配達の認定ではない。",
+              "next_action": "地方行政機関・郵政原典と照合し、旧固定版を変更せず利用条件を確認。"
+            }
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CV",
+      "name": "Cabo Verde",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/CV/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 2846,
+            "admin_rows": 54,
+            "ambiguous_parents": 0,
+            "country_scope_only": 27,
+            "localities_without_adm1": 27,
+            "locality_rows": 2846,
+            "unresolved_parents": 79
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-21",
+            "source_modified_max": "2026-08-20",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/CV.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/CY/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 793,
+            "admin_rows": 622,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 16,
+            "locality_rows": 822,
+            "unresolved_parents": 3
+          },
+          "source_dates": {
+            "source_modified_min": "2012-12-03",
+            "source_modified_max": "2026-08-14",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:19.740998+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:52:35 GMT",
+              "url": "https://download.geonames.org/export/dump/CY.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "asia-gazetteer",
+          "registry": "asia",
+          "metadata": "registries/asia/archives.json",
+          "recorded_counts": {
+            "address_candidates": 793,
+            "admin_rows": 622,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 16,
+            "locality_rows": 822,
+            "unresolved_parents": 3
+          },
+          "source_dates": {
+            "source_modified_min": "2012-12-03",
+            "source_modified_max": "2026-08-14",
+            "source_file": {
+              "retrieved_at": "2026-09-30T16:59:10.817143+00:00",
+              "last_modified": "Wed, 30 Sep 2026 01:54:11 GMT",
+              "url": "https://download.geonames.org/export/dump/CY.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/DE/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 80836,
+            "admin_rows": 11424,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 201,
+            "locality_rows": 82428,
+            "unresolved_parents": 191
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-08",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:28.964631+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:52:45 GMT",
+              "url": "https://download.geonames.org/export/dump/DE.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/DZ/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 8303,
+            "admin_rows": 2147,
+            "ambiguous_parents": 0,
+            "country_scope_only": 5,
+            "localities_without_adm1": 5,
+            "locality_rows": 8333,
+            "unresolved_parents": 64
+          },
+          "source_dates": {
+            "source_modified_min": "2024-08-05",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/DZ.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "south-america-gazetteer",
+          "registry": "south-america",
+          "metadata": "registries/south-america/countries/EC/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 11457,
+            "admin_rows": 1283,
+            "ambiguous_parents": 0,
+            "country_scope_only": 20,
+            "localities_without_adm1": 20,
+            "locality_rows": 11458,
+            "unresolved_parents": 10
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-09-22",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/EC.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/EG/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 12045,
+            "admin_rows": 166,
+            "ambiguous_parents": 0,
+            "country_scope_only": 22,
+            "localities_without_adm1": 22,
+            "locality_rows": 12088,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-08",
+            "source_modified_max": "2026-09-23",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/EG.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/EH/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 49,
+            "admin_rows": 0,
+            "ambiguous_parents": 0,
+            "country_scope_only": 49,
+            "localities_without_adm1": 50,
+            "locality_rows": 50,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-18",
+            "source_modified_max": "2026-06-01",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/EH.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/ES/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 30621,
+            "admin_rows": 8256,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 242,
+            "locality_rows": 30897,
+            "unresolved_parents": 131
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:37.869825+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:52:55 GMT",
+              "url": "https://download.geonames.org/export/dump/ES.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/ET/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 11103,
+            "admin_rows": 375,
+            "ambiguous_parents": 0,
+            "country_scope_only": 6,
+            "localities_without_adm1": 162,
+            "locality_rows": 11114,
+            "unresolved_parents": 251
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-08",
+            "source_modified_max": "2026-09-25",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/ET.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/FI/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 29158,
+            "admin_rows": 379,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 39,
+            "locality_rows": 29234,
+            "unresolved_parents": 49
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-28",
+            "source_modified_max": "2026-09-15",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:38.502708+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:11 GMT",
+              "url": "https://download.geonames.org/export/dump/FI.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "FO",
+      "name": "Faroe Islands",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/FO/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 182,
+            "admin_rows": 38,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 3,
+            "locality_rows": 185,
+            "unresolved_parents": 3
+          },
+          "source_dates": {
+            "source_modified_min": "1994-03-26",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:36.600565+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:11 GMT",
+              "url": "https://download.geonames.org/export/dump/FO.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/GA/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 3936,
+            "admin_rows": 58,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 1,
+            "locality_rows": 3936,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-08-30",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/GA.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/GB/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 43680,
+            "admin_rows": 11782,
+            "ambiguous_parents": 0,
+            "country_scope_only": 6,
+            "localities_without_adm1": 30,
+            "locality_rows": 43712,
+            "unresolved_parents": 13
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-13",
+            "source_modified_max": "2026-09-22",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:46.198089+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:22 GMT",
+              "url": "https://download.geonames.org/export/dump/GB.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/GE/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 5371,
+            "admin_rows": 99,
+            "ambiguous_parents": 0,
+            "country_scope_only": 558,
+            "localities_without_adm1": 622,
+            "locality_rows": 5417,
+            "unresolved_parents": 23
+          },
+          "source_dates": {
+            "source_modified_min": "2001-08-30",
+            "source_modified_max": "2026-09-11",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:45.252701+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:23 GMT",
+              "url": "https://download.geonames.org/export/dump/GE.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "asia-gazetteer",
+          "registry": "asia",
+          "metadata": "registries/asia/archives.json",
+          "recorded_counts": {
+            "address_candidates": 5371,
+            "admin_rows": 99,
+            "ambiguous_parents": 0,
+            "country_scope_only": 558,
+            "localities_without_adm1": 622,
+            "locality_rows": 5417,
+            "unresolved_parents": 23
+          },
+          "source_dates": {
+            "source_modified_min": "2001-08-30",
+            "source_modified_max": "2026-09-29",
+            "source_file": {
+              "retrieved_at": "2026-09-30T16:59:52.337903+00:00",
+              "last_modified": "Wed, 30 Sep 2026 01:54:58 GMT",
+              "url": "https://download.geonames.org/export/dump/GE.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GG",
+      "name": "Guernsey",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/GG/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 262,
+            "admin_rows": 11,
+            "ambiguous_parents": 0,
+            "country_scope_only": 213,
+            "localities_without_adm1": 214,
+            "locality_rows": 262,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "2008-05-09",
+            "source_modified_max": "2026-06-01",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:44.906195+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:23 GMT",
+              "url": "https://download.geonames.org/export/dump/GG.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/GH/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 15964,
+            "admin_rows": 282,
+            "ambiguous_parents": 0,
+            "country_scope_only": 38,
+            "localities_without_adm1": 39,
+            "locality_rows": 15997,
+            "unresolved_parents": 11
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-06",
+            "source_modified_max": "2026-09-21",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/GH.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "africa-boundary-reference-adm1",
+          "registry": "africa",
+          "metadata": "registries/africa/reference-boundaries/source_receipts.json",
+          "recorded_counts": {
+            "records": 16
+          },
+          "source_dates": {
+            "vintage_year": "2019"
+          },
+          "known_issues": [
+            "Source vintages and administrative systems differ; do not equate historical election geographies to current Kenya national administrative units. Parent assignments are spatial-only."
+          ]
+        },
+        {
+          "layer": "africa-boundary-reference-adm2",
+          "registry": "africa",
+          "metadata": "registries/africa/reference-boundaries/source_receipts.json",
+          "recorded_counts": {
+            "records": 260
+          },
+          "source_dates": {
+            "vintage_year": "2019"
+          },
+          "known_issues": [
+            "Source vintages and administrative systems differ; do not equate historical election geographies to current Kenya national administrative units. Parent assignments are spatial-only."
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GL",
+      "name": "Greenland",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/GL/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 281,
+            "admin_rows": 23,
+            "locality_rows": 255,
+            "address_candidates": 204,
+            "unresolved_parents": 36,
+            "country_scope_only": 1,
+            "localities_without_adm1": 22
+          },
+          "source_dates": {
+            "source_modified_min": "2011-02-16",
+            "source_modified_max": "2026-11-13",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:46:04 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:56:55 GMT",
+              "url": "https://download.geonames.org/export/dump/GL.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "sparse_and_historical_localities",
+              "reason": "低密度・離島、廃集落・行政階層不明を保持。既存自治体観測と個々の集落の対応は未検証。",
+              "next_action": "Statistics Greenlandの現行行政・集落統計、公式住所情報とID・有効日単位に照合。"
+            }
+          ]
+        },
+        {
+          "layer": "northern-admin-seeds",
+          "registry": "north-america",
+          "metadata": "registries/north-america/admin-seeds.json",
+          "recorded_counts": {},
+          "source_dates": {
+            "curated_on": "2026-10-15"
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GN",
+      "name": "Guinea",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/GN/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 6810,
+            "admin_rows": 351,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 1,
+            "locality_rows": 6813,
+            "unresolved_parents": 236
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/GN.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/GQ/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 2048,
+            "admin_rows": 77,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2005,
+            "localities_without_adm1": 2005,
+            "locality_rows": 2085,
+            "unresolved_parents": 37
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-06",
+            "source_modified_max": "2026-09-02",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/GQ.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/GR/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 14894,
+            "admin_rows": 394,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 562,
+            "locality_rows": 15558,
+            "unresolved_parents": 4
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-19",
+            "source_modified_max": "2026-09-21",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:53.993024+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:26 GMT",
+              "url": "https://download.geonames.org/export/dump/GR.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "central-america-gazetteer",
+          "registry": "central-america",
+          "metadata": "registries/central-america/countries/GT/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 16951,
+            "admin_rows": 362,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 16981,
+            "unresolved_parents": 6
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/GT.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/HR/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 11526,
+            "admin_rows": 593,
+            "ambiguous_parents": 0,
+            "country_scope_only": 17,
+            "localities_without_adm1": 118,
+            "locality_rows": 11631,
+            "unresolved_parents": 4
+          },
+          "source_dates": {
+            "source_modified_min": "2005-06-04",
+            "source_modified_max": "2026-09-11",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:53.980716+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:29 GMT",
+              "url": "https://download.geonames.org/export/dump/HR.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "caribbean-gazetteer",
+          "registry": "caribbean",
+          "metadata": "registries/caribbean/countries/HT/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 10945,
+            "admin_rows": 770,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 10945,
+            "unresolved_parents": 617
+          },
+          "source_dates": {
+            "source_modified_min": "1993-10-14",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/HT.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/HU/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 16013,
+            "admin_rows": 217,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 166,
+            "locality_rows": 16024,
+            "unresolved_parents": 155
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-28",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:53.980176+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:30 GMT",
+              "url": "https://download.geonames.org/export/dump/HU.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/IE/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 12149,
+            "admin_rows": 36,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 1,
+            "locality_rows": 12159,
+            "unresolved_parents": 5
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-27",
+            "source_modified_max": "2026-09-22",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:13:53.979850+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:53:43 GMT",
+              "url": "https://download.geonames.org/export/dump/IE.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/IS/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 116,
+            "admin_rows": 73,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 117,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-14",
+            "source_modified_max": "2026-06-10",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:02.605616+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:54:15 GMT",
+              "url": "https://download.geonames.org/export/dump/IS.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/IT/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 62813,
+            "admin_rows": 8194,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 208,
+            "locality_rows": 63043,
+            "unresolved_parents": 21
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-10",
+            "source_modified_max": "2026-09-27",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:03.074678+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:54:19 GMT",
+              "url": "https://download.geonames.org/export/dump/IT.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/KE/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 6953,
+            "admin_rows": 96,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 54,
+            "locality_rows": 6957,
+            "unresolved_parents": 69
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-06",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/KE.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "africa-boundary-reference-adm1",
+          "registry": "africa",
+          "metadata": "registries/africa/reference-boundaries/source_receipts.json",
+          "recorded_counts": {
+            "records": 47
+          },
+          "source_dates": {
+            "vintage_year": "2020"
+          },
+          "known_issues": [
+            "Source vintages and administrative systems differ; do not equate historical election geographies to current Kenya national administrative units. Parent assignments are spatial-only."
+          ]
+        },
+        {
+          "layer": "africa-boundary-reference-adm2",
+          "registry": "africa",
+          "metadata": "registries/africa/reference-boundaries/source_receipts.json",
+          "recorded_counts": {
+            "records": 290
+          },
+          "source_dates": {
+            "vintage_year": "2020"
+          },
+          "known_issues": [
+            "Source vintages and administrative systems differ; do not equate historical election geographies to current Kenya national administrative units. Parent assignments are spatial-only."
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "LR",
+      "name": "Liberia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/LR/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 6323,
+            "admin_rows": 857,
+            "ambiguous_parents": 0,
+            "country_scope_only": 6,
+            "localities_without_adm1": 6,
+            "locality_rows": 6325,
+            "unresolved_parents": 618
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-06",
+            "source_modified_max": "2026-04-16",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/LR.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "LS",
+      "name": "Lesotho",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/LS/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 399,
+            "admin_rows": 158,
+            "ambiguous_parents": 0,
+            "country_scope_only": 239,
+            "localities_without_adm1": 239,
+            "locality_rows": 400,
+            "unresolved_parents": 132
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-04-16",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/LS.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/LV/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 7743,
+            "admin_rows": 630,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 45,
+            "locality_rows": 7787,
+            "unresolved_parents": 51
+          },
+          "source_dates": {
+            "source_modified_min": "2007-02-15",
+            "source_modified_max": "2026-09-22",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:10.755501+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:54:44 GMT",
+              "url": "https://download.geonames.org/export/dump/LV.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/LY/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 906,
+            "admin_rows": 24,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 22,
+            "locality_rows": 909,
+            "unresolved_parents": 21
+          },
+          "source_dates": {
+            "source_modified_min": "1994-02-17",
+            "source_modified_max": "2026-09-21",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/LY.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/MA/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 49618,
+            "admin_rows": 2589,
+            "locality_rows": 46946,
+            "address_candidates": 46554,
+            "unresolved_parents": 990,
+            "country_scope_only": 1,
+            "localities_without_adm1": 4
+          },
+          "source_dates": {
+            "source_modified_min": "2005-04-12",
+            "source_modified_max": "2026-12-01",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:46:04 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:58:27 GMT",
+              "url": "https://download.geonames.org/export/dump/MA.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "source_scope_and_hierarchy",
+              "reason": "西サハラを含む境界・代替国コードは原典のまま保持し、主権・現行行政区画は認定しない。",
+              "next_action": "HCP 2024 communes参照およびEHの独立レイヤーと、境界・行政識別子を出典別に照合。"
+            }
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/MG/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 43368,
+            "admin_rows": 19183,
+            "locality_rows": 24174,
+            "address_candidates": 24173,
+            "unresolved_parents": 264,
+            "country_scope_only": 1,
+            "localities_without_adm1": 265
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-08",
+            "source_modified_max": "2026-12-17",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:47:02 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:58:30 GMT",
+              "url": "https://download.geonames.org/export/dump/MG.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "hierarchy_and_postal",
+              "reason": "行政階層に未解決親、郵便番号割当原典の未取得、全国道路番地の未検証が残る。",
+              "next_action": "公式地域・地区・commune/fokontany階層と郵便当局の実割当表をそれぞれ確認。"
+            }
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/MK/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 2633,
+            "admin_rows": 81,
+            "ambiguous_parents": 0,
+            "country_scope_only": 122,
+            "localities_without_adm1": 264,
+            "locality_rows": 2773,
+            "unresolved_parents": 5
+          },
+          "source_dates": {
+            "source_modified_min": "1993-11-01",
+            "source_modified_max": "2026-08-30",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:18.808233+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:54:52 GMT",
+              "url": "https://download.geonames.org/export/dump/MK.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/ML/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 15797,
+            "admin_rows": 114,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1175,
+            "localities_without_adm1": 1175,
+            "locality_rows": 15857,
+            "unresolved_parents": 42
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-18",
+            "source_modified_max": "2026-09-19",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/ML.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/MR/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 7633,
+            "admin_rows": 71,
+            "ambiguous_parents": 0,
+            "country_scope_only": 54,
+            "localities_without_adm1": 55,
+            "locality_rows": 7653,
+            "unresolved_parents": 140
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-28",
+            "source_modified_max": "2026-04-16",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/MR.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/MW/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 7980,
+            "admin_rows": 35,
+            "ambiguous_parents": 0,
+            "country_scope_only": 14,
+            "localities_without_adm1": 14,
+            "locality_rows": 7980,
+            "unresolved_parents": 3
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-08-30",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/MW.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/MZ/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 22675,
+            "admin_rows": 182,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1481,
+            "localities_without_adm1": 1481,
+            "locality_rows": 22688,
+            "unresolved_parents": 6
+          },
+          "source_dates": {
+            "source_modified_min": "1993-11-18",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/MZ.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/NA/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 2908,
+            "admin_rows": 62,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 8,
+            "locality_rows": 2913,
+            "unresolved_parents": 7
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-12",
+            "source_modified_max": "2026-08-30",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/NA.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/NE/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 13063,
+            "admin_rows": 131,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 2,
+            "locality_rows": 13064,
+            "unresolved_parents": 56
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-18",
+            "source_modified_max": "2026-09-11",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/NE.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/NG/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 65444,
+            "admin_rows": 3976,
+            "locality_rows": 61429,
+            "address_candidates": 61341,
+            "unresolved_parents": 374,
+            "country_scope_only": 310,
+            "localities_without_adm1": 310
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-05",
+            "source_modified_max": "2026-12-18",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:58:58 GMT",
+              "url": "https://download.geonames.org/export/dump/NG.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "historical_migration_and_admin",
+              "reason": "新規公開取得であり、旧private原本のGit blob同一性を検証した復元ではない。GRID3境界の版、全国住所点・郵便割当は別。",
+              "next_action": "既存GRID3 2022の811境界単位と現行公式36州/FCT・LGAコードを照合。旧原本復元は別手順。"
+            }
+          ]
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "central-america-gazetteer",
+          "registry": "central-america",
+          "metadata": "registries/central-america/countries/NI/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 2609,
+            "admin_rows": 177,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 1,
+            "locality_rows": 2632,
+            "unresolved_parents": 2
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-27",
+            "source_modified_max": "2026-09-23",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/NI.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "south-america-gazetteer",
+          "registry": "south-america",
+          "metadata": "registries/south-america/countries/PE/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 47449,
+            "admin_rows": 2095,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 47493,
+            "unresolved_parents": 233
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-12",
+            "source_modified_max": "2026-09-21",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/PE.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "PM",
+      "name": "Saint Pierre and Miquelon",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "geonames-gap-snapshot",
+          "registry": "geonames-supplement",
+          "metadata": "registries/geonames-supplement/countries/PM/metadata.json",
+          "recorded_counts": {
+            "projected_rows": 16,
+            "admin_rows": 2,
+            "locality_rows": 13,
+            "address_candidates": 8,
+            "unresolved_parents": 0,
+            "country_scope_only": 8,
+            "localities_without_adm1": 8
+          },
+          "source_dates": {
+            "source_modified_min": "2010-09-20",
+            "source_modified_max": "2026-11-24",
+            "source_file": {
+              "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+              "last_modified": "Tue, 22 Dec 2026 02:59:40 GMT",
+              "url": "https://download.geonames.org/export/dump/PM.zip"
+            }
+          },
+          "known_issues": [
+            {
+              "category": "sparse_and_postal_crosswalk",
+              "reason": "地名に対する行政割当と配達先は未検証。既存INSEEの2自治体観測やLa Poste郵便表は別出典。",
+              "next_action": "INSEE 97501/97502、公式郵便・公開住所原典との有効日付き対応を検証。"
+            }
+          ]
+        },
+        {
+          "layer": "northern-admin-seeds",
+          "registry": "north-america",
+          "metadata": "registries/north-america/admin-seeds.json",
+          "recorded_counts": {},
+          "source_dates": {
+            "curated_on": "2026-10-15"
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "caribbean-gazetteer",
+          "registry": "caribbean",
+          "metadata": "registries/caribbean/countries/PR/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 2475,
+            "admin_rows": 1124,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 2499,
+            "unresolved_parents": 144
+          },
+          "source_dates": {
+            "source_modified_min": "2006-01-22",
+            "source_modified_max": "2026-09-02",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/PR.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/RS/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 9509,
+            "admin_rows": 195,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 8,
+            "locality_rows": 9514,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "2011-07-30",
+            "source_modified_max": "2026-09-02",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:34.120725+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:56:05 GMT",
+              "url": "https://download.geonames.org/export/dump/RS.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/RU/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 191954,
+            "admin_rows": 3490,
+            "ambiguous_parents": 0,
+            "country_scope_only": 146,
+            "localities_without_adm1": 11236,
+            "locality_rows": 203205,
+            "unresolved_parents": 906
+          },
+          "source_dates": {
+            "source_modified_min": "1994-04-09",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:35.395425+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:56:22 GMT",
+              "url": "https://download.geonames.org/export/dump/RU.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "asia-gazetteer",
+          "registry": "asia",
+          "metadata": "registries/asia/archives.json",
+          "recorded_counts": {
+            "address_candidates": 191954,
+            "admin_rows": 3490,
+            "ambiguous_parents": 0,
+            "country_scope_only": 146,
+            "localities_without_adm1": 11236,
+            "locality_rows": 203205,
+            "unresolved_parents": 906
+          },
+          "source_dates": {
+            "source_modified_min": "1994-04-09",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-30T17:03:47.727043+00:00",
+              "last_modified": "Wed, 30 Sep 2026 01:57:52 GMT",
+              "url": "https://download.geonames.org/export/dump/RU.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/SD/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 7871,
+            "admin_rows": 109,
+            "ambiguous_parents": 0,
+            "country_scope_only": 26,
+            "localities_without_adm1": 67,
+            "locality_rows": 8153,
+            "unresolved_parents": 42
+          },
+          "source_dates": {
+            "source_modified_min": "1993-09-24",
+            "source_modified_max": "2026-09-15",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/SD.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/SE/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 28449,
+            "admin_rows": 4525,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 5,
+            "locality_rows": 28471,
+            "unresolved_parents": 2
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-14",
+            "source_modified_max": "2026-09-21",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:43.299807+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:56:28 GMT",
+              "url": "https://download.geonames.org/export/dump/SE.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/SI/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 6579,
+            "admin_rows": 229,
+            "ambiguous_parents": 0,
+            "country_scope_only": 19,
+            "localities_without_adm1": 78,
+            "locality_rows": 6640,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1993-11-01",
+            "source_modified_max": "2026-09-20",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:43.002028+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:56:28 GMT",
+              "url": "https://download.geonames.org/export/dump/SI.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/SL/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 14385,
+            "admin_rows": 200,
+            "ambiguous_parents": 0,
+            "country_scope_only": 5,
+            "localities_without_adm1": 5,
+            "locality_rows": 14401,
+            "unresolved_parents": 260
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-09-22",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/SL.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/SN/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 11788,
+            "admin_rows": 199,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 2,
+            "locality_rows": 11789,
+            "unresolved_parents": 21
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-06",
+            "source_modified_max": "2026-09-21",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/SN.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/SO/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 4509,
+            "admin_rows": 105,
+            "ambiguous_parents": 0,
+            "country_scope_only": 6,
+            "localities_without_adm1": 6,
+            "locality_rows": 4512,
+            "unresolved_parents": 21
+          },
+          "source_dates": {
+            "source_modified_min": "1994-02-25",
+            "source_modified_max": "2026-09-15",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/SO.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/SS/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 5309,
+            "admin_rows": 38,
+            "ambiguous_parents": 0,
+            "country_scope_only": 5,
+            "localities_without_adm1": 6,
+            "locality_rows": 5341,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "2011-10-02",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/SS.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/SZ/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 703,
+            "admin_rows": 50,
+            "ambiguous_parents": 0,
+            "country_scope_only": 24,
+            "localities_without_adm1": 24,
+            "locality_rows": 703,
+            "unresolved_parents": 9
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-22",
+            "source_modified_max": "2026-09-10",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/SZ.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/TR/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 54451,
+            "admin_rows": 2614,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 216,
+            "locality_rows": 54678,
+            "unresolved_parents": 1491
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-18",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:52.119363+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:56:50 GMT",
+              "url": "https://download.geonames.org/export/dump/TR.zip"
+            }
+          },
+          "known_issues": []
+        },
+        {
+          "layer": "asia-gazetteer",
+          "registry": "asia",
+          "metadata": "registries/asia/archives.json",
+          "recorded_counts": {
+            "address_candidates": 54446,
+            "admin_rows": 2614,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 216,
+            "locality_rows": 54673,
+            "unresolved_parents": 1491
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-18",
+            "source_modified_max": "2026-09-29",
+            "source_file": {
+              "retrieved_at": "2026-09-30T17:01:56.773956+00:00",
+              "last_modified": "Wed, 30 Sep 2026 01:58:19 GMT",
+              "url": "https://download.geonames.org/export/dump/TR.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad and Tobago",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "caribbean-gazetteer",
+          "registry": "caribbean",
+          "metadata": "registries/caribbean/countries/TT/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 460,
+            "admin_rows": 51,
+            "ambiguous_parents": 0,
+            "country_scope_only": 8,
+            "localities_without_adm1": 9,
+            "locality_rows": 460,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-22",
+            "source_modified_max": "2026-04-23",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/TT.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/TZ/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 7758,
+            "admin_rows": 3844,
+            "ambiguous_parents": 0,
+            "country_scope_only": 10,
+            "localities_without_adm1": 10,
+            "locality_rows": 7758,
+            "unresolved_parents": 3
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-12",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/TZ.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "europe-gazetteer",
+          "registry": "europe",
+          "metadata": "registries/europe/countries/UA/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 33323,
+            "admin_rows": 2132,
+            "ambiguous_parents": 0,
+            "country_scope_only": 8,
+            "localities_without_adm1": 423,
+            "locality_rows": 33742,
+            "unresolved_parents": 184
+          },
+          "source_dates": {
+            "source_modified_min": "2014-06-26",
+            "source_modified_max": "2026-09-28",
+            "source_file": {
+              "retrieved_at": "2026-09-29T11:14:51.986583+00:00",
+              "last_modified": "Tue, 29 Sep 2026 01:56:56 GMT",
+              "url": "https://download.geonames.org/export/dump/UA.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/UG/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 11450,
+            "admin_rows": 3874,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 2,
+            "locality_rows": 11455,
+            "unresolved_parents": 164
+          },
+          "source_dates": {
+            "source_modified_min": "2010-08-28",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/UG.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "south-america-gazetteer",
+          "registry": "south-america",
+          "metadata": "registries/south-america/countries/UY/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 1088,
+            "admin_rows": 144,
+            "ambiguous_parents": 0,
+            "country_scope_only": 0,
+            "localities_without_adm1": 0,
+            "locality_rows": 1089,
+            "unresolved_parents": 1
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-15",
+            "source_modified_max": "2026-09-21",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/UY.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "south-america-gazetteer",
+          "registry": "south-america",
+          "metadata": "registries/south-america/countries/VE/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 25524,
+            "admin_rows": 451,
+            "ambiguous_parents": 0,
+            "country_scope_only": 1,
+            "localities_without_adm1": 1,
+            "locality_rows": 25553,
+            "unresolved_parents": 6
+          },
+          "source_dates": {
+            "source_modified_min": "1993-12-23",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-10-01",
+              "url": "https://download.geonames.org/export/dump/VE.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/ZM/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 13045,
+            "admin_rows": 120,
+            "ambiguous_parents": 0,
+            "country_scope_only": 15,
+            "localities_without_adm1": 15,
+            "locality_rows": 13131,
+            "unresolved_parents": 11
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-08",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/ZM.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "status": "review_needed",
+      "prior_evidence_layers": [
+        {
+          "layer": "africa-gazetteer",
+          "registry": "africa",
+          "metadata": "registries/africa/countries/ZW/metadata.json",
+          "recorded_counts": {
+            "address_candidates": 2099,
+            "admin_rows": 76,
+            "ambiguous_parents": 0,
+            "country_scope_only": 2,
+            "localities_without_adm1": 2,
+            "locality_rows": 2101,
+            "unresolved_parents": 3
+          },
+          "source_dates": {
+            "source_modified_min": "1994-01-08",
+            "source_modified_max": "2026-09-14",
+            "source_file": {
+              "retrieved_on": "2026-09-26",
+              "url": "https://download.geonames.org/export/dump/ZW.zip"
+            }
+          },
+          "known_issues": []
+        }
+      ],
+      "next_action": "review dated administrative code parent links and independent source evidence; never fill by name/proximity alone",
+      "freshness_verified": null,
+      "national_completeness_verified": false,
+      "deliverability_verified": false
+    }
+  ]
+}

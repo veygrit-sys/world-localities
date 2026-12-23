@@ -17,7 +17,7 @@ class CountryModulesTests(unittest.TestCase):
         self.assertEqual(250, len(entries))
         self.assertEqual("Namibia", entries["NA"]["name"])
         self.assertIn("XK", entries)
-        self.assertTrue(any(not e["paths"] for e in entries.values()))
+        self.assertTrue(all(e["paths"] for e in entries.values()))
 
     def test_one_country_does_not_validate_other_country_files(self):
         import json

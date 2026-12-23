@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "country": "PM",
+  "source": "GeoNames",
+  "license": "CC-BY-4.0",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/PM.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:59:40 GMT",
+    "http_status": 200,
+    "bytes": 20805,
+    "sha256": "2daf1b0abf00a345ee91272f74bed2d04ca4aff031212ce77766659dff77d73d"
+  },
+  "counts": {
+    "raw_rows": 522,
+    "projected_rows": 16,
+    "admin_rows": 2,
+    "locality_rows": 13,
+    "other_admin_rows": 1,
+    "station_references": 0,
+    "address_candidates": 8,
+    "unresolved_parents": 0,
+    "country_scope_only": 8,
+    "localities_without_adm1": 8,
+    "alternate_country_code_rows": 1
+  },
+  "raw_feature_class_counts": {
+    "A": 3,
+    "H": 263,
+    "L": 6,
+    "P": 13,
+    "R": 1,
+    "S": 25,
+    "T": 198,
+    "V": 13
+  },
+  "admin_level_counts": {
+    "1": 2
+  },
+  "parent_relation_counts": {
+    "country_scope_only": 8,
+    "not_assigned_for_other_feature": 1,
+    "source_admin_code": 5,
+    "source_country": 2
+  },
+  "projection_sha256": "e1ad85265a1cdc2274f87cc48adbe4ade2877ff27c45ee7a7a7f5da0d0133a6c",
+  "source_modified_min": "2010-09-20",
+  "source_modified_max": "2026-11-24",
+  "known_issues": [
+    {
+      "category": "sparse_and_postal_crosswalk",
+      "reason": "地名に対する行政割当と配達先は未検証。既存INSEEの2自治体観測やLa Poste郵便表は別出典。",
+      "next_action": "INSEE 97501/97502、公式郵便・公開住所原典との有効日付き対応を検証。"
+    }
+  ],
+  "current_official_hierarchy_verified": false,
+  "national_completeness_verified": false,
+  "deliverability_verified": false
+}
