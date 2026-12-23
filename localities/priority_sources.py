@@ -24,6 +24,9 @@ def verify_priority(folder, meta):
             if r['relation']!=('split' if len(r['targets'])>1 else 'promoted_district'):
                 raise ValueError('historical relation differs')
         return {'canton_changes':len(rows),'district_target_codes':sum(len(r['targets']) for r in rows)}
+    if code=='CD':
+        from .drc_localities import verify_drc
+        return verify_drc(folder,meta)
     if code!='NG': raise ValueError('unsupported priority code')
     p=meta['priority_sources']
     cod=read_payload(folder/'ocha-cod-ab.json.gz',meta['files']['ocha-cod-ab.json.gz'])

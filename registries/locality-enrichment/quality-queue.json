@@ -705,12 +705,33 @@
         "ambiguous_candidates": 13,
         "no_name_near_candidate": 11755
       },
-      "priority_sources": [],
+      "priority_sources": [
+        "ceni_groupements2024",
+        "civil_budget2015",
+        "grid3_health_area_reference",
+        "grid3_health_zone_reference",
+        "grid3_settlements",
+        "ocha_health_hierarchy",
+        "rgc_grid3_corroboration",
+        "rgc_localites",
+        "source_gaps"
+      ],
       "offline_verification": "passed",
       "open_issues": [
         "unresolved source parent relationships",
-        "official hierarchy, address-level precision and delivery not certified"
-      ]
+        "official hierarchy, address-level precision and delivery not certified",
+        "No nationally complete licensed current civil ADM4 polygon verified; OCHA COD-AB levels 3/4 are health only.",
+        "RGC legacy administrative labels and CENI groupement observations are source-specific candidates only.",
+        "GRID3 source UID and OCHA P-code namespaces differ; unresolved or ambiguous candidate rows retained."
+      ],
+      "drc_priority_verification": {
+        "grid3_public_points": 125726,
+        "rgc_historical_points": 30259,
+        "ocha_health_area_candidates": 115426,
+        "civil_budget2015_observations": 1596,
+        "ceni_groupement_observations": 118,
+        "grid3_rgc_unique_candidates": 5378
+      }
     },
     {
       "code": "CF",
