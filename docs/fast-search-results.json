@@ -1,0 +1,120 @@
+{
+  "real": {
+    "countries": 4,
+    "places": 40282,
+    "aliases": 96407,
+    "queries": 320,
+    "exact_equal": 320,
+    "linear_ms": {
+      "p50": 7.640321,
+      "p95": 12.709577,
+      "p99": 14.05453
+    },
+    "indexed_ms": {
+      "p50": 0.017476,
+      "p95": 0.058809,
+      "p99": 0.074843
+    },
+    "index_bytes": 12668928,
+    "input_bytes": 2034245,
+    "build_s": 1.000136400005431,
+    "peak_rss_kib": 76416
+  },
+  "picker": {
+    "summary": {
+      "country_count": 2,
+      "countries": [
+        "FR",
+        "LU"
+      ],
+      "sources": [
+        "fr-ban-48-90",
+        "fr-laposte-hexasmal",
+        "geonames-postal-20261118",
+        "lu-act-bd-adresses"
+      ],
+      "source_records": 345620,
+      "unavailable_countries": []
+    },
+    "queries": 300,
+    "equal": 300,
+    "before": {
+      "p50": 0.220444,
+      "p95": 0.539405,
+      "p99": 0.638345
+    },
+    "after": {
+      "p50": 0.249718,
+      "p95": 0.68792,
+      "p99": 0.868373
+    },
+    "bytes": 51875840,
+    "rss_kib": 134532
+  },
+  "oss": {
+    "btree": {
+      "bytes": 2174976,
+      "ms": 0.0069470430025830865
+    },
+    "fts5": {
+      "bytes": 7901184,
+      "ms": 2.343719427997712
+    },
+    "marisa": {
+      "bytes": 183704,
+      "ms": 0.007927996994112618
+    },
+    "edit_one": {
+      "pairs": 20000,
+      "equal": 20000,
+      "python_ms": 22.331265005050227,
+      "rapidfuzz_ms": 5.409928999142721
+    },
+    "zstd": {
+      "input_bytes": 1499999,
+      "compressed_bytes": 36871
+    }
+  },
+  "gis": {
+    "places": 6953,
+    "hash": "708474aca57a33d55c6aaa4a465f914c570136053fc3fc71d437972df1060476",
+    "verified": true
+  },
+  "scale": [
+    {
+      "rows": 100000,
+      "build_s": 0.12611420199391432,
+      "bytes": 3420160,
+      "p50_ms": 0.005077,
+      "p95_ms": 0.017506,
+      "p99_ms": 0.035684,
+      "correct": 1000,
+      "rss_kib": 12416
+    },
+    {
+      "rows": 1000000,
+      "build_s": 1.4037349659920437,
+      "bytes": 34430976,
+      "p50_ms": 0.006731,
+      "p95_ms": 0.017827,
+      "p99_ms": 0.136867,
+      "correct": 1000,
+      "rss_kib": 12416
+    },
+    {
+      "rows": 10000000,
+      "build_s": 14.891754690994276,
+      "bytes": 346488832,
+      "p50_ms": 0.007301,
+      "p95_ms": 0.013391,
+      "p99_ms": 0.060322,
+      "correct": 1000,
+      "rss_kib": 12288
+    }
+  ],
+  "notes": {
+    "real": "linear scan of loaded alias tuples vs indexed exact lookup, 300 positive + 20 repeated miss; combined process RSS",
+    "picker": "SQL aggregation experiment rejected; no change to existing picker",
+    "scale": "synthetic unique exact keys only, not addresses"
+  }
+}
