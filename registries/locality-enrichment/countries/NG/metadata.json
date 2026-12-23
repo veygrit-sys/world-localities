@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "code": "NG",
+  "baseline_metadata": "registries/geonames-supplement/countries/NG/metadata.json",
+  "baseline_metadata_sha256": "ea902873722c40f620eba33e3937b176026a33ae52f054cdf578cf14d0cf5a05",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/NG.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:58:58 GMT",
+    "http_status": 200,
+    "bytes": 1957941,
+    "sha256": "a800c4d9152252323534648caf9d60d9b82a0f1c20985f82673334549c6bd71b",
+    "reused_same_day_verified_snapshot": true
+  },
+  "geonames": {
+    "baseline_rows": 65444,
+    "latest_rows": 65444,
+    "source_absent_ids_retained_in_baseline": 0,
+    "baseline_unresolved_parent_rows": 684,
+    "latest_unresolved_parent_rows": 684,
+    "new_ids": 0,
+    "new_locality_ids": 0,
+    "changed_existing_ids": 0,
+    "name_updates": 0,
+    "coordinate_updates": 0,
+    "parent_improved": 0,
+    "parent_regressed": 0,
+    "raw_source_rows": 76333,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 67,
+      "sha256": "089712e8e017e6019e7272cb086770355fe81e2dce3264663ec3a49aa1a8c3ce",
+      "projection_sha256": "0789f18c92e3c9961efc3d393da5b57a3771538972702e3685491e6c276e6a72"
+    },
+    "hotosm-points.json.gz": {
+      "bytes": 692201,
+      "sha256": "0e429073d47207a6009d4f31846af0cafc6bbe236d7755d1033926fbf5778a8b",
+      "projection_sha256": "4aec7244444f92eec90e14dcc499c6f494f596cd562873074b7898ece175ab40"
+    },
+    "ocha-cod-ab.json.gz": {
+      "bytes": 28213,
+      "sha256": "f34f0e546ca7f1bf6e48a59a95ba04edb15c3fd79c7f231ac33582f09d6beecd",
+      "projection_sha256": "b231234fd1427cc71dd7878d2d906cf307e849eaaf8ed32c90d500827e6c30bc"
+    },
+    "grid3-wards.json.gz": {
+      "bytes": 163554,
+      "sha256": "165095912dc47b2e9b7de0846c26f073a4534eb29fb368478d123e81758896f2",
+      "projection_sha256": "8f580fe44320a5cfb7370fb65a08568e871250cdd28c6302825815047a2ce3a2"
+    },
+    "grid3-lagos-settlements.json.gz": {
+      "bytes": 94012,
+      "sha256": "bf2e51b26c7b5ba1df216a11ccfd40318f95bceaac70660e6294a59e34c6c5d1",
+      "projection_sha256": "fd852cc4b7220f88aac36da347174710f3946ad957b52ccf3934ada58a681fc0"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "hotosm": {
+    "code": "NG",
+    "alpha3": "NGA",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/NGA/populated_places/hotosm_nga_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_nga_populated_places",
+    "dataset_date": "[2026-12-01T00:00:00 TO 2026-12-01T23:59:59]",
+    "published_resource_size": 30935743,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "passed",
+    "retrieved_at": "Wed, 23 Dec 2026 01:22:50 GMT",
+    "last_modified": "Wed, 02 Dec 2026 08:32:24 GMT",
+    "source_bytes": 30935743,
+    "source_sha256": "e3a049c2ecccb107eb4cfc80389301996268a0be22c7e566e54534d31a384e16",
+    "snapshot": "2026-12-01",
+    "source_boundary": "FieldMaps, U.S. Department of State, OpenStreetMap (adm0 intl, 2025-07-29) (buffered +2000m, simplified 500m)",
+    "counts": {
+      "raw_features": 229896,
+      "nonpoint_excluded": 193239,
+      "accepted_source_rows": 21311,
+      "non_public_or_unnamed_excluded": 15334,
+      "scope_mismatch_excluded": 12,
+      "named_public_points": 21210,
+      "duplicate_identical_points": 101
+    },
+    "corroboration": {
+      "unique_name_near_candidates": 13031,
+      "ambiguous_candidates": 163,
+      "no_name_near_candidate": 8016
+    }
+  },
+  "priority_sources": {
+    "ocha_cod_ab": {
+      "package_url": "https://data.humdata.org/dataset/cod-ab-nga",
+      "publisher": "OCHA Nigeria / OCHA FIS / HDX; Office for the Surveyor General of the Federation of Nigeria (OSGOF), Ehealth, United Nations Cartographic Section (UNCS)",
+      "license": "CC-BY-3.0-IGO",
+      "license_url": "http://creativecommons.org/licenses/by/3.0/igo/legalcode",
+      "dataset_date": "[2019-04-17T00:00:00 TO 2025-10-30T23:59:59]",
+      "source_files": {
+        "GeoJSON": {
+          "url": "https://data.humdata.org/dataset/81ac1d38-f603-4a98-804d-325c658599a3/resource/244e0a9a-1cfc-4ceb-8866-674aad204b73/download/nga_admin_boundaries.geojson.zip",
+          "bytes": 6065993,
+          "sha256": "5689aeeb0d85883e933321d117aaebb9889f5385506eadb2970b58a42c13731e"
+        },
+        "XLSX": {
+          "url": "https://data.humdata.org/dataset/81ac1d38-f603-4a98-804d-325c658599a3/resource/3da76c47-38dd-4888-93bf-d84e57a3129e/download/nga_admin_boundaries.xlsx",
+          "bytes": 348560,
+          "sha256": "351abf10f64b0c868efd85ba7f9d913895ab06246ae36f63d7e77105eec5cc44"
+        }
+      },
+      "counts": {
+        "ADM0": 1,
+        "ADM1": 37,
+        "ADM2": 774,
+        "ADM3_raw": 1423,
+        "ADM3_ward": 714,
+        "ADM3_adm2_placeholder": 709
+      },
+      "validation": "Exact P-code, source ID, name and parent equivalence between downloaded XLSX and GeoJSON; geometry not redistributed or accuracy-certified."
+    },
+    "grid3_wards": {
+      "source_url": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/arcgis/rest/services/GRID3_NGA_operational_wards_v4_0/FeatureServer",
+      "item_id": "74cf76766bec4481aa03523e0e1fdddc",
+      "item_url": "https://www.arcgis.com/home/item.html?id=74cf76766bec4481aa03523e0e1fdddc",
+      "source_query": "1=1",
+      "count": 9335,
+      "projection_sha256": "7e235b97fee816e0e4f2a8e04b40465e1fa00cfcbdfb68f72691c9aed7051486",
+      "publisher": "GRID3 / CIESIN, Columbia University",
+      "license": "CC-BY-SA-4.0",
+      "scope": "Operational wards v4.0, not government-validated electoral boundary inventory",
+      "source_oid_is_snapshot_local": true
+    },
+    "grid3_lagos_settlements": {
+      "source_url": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/arcgis/rest/services/Settlements_in_Nigeria/FeatureServer",
+      "item_id": "73d8522d1c4d4c75be6c10fa790c685c",
+      "item_url": "https://www.arcgis.com/home/item.html?id=73d8522d1c4d4c75be6c10fa790c685c",
+      "source_query": "UPPER(statename) = 'LAGOS'",
+      "count": 1795,
+      "projection_sha256": "e757e10fe1ef46f533b6aa895647d7beafa9b3219bb18503f5c842255c8ad838",
+      "publisher": "GRID3 / CIESIN, Columbia University",
+      "license": "CC-BY-4.0",
+      "scope": "Lagos State complete source-query subset of 292438 national settlement source records, not nationwide coverage",
+      "source_oid_is_snapshot_local": true
+    },
+    "other_sources": [
+      {
+        "name": "geoBoundaries ADM1, ADM2",
+        "status": "metadata_verified",
+        "evidence": [
+          {
+            "Continent": "Africa",
+            "UNSDG-region": "Sub-Saharan Africa",
+            "UNSDG-subregion": "Western Africa",
+            "admUnitCount": "37",
+            "boundaryCanonical": "State",
+            "boundaryID": "NGA-ADM1-27671186",
+            "boundaryISO": "NGA",
+            "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "boundaryName": "Nigeria",
+            "boundarySource": "GRID3",
+            "boundarySourceURL": "https://data.grid3.org/datasets/grid3-nigeria-state-boundaries/explore?location=8.992006%2C8.685290%2C6.82",
+            "boundaryType": "ADM1",
+            "boundaryYear": "2022",
+            "boundaryYearRepresented": "2022",
+            "buildDate": "Nov 02, 2026",
+            "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1.geojson",
+            "imagePreview": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1-PREVIEW.png",
+            "licenseDetail": "",
+            "licenseSource": "https://data.grid3.org/datasets/grid3-nigeria-state-boundaries/explore?location=8.992006%2C8.685290%2C6.82",
+            "maxAreaSqKM": "72152.1974308568",
+            "maxPerimeterLengthKM": "2103.6999851507285",
+            "maxVertices": "6716",
+            "meanAreaSqKM": "24668.1687059566",
+            "meanPerimeterLengthKM": "981.5494278783523",
+            "meanVertices": "1453.0",
+            "minAreaSqKM": "3762.6170922909178",
+            "minPerimeterLengthKM": "311.06059987377375",
+            "minVertices": "125",
+            "simplifiedGeometryGeoJSON": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1_simplified.geojson",
+            "sourceDataUpdateDate": "Sun Feb 26 12:26:14 2023",
+            "staticDownloadLink": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1-all.zip",
+            "tjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1.topojson",
+            "worldBankIncomeGroup": "Lower-middle-income Countries"
+          },
+          {
+            "Continent": "Africa",
+            "UNSDG-region": "Sub-Saharan Africa",
+            "UNSDG-subregion": "Western Africa",
+            "admUnitCount": "774",
+            "boundaryCanonical": "Local Government Areas",
+            "boundaryID": "NGA-ADM2-84004449",
+            "boundaryISO": "NGA",
+            "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+            "boundaryName": "Nigeria",
+            "boundarySource": "GRID3",
+            "boundarySourceURL": "https://data.grid3.org/datasets/2bb616a49ee84f409427cc2143787113_0/explore",
+            "boundaryType": "ADM2",
+            "boundaryYear": "2022",
+            "boundaryYearRepresented": "2022",
+            "buildDate": "Nov 06, 2026",
+            "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM2/geoBoundaries-NGA-ADM2.geojson",
+            "imagePreview": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM2/geoBoundaries-NGA-ADM2-PREVIEW.png",
+            "licenseDetail": "",
+            "licenseSource": "https://data.grid3.org/datasets/2bb616a49ee84f409427cc2143787113_0/explore",
+            "maxAreaSqKM": "10752.279189794404",
+            "maxPerimeterLengthKM": "711.1791811501455",
+            "maxVertices": "2801",
+            "meanAreaSqKM": "1178.956986535945",
+            "meanPerimeterLengthKM": "174.96664560670945",
+            "meanVertices": "281.0",
+            "minAreaSqKM": "5.048226126834964",
+            "minPerimeterLengthKM": "9.798287275247874",
+            "minVertices": "44",
+            "simplifiedGeometryGeoJSON": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM2/geoBoundaries-NGA-ADM2_simplified.geojson",
+            "sourceDataUpdateDate": "Fri Feb 23 17:12:11 2024",
+            "staticDownloadLink": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM2/geoBoundaries-NGA-ADM2-all.zip",
+            "tjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NGA/ADM2/geoBoundaries-NGA-ADM2.topojson",
+            "worldBankIncomeGroup": "Lower-middle-income Countries"
+          }
+        ],
+        "note": "GRID3-derived (not independent from GRID3); ADM3 endpoint 404; not redistributed"
+      },
+      {
+        "name": "INEC",
+        "url": "https://www.inecnigeria.org/polling-units",
+        "status": "official_reference",
+        "note": "8,838 electoral wards, not comparable one-to-one to GRID3 operational geometry rows"
+      },
+      {
+        "name": "GADM",
+        "url": "https://gadm.org/license.html",
+        "status": "excluded_pending_redistribution_permission",
+        "note": "Do not publish licensed geometry as open commercial data without permission"
+      },
+      {
+        "name": "OSM",
+        "status": "included_separately_as_HOT_HDΧ",
+        "note": "ODbL source-qualified points, local LCDA not asserted as LGA"
+      }
+    ]
+  }
+}

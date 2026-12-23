@@ -61,3 +61,5 @@ python -m localities layout
 国別台帳の250コードは収集対象の管理単位で、主権国家数や全国網羅済みの国数ではありません。データの全国完全性・最新性・翻訳精度・配達可能性は別途評価します。モデル学習は未実施です。
 
 原典ごとのNOTICE・ライセンス・取得時点を確認してください。全体へ新しい一律ライセンスは付与していません。元リポジトリと固定版は [移行記録](docs/migration/README.md) に記載しています。
+
+- [88-region locality enrichment, Western Sahara and priority sources](registries/locality-enrichment/README.md)

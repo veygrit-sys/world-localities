@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "code": "DZ",
+  "baseline_metadata": "registries/africa/countries/DZ/metadata.json",
+  "baseline_metadata_sha256": "1eb3bc950a845d1060fe063e96aa6e284dcf2f0b1aeeaa71e596bb491a1fbabc",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/DZ.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 01:16:02 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:56:14 GMT",
+    "bytes": 1779853,
+    "sha256": "e0c4216d15bb57862b3fa161d2e833e373566493fb6c1572bf8ec69476c71073",
+    "reused_same_day_verified_snapshot": false
+  },
+  "geonames": {
+    "baseline_rows": 10492,
+    "latest_rows": 10493,
+    "source_absent_ids_retained_in_baseline": 0,
+    "baseline_unresolved_parent_rows": 69,
+    "latest_unresolved_parent_rows": 69,
+    "new_ids": 1,
+    "new_locality_ids": 1,
+    "changed_existing_ids": 55,
+    "name_updates": 1,
+    "coordinate_updates": 2,
+    "parent_improved": 0,
+    "parent_regressed": 0,
+    "raw_source_rows": 56017,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 50595,
+      "sha256": "79201d104e1f017a33a1ba5d0dced0360d1101654cd82431ff869943e7549c5f",
+      "projection_sha256": "8bdc85f63e5f1dd31a06d7f8d47d922810b58e04a6d560dff7a4520729e0f826"
+    },
+    "hotosm-points.json.gz": {
+      "bytes": 457217,
+      "sha256": "37db89beca2cac1248d10ae8db1460b1ac3090fbd593a7ea1419ff7911477fad",
+      "projection_sha256": "1b4c1ac1b4f9eb1c84a95104b932b7be58e3b6cf51c7f40bc74dd8bf506b7103"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "hotosm": {
+    "code": "DZ",
+    "alpha3": "DZA",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/DZA/populated_places/hotosm_dza_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_dza_populated_places",
+    "dataset_date": "[2026-10-09T00:00:00 TO 2026-10-09T23:59:59]",
+    "published_resource_size": 4067619,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "passed",
+    "retrieved_at": "Wed, 23 Dec 2026 01:23:39 GMT",
+    "last_modified": "Sat, 10 Oct 2026 16:19:35 GMT",
+    "source_bytes": 4067619,
+    "source_sha256": "288ba44bb5d2fbef0e316c1174ba48c2e69a03036780dea555eb6d0a4dd5ecea",
+    "snapshot": "2026-10-09",
+    "source_boundary": "geoBoundaries gbOpen ADM0",
+    "counts": {
+      "raw_features": 35652,
+      "nonpoint_excluded": 20245,
+      "accepted_source_rows": 10297,
+      "non_public_or_unnamed_excluded": 5110,
+      "named_public_points": 10297,
+      "duplicate_identical_points": 0
+    },
+    "corroboration": {
+      "unique_name_near_candidates": 1259,
+      "ambiguous_candidates": 8,
+      "no_name_near_candidate": 9030
+    }
+  }
+}

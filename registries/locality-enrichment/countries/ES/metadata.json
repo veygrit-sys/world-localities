@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "code": "ES",
+  "baseline_metadata": "registries/europe/countries/ES/metadata.json",
+  "baseline_metadata_sha256": "752433ef9d6f08b372c168e22520d09539f9c1d83f1f2b3856bf41c03943cea6",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/ES.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 01:16:10 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:56:22 GMT",
+    "bytes": 3333336,
+    "sha256": "81be0e02a2c9f7fd82f10b9d00850a6a1e3c2a98f7eb7ebf636b348408085d84",
+    "reused_same_day_verified_snapshot": false
+  },
+  "geonames": {
+    "baseline_rows": 39207,
+    "latest_rows": 39254,
+    "source_absent_ids_retained_in_baseline": 2,
+    "baseline_unresolved_parent_rows": 131,
+    "latest_unresolved_parent_rows": 133,
+    "new_ids": 49,
+    "new_locality_ids": 22,
+    "changed_existing_ids": 8227,
+    "name_updates": 17,
+    "coordinate_updates": 22,
+    "parent_improved": 0,
+    "parent_regressed": 0,
+    "raw_source_rows": 87472,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 867906,
+      "sha256": "2cf8808808ed5972580f297c9baa2d41d11b3fcbed871aa9656e7a45caadf39a",
+      "projection_sha256": "9d230f49493e60f0d3d2682a11d515f0619b7f1f4a4200569803eeb13f783b3e"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "hotosm": {
+    "code": "ES",
+    "alpha3": "ESP",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/ESP/populated_places/hotosm_esp_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_esp_populated_places",
+    "dataset_date": "[2026-10-08T00:00:00 TO 2026-10-08T23:59:59]",
+    "published_resource_size": 40682902,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "deferred_size",
+    "reason": "source ZIP exceeds 40 MB per-region intake cap"
+  }
+}

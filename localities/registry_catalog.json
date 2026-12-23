@@ -70,6 +70,12 @@
       "path": "registries/geonames-supplement",
       "role": "cross_region_supplement",
       "scope": "Source-pinned locality gap acquisitions across regions, including Antarctica"
+    },
+    {
+      "id": "locality-enrichment",
+      "path": "registries/locality-enrichment",
+      "role": "cross_region_supplement",
+      "scope": "88 source-quality queue codes; source-specific locality and priority evidence"
     }
   ],
   "shared_components": [
@@ -81,7 +87,8 @@
         "registries/south-america/build.py",
         "registries/south-america/publication.py",
         "registries/south-america/query.py",
-        "localities/geonames_supplement.py"
+        "localities/geonames_supplement.py",
+        "localities/locality_enrichment.py"
       ]
     },
     {

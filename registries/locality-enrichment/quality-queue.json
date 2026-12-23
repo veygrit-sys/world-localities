@@ -1,0 +1,3537 @@
+{
+  "date": "2026-12-23",
+  "scope": "existing source-quality queue 88 including EH",
+  "country_count": 88,
+  "geonames_totals": {
+    "baseline_rows": 1637846,
+    "latest_rows": 1639141,
+    "source_absent_ids_retained_in_baseline": 136,
+    "baseline_unresolved_parent_rows": 18815,
+    "latest_unresolved_parent_rows": 18837,
+    "new_ids": 1431,
+    "new_locality_ids": 1061,
+    "changed_existing_ids": 52191,
+    "name_updates": 2941,
+    "coordinate_updates": 2439,
+    "parent_improved": 85,
+    "parent_regressed": 46,
+    "raw_source_rows": 4066635
+  },
+  "hot_totals": {
+    "raw_features": 4506838,
+    "accepted_source_rows": 724949,
+    "nonpoint_excluded": 3172323,
+    "non_public_or_unnamed_excluded": 597113,
+    "named_public_points": 722961,
+    "duplicate_identical_points": 1988,
+    "unique_name_near_candidates": 314149,
+    "ambiguous_candidates": 2553,
+    "no_name_near_candidate": 406259,
+    "scope_mismatch_excluded": 12453
+  },
+  "hot_status_counts": {
+    "passed": 81,
+    "failed": 1,
+    "deferred_size": 6
+  },
+  "countries": [
+    {
+      "code": "AL",
+      "geonames": {
+        "baseline_rows": 5174,
+        "latest_rows": 5176,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 22,
+        "latest_unresolved_parent_rows": 22,
+        "new_ids": 2,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 50,
+        "name_updates": 0,
+        "coordinate_updates": 1,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 9420,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 21680,
+        "accepted_source_rows": 4424,
+        "nonpoint_excluded": 17131,
+        "non_public_or_unnamed_excluded": 125,
+        "named_public_points": 4424,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 2492,
+        "ambiguous_candidates": 37,
+        "no_name_near_candidate": 1895
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "AM",
+      "geonames": {
+        "baseline_rows": 2427,
+        "latest_rows": 2428,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 18,
+        "latest_unresolved_parent_rows": 30,
+        "new_ids": 1,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 1009,
+        "name_updates": 39,
+        "coordinate_updates": 20,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 32462,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 8151,
+        "accepted_source_rows": 1099,
+        "nonpoint_excluded": 7042,
+        "non_public_or_unnamed_excluded": 8,
+        "scope_mismatch_excluded": 2,
+        "named_public_points": 1099,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1008,
+        "ambiguous_candidates": 7,
+        "no_name_near_candidate": 84
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "AO",
+      "geonames": {
+        "baseline_rows": 19914,
+        "latest_rows": 19913,
+        "source_absent_ids_retained_in_baseline": 1,
+        "baseline_unresolved_parent_rows": 631,
+        "latest_unresolved_parent_rows": 629,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 27,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 2,
+        "parent_regressed": 0,
+        "raw_source_rows": 74081,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 31380,
+        "nonpoint_excluded": 24848,
+        "accepted_source_rows": 3415,
+        "non_public_or_unnamed_excluded": 3117,
+        "named_public_points": 3415,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 2677,
+        "ambiguous_candidates": 32,
+        "no_name_near_candidate": 706
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "AR",
+      "geonames": {
+        "baseline_rows": 15496,
+        "latest_rows": 15496,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 1,
+        "latest_unresolved_parent_rows": 1,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 16,
+        "name_updates": 2,
+        "coordinate_updates": 11,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 59098,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 57368,
+        "non_public_or_unnamed_excluded": 14955,
+        "nonpoint_excluded": 34524,
+        "accepted_source_rows": 7889,
+        "named_public_points": 7889,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 5390,
+        "ambiguous_candidates": 14,
+        "no_name_near_candidate": 2485
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "AT",
+      "geonames": {
+        "baseline_rows": 23601,
+        "latest_rows": 23610,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 32,
+        "latest_unresolved_parent_rows": 0,
+        "new_ids": 9,
+        "new_locality_ids": 2,
+        "changed_existing_ids": 15991,
+        "name_updates": 111,
+        "coordinate_updates": 251,
+        "parent_improved": 32,
+        "parent_regressed": 0,
+        "raw_source_rows": 52921,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 117183,
+        "nonpoint_excluded": 89687,
+        "accepted_source_rows": 22170,
+        "non_public_or_unnamed_excluded": 5326,
+        "named_public_points": 22170,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 15411,
+        "ambiguous_candidates": 48,
+        "no_name_near_candidate": 6711
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "AZ",
+      "geonames": {
+        "baseline_rows": 5397,
+        "latest_rows": 5397,
+        "source_absent_ids_retained_in_baseline": 1,
+        "baseline_unresolved_parent_rows": 20,
+        "latest_unresolved_parent_rows": 21,
+        "new_ids": 1,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 377,
+        "name_updates": 48,
+        "coordinate_updates": 42,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 10156,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 10496,
+        "non_public_or_unnamed_excluded": 312,
+        "nonpoint_excluded": 5644,
+        "accepted_source_rows": 4535,
+        "scope_mismatch_excluded": 5,
+        "named_public_points": 4535,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3451,
+        "ambiguous_candidates": 26,
+        "no_name_near_candidate": 1058
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BA",
+      "geonames": {
+        "baseline_rows": 22152,
+        "latest_rows": 22155,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 342,
+        "latest_unresolved_parent_rows": 342,
+        "new_ids": 3,
+        "new_locality_ids": 2,
+        "changed_existing_ids": 604,
+        "name_updates": 19,
+        "coordinate_updates": 0,
+        "parent_improved": 13,
+        "parent_regressed": 8,
+        "raw_source_rows": 51892,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 89561,
+        "nonpoint_excluded": 78696,
+        "accepted_source_rows": 9943,
+        "scope_mismatch_excluded": 3,
+        "non_public_or_unnamed_excluded": 919,
+        "named_public_points": 9943,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 7796,
+        "ambiguous_candidates": 240,
+        "no_name_near_candidate": 1907
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BF",
+      "geonames": {
+        "baseline_rows": 10509,
+        "latest_rows": 10538,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 102,
+        "latest_unresolved_parent_rows": 102,
+        "new_ids": 29,
+        "new_locality_ids": 29,
+        "changed_existing_ids": 73,
+        "name_updates": 46,
+        "coordinate_updates": 70,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 12256,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 245178,
+        "nonpoint_excluded": 228574,
+        "accepted_source_rows": 8358,
+        "non_public_or_unnamed_excluded": 8242,
+        "scope_mismatch_excluded": 4,
+        "named_public_points": 8358,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 4352,
+        "ambiguous_candidates": 13,
+        "no_name_near_candidate": 3993
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BG",
+      "geonames": {
+        "baseline_rows": 10185,
+        "latest_rows": 10186,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 77,
+        "latest_unresolved_parent_rows": 77,
+        "new_ids": 1,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 144,
+        "name_updates": 5,
+        "coordinate_updates": 20,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 18427,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 20474,
+        "accepted_source_rows": 6938,
+        "nonpoint_excluded": 13505,
+        "non_public_or_unnamed_excluded": 31,
+        "named_public_points": 6938,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 5002,
+        "ambiguous_candidates": 36,
+        "no_name_near_candidate": 1900
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BI",
+      "geonames": {
+        "baseline_rows": 9746,
+        "latest_rows": 9746,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 349,
+        "latest_unresolved_parent_rows": 349,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 1,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 14134,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 3511,
+        "accepted_source_rows": 1602,
+        "nonpoint_excluded": 1305,
+        "non_public_or_unnamed_excluded": 604,
+        "named_public_points": 1602,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1154,
+        "ambiguous_candidates": 32,
+        "no_name_near_candidate": 416
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BJ",
+      "geonames": {
+        "baseline_rows": 4391,
+        "latest_rows": 4391,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 23,
+        "latest_unresolved_parent_rows": 23,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 1,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 5978,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 27180,
+        "nonpoint_excluded": 13981,
+        "accepted_source_rows": 11768,
+        "non_public_or_unnamed_excluded": 1425,
+        "scope_mismatch_excluded": 6,
+        "named_public_points": 11768,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 595,
+        "ambiguous_candidates": 2,
+        "no_name_near_candidate": 11171
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BM",
+      "geonames": {
+        "baseline_rows": 43,
+        "latest_rows": 43,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 0,
+        "latest_unresolved_parent_rows": 0,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 677,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 36,
+        "nonpoint_excluded": 26,
+        "accepted_source_rows": 8,
+        "scope_mismatch_excluded": 2,
+        "named_public_points": 8,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 5
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BO",
+      "geonames": {
+        "baseline_rows": 26567,
+        "latest_rows": 26567,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 259,
+        "latest_unresolved_parent_rows": 259,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 8,
+        "name_updates": 3,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 40411,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 34428,
+        "nonpoint_excluded": 13693,
+        "accepted_source_rows": 17771,
+        "non_public_or_unnamed_excluded": 2958,
+        "scope_mismatch_excluded": 6,
+        "named_public_points": 17771,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 8295,
+        "ambiguous_candidates": 47,
+        "no_name_near_candidate": 9429
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BR",
+      "geonames": {
+        "baseline_rows": 78068,
+        "latest_rows": 78068,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 18,
+        "latest_unresolved_parent_rows": 18,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 168,
+        "name_updates": 152,
+        "coordinate_updates": 1,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 235530,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "failed",
+      "hot_reason": "conflicting duplicate OSM identity",
+      "hot_counts": {},
+      "hot_corroboration": {},
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "HOT source not admitted: conflicting duplicate OSM identity",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BS",
+      "geonames": {
+        "baseline_rows": 396,
+        "latest_rows": 397,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 8,
+        "latest_unresolved_parent_rows": 7,
+        "new_ids": 1,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 47,
+        "name_updates": 8,
+        "coordinate_updates": 1,
+        "parent_improved": 1,
+        "parent_regressed": 0,
+        "raw_source_rows": 2487,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 862,
+        "nonpoint_excluded": 657,
+        "accepted_source_rows": 191,
+        "scope_mismatch_excluded": 5,
+        "non_public_or_unnamed_excluded": 9,
+        "named_public_points": 191,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 84,
+        "ambiguous_candidates": 1,
+        "no_name_near_candidate": 106
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "BY",
+      "geonames": {
+        "baseline_rows": 27042,
+        "latest_rows": 27129,
+        "source_absent_ids_retained_in_baseline": 23,
+        "baseline_unresolved_parent_rows": 1331,
+        "latest_unresolved_parent_rows": 1316,
+        "new_ids": 110,
+        "new_locality_ids": 109,
+        "changed_existing_ids": 1940,
+        "name_updates": 459,
+        "coordinate_updates": 349,
+        "parent_improved": 9,
+        "parent_regressed": 0,
+        "raw_source_rows": 37500,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 129275,
+        "nonpoint_excluded": 106537,
+        "accepted_source_rows": 22025,
+        "non_public_or_unnamed_excluded": 706,
+        "scope_mismatch_excluded": 7,
+        "named_public_points": 22025,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 5686,
+        "ambiguous_candidates": 20,
+        "no_name_near_candidate": 16319
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CD",
+      "geonames": {
+        "baseline_rows": 37672,
+        "latest_rows": 37672,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 172,
+        "latest_unresolved_parent_rows": 172,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 66786,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 274742,
+        "non_public_or_unnamed_excluded": 89348,
+        "nonpoint_excluded": 168951,
+        "accepted_source_rows": 16428,
+        "scope_mismatch_excluded": 15,
+        "named_public_points": 16428,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 4660,
+        "ambiguous_candidates": 13,
+        "no_name_near_candidate": 11755
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CF",
+      "geonames": {
+        "baseline_rows": 5800,
+        "latest_rows": 5800,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 136,
+        "latest_unresolved_parent_rows": 136,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 20,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 15480,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 44069,
+        "nonpoint_excluded": 17753,
+        "non_public_or_unnamed_excluded": 22025,
+        "accepted_source_rows": 4287,
+        "scope_mismatch_excluded": 4,
+        "named_public_points": 4287,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1218,
+        "ambiguous_candidates": 9,
+        "no_name_near_candidate": 3060
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CI",
+      "geonames": {
+        "baseline_rows": 12376,
+        "latest_rows": 12377,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 101,
+        "latest_unresolved_parent_rows": 101,
+        "new_ids": 1,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 8,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 19254,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 55189,
+        "accepted_source_rows": 9324,
+        "nonpoint_excluded": 34003,
+        "non_public_or_unnamed_excluded": 11841,
+        "scope_mismatch_excluded": 21,
+        "named_public_points": 9324,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 5523,
+        "ambiguous_candidates": 12,
+        "no_name_near_candidate": 3789
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CM",
+      "geonames": {
+        "baseline_rows": 14469,
+        "latest_rows": 14469,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 119,
+        "latest_unresolved_parent_rows": 119,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 2,
+        "name_updates": 0,
+        "coordinate_updates": 1,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 24061,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 160950,
+        "accepted_source_rows": 11827,
+        "nonpoint_excluded": 147368,
+        "non_public_or_unnamed_excluded": 1747,
+        "scope_mismatch_excluded": 8,
+        "named_public_points": 11827,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3710,
+        "ambiguous_candidates": 25,
+        "no_name_near_candidate": 8092
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CO",
+      "geonames": {
+        "baseline_rows": 37464,
+        "latest_rows": 37464,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 79,
+        "latest_unresolved_parent_rows": 84,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 24,
+        "name_updates": 6,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 5,
+        "raw_source_rows": 82096,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 59688,
+        "accepted_source_rows": 15190,
+        "nonpoint_excluded": 41845,
+        "non_public_or_unnamed_excluded": 2645,
+        "scope_mismatch_excluded": 8,
+        "named_public_points": 15190,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 4025,
+        "ambiguous_candidates": 73,
+        "no_name_near_candidate": 11092
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CR",
+      "geonames": {
+        "baseline_rows": 6466,
+        "latest_rows": 6466,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 1,
+        "latest_unresolved_parent_rows": 1,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 21428,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 8943,
+        "nonpoint_excluded": 5405,
+        "accepted_source_rows": 3477,
+        "non_public_or_unnamed_excluded": 61,
+        "named_public_points": 3477,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 2122,
+        "ambiguous_candidates": 4,
+        "no_name_near_candidate": 1351
+      },
+      "priority_sources": [
+        "canton_crosswalk"
+      ],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CU",
+      "geonames": {
+        "baseline_rows": 16269,
+        "latest_rows": 16269,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 59,
+        "latest_unresolved_parent_rows": 59,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 46802,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 18110,
+        "accepted_source_rows": 6231,
+        "nonpoint_excluded": 11271,
+        "non_public_or_unnamed_excluded": 606,
+        "scope_mismatch_excluded": 2,
+        "named_public_points": 6231,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 4601,
+        "ambiguous_candidates": 266,
+        "no_name_near_candidate": 1364
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CV",
+      "geonames": {
+        "baseline_rows": 2901,
+        "latest_rows": 2901,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 106,
+        "latest_unresolved_parent_rows": 106,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 3,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 7435,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 764,
+        "nonpoint_excluded": 247,
+        "accepted_source_rows": 478,
+        "non_public_or_unnamed_excluded": 39,
+        "named_public_points": 478,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 327,
+        "ambiguous_candidates": 9,
+        "no_name_near_candidate": 142
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "CY",
+      "geonames": {
+        "baseline_rows": 1448,
+        "latest_rows": 1450,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 4,
+        "latest_unresolved_parent_rows": 4,
+        "new_ids": 2,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 18,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 7700,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 3762,
+        "nonpoint_excluded": 3064,
+        "accepted_source_rows": 675,
+        "non_public_or_unnamed_excluded": 23,
+        "named_public_points": 675,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 580,
+        "ambiguous_candidates": 9,
+        "no_name_near_candidate": 86
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "DE",
+      "geonames": {
+        "baseline_rows": 95177,
+        "latest_rows": 95315,
+        "source_absent_ids_retained_in_baseline": 33,
+        "baseline_unresolved_parent_rows": 191,
+        "latest_unresolved_parent_rows": 191,
+        "new_ids": 171,
+        "new_locality_ids": 162,
+        "changed_existing_ids": 1984,
+        "name_updates": 209,
+        "coordinate_updates": 417,
+        "parent_improved": 1,
+        "parent_regressed": 0,
+        "raw_source_rows": 222372,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "deferred_size",
+      "hot_reason": "source ZIP exceeds 40 MB per-region intake cap",
+      "hot_counts": {},
+      "hot_corroboration": {},
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "HOT source not admitted: source ZIP exceeds 40 MB per-region intake cap",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "DZ",
+      "geonames": {
+        "baseline_rows": 10492,
+        "latest_rows": 10493,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 69,
+        "latest_unresolved_parent_rows": 69,
+        "new_ids": 1,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 55,
+        "name_updates": 1,
+        "coordinate_updates": 2,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 56017,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 35652,
+        "nonpoint_excluded": 20245,
+        "accepted_source_rows": 10297,
+        "non_public_or_unnamed_excluded": 5110,
+        "named_public_points": 10297,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1259,
+        "ambiguous_candidates": 8,
+        "no_name_near_candidate": 9030
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "EC",
+      "geonames": {
+        "baseline_rows": 12746,
+        "latest_rows": 12746,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 30,
+        "latest_unresolved_parent_rows": 30,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 11,
+        "name_updates": 0,
+        "coordinate_updates": 3,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 21435,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 28020,
+        "nonpoint_excluded": 10476,
+        "accepted_source_rows": 16640,
+        "non_public_or_unnamed_excluded": 902,
+        "scope_mismatch_excluded": 2,
+        "named_public_points": 16640,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3990,
+        "ambiguous_candidates": 31,
+        "no_name_near_candidate": 12619
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "EG",
+      "geonames": {
+        "baseline_rows": 12290,
+        "latest_rows": 12289,
+        "source_absent_ids_retained_in_baseline": 1,
+        "baseline_unresolved_parent_rows": 23,
+        "latest_unresolved_parent_rows": 23,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 20,
+        "name_updates": 1,
+        "coordinate_updates": 10,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 35031,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 16584,
+        "nonpoint_excluded": 14639,
+        "accepted_source_rows": 1556,
+        "non_public_or_unnamed_excluded": 382,
+        "scope_mismatch_excluded": 7,
+        "named_public_points": 1556,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 764,
+        "ambiguous_candidates": 8,
+        "no_name_near_candidate": 784
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "EH",
+      "geonames": {
+        "baseline_rows": 51,
+        "latest_rows": 51,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 50,
+        "latest_unresolved_parent_rows": 50,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 1,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 2286,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 994,
+        "accepted_source_rows": 77,
+        "nonpoint_excluded": 814,
+        "non_public_or_unnamed_excluded": 103,
+        "named_public_points": 77,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 24,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 53
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "ES",
+      "geonames": {
+        "baseline_rows": 39207,
+        "latest_rows": 39254,
+        "source_absent_ids_retained_in_baseline": 2,
+        "baseline_unresolved_parent_rows": 131,
+        "latest_unresolved_parent_rows": 133,
+        "new_ids": 49,
+        "new_locality_ids": 22,
+        "changed_existing_ids": 8227,
+        "name_updates": 17,
+        "coordinate_updates": 22,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 87472,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "deferred_size",
+      "hot_reason": "source ZIP exceeds 40 MB per-region intake cap",
+      "hot_counts": {},
+      "hot_corroboration": {},
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "HOT source not admitted: source ZIP exceeds 40 MB per-region intake cap",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "ET",
+      "geonames": {
+        "baseline_rows": 11589,
+        "latest_rows": 11588,
+        "source_absent_ids_retained_in_baseline": 1,
+        "baseline_unresolved_parent_rows": 257,
+        "latest_unresolved_parent_rows": 257,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 10,
+        "name_updates": 3,
+        "coordinate_updates": 3,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 21067,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 87970,
+        "nonpoint_excluded": 76764,
+        "non_public_or_unnamed_excluded": 7713,
+        "accepted_source_rows": 3489,
+        "scope_mismatch_excluded": 4,
+        "named_public_points": 3489,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1489,
+        "ambiguous_candidates": 4,
+        "no_name_near_candidate": 1996
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "FI",
+      "geonames": {
+        "baseline_rows": 29753,
+        "latest_rows": 29757,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 50,
+        "latest_unresolved_parent_rows": 50,
+        "new_ids": 4,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 1489,
+        "name_updates": 350,
+        "coordinate_updates": 55,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 552806,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 164077,
+        "nonpoint_excluded": 151497,
+        "accepted_source_rows": 10530,
+        "non_public_or_unnamed_excluded": 2050,
+        "named_public_points": 10530,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 9260,
+        "ambiguous_candidates": 73,
+        "no_name_near_candidate": 1197
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "FO",
+      "geonames": {
+        "baseline_rows": 224,
+        "latest_rows": 225,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 3,
+        "latest_unresolved_parent_rows": 3,
+        "new_ids": 1,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 9,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 1902,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 1640,
+        "accepted_source_rows": 131,
+        "nonpoint_excluded": 1504,
+        "non_public_or_unnamed_excluded": 5,
+        "named_public_points": 131,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 122,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 9
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GA",
+      "geonames": {
+        "baseline_rows": 3995,
+        "latest_rows": 3995,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 2,
+        "latest_unresolved_parent_rows": 2,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 28,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 6903,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 4715,
+        "nonpoint_excluded": 3362,
+        "accepted_source_rows": 976,
+        "non_public_or_unnamed_excluded": 377,
+        "named_public_points": 976,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 201,
+        "ambiguous_candidates": 2,
+        "no_name_near_candidate": 773
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GB",
+      "geonames": {
+        "baseline_rows": 55594,
+        "latest_rows": 55626,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 19,
+        "latest_unresolved_parent_rows": 19,
+        "new_ids": 32,
+        "new_locality_ids": 19,
+        "changed_existing_ids": 126,
+        "name_updates": 18,
+        "coordinate_updates": 8,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 109204,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "deferred_size",
+      "hot_reason": "source ZIP exceeds 40 MB per-region intake cap",
+      "hot_counts": {},
+      "hot_corroboration": {},
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "HOT source not admitted: source ZIP exceeds 40 MB per-region intake cap",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GE",
+      "geonames": {
+        "baseline_rows": 5519,
+        "latest_rows": 5524,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 581,
+        "latest_unresolved_parent_rows": 590,
+        "new_ids": 5,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 161,
+        "name_updates": 24,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 9469,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 19515,
+        "accepted_source_rows": 4305,
+        "nonpoint_excluded": 15093,
+        "non_public_or_unnamed_excluded": 117,
+        "named_public_points": 4305,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3466,
+        "ambiguous_candidates": 44,
+        "no_name_near_candidate": 795
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GG",
+      "geonames": {
+        "baseline_rows": 274,
+        "latest_rows": 275,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 214,
+        "latest_unresolved_parent_rows": 214,
+        "new_ids": 1,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 8,
+        "name_updates": 0,
+        "coordinate_updates": 1,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 859,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 227,
+        "nonpoint_excluded": 205,
+        "accepted_source_rows": 22,
+        "named_public_points": 22,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 12,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 10
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GH",
+      "geonames": {
+        "baseline_rows": 16289,
+        "latest_rows": 16290,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 49,
+        "latest_unresolved_parent_rows": 49,
+        "new_ids": 1,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 15,
+        "name_updates": 1,
+        "coordinate_updates": 2,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 23676,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 32755,
+        "accepted_source_rows": 8377,
+        "nonpoint_excluded": 21237,
+        "non_public_or_unnamed_excluded": 3133,
+        "scope_mismatch_excluded": 8,
+        "named_public_points": 8377,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 2565,
+        "ambiguous_candidates": 26,
+        "no_name_near_candidate": 5786
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GL",
+      "geonames": {
+        "baseline_rows": 281,
+        "latest_rows": 281,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 37,
+        "latest_unresolved_parent_rows": 37,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 7581,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 529,
+        "non_public_or_unnamed_excluded": 57,
+        "nonpoint_excluded": 291,
+        "accepted_source_rows": 164,
+        "scope_mismatch_excluded": 17,
+        "named_public_points": 164,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 90,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 74
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GN",
+      "geonames": {
+        "baseline_rows": 7166,
+        "latest_rows": 7165,
+        "source_absent_ids_retained_in_baseline": 1,
+        "baseline_unresolved_parent_rows": 236,
+        "latest_unresolved_parent_rows": 236,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 8,
+        "name_updates": 1,
+        "coordinate_updates": 1,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 10882,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 73311,
+        "nonpoint_excluded": 55862,
+        "non_public_or_unnamed_excluded": 5634,
+        "accepted_source_rows": 11779,
+        "scope_mismatch_excluded": 36,
+        "named_public_points": 11779,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 2954,
+        "ambiguous_candidates": 5,
+        "no_name_near_candidate": 8820
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GQ",
+      "geonames": {
+        "baseline_rows": 2166,
+        "latest_rows": 2166,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 2042,
+        "latest_unresolved_parent_rows": 2041,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 13,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 1,
+        "parent_regressed": 0,
+        "raw_source_rows": 4398,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 2387,
+        "nonpoint_excluded": 1260,
+        "non_public_or_unnamed_excluded": 953,
+        "accepted_source_rows": 173,
+        "scope_mismatch_excluded": 1,
+        "named_public_points": 173,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 85,
+        "ambiguous_candidates": 4,
+        "no_name_near_candidate": 84
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GR",
+      "geonames": {
+        "baseline_rows": 16126,
+        "latest_rows": 16128,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 6,
+        "latest_unresolved_parent_rows": 6,
+        "new_ids": 2,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 630,
+        "name_updates": 4,
+        "coordinate_updates": 1,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 37074,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 47360,
+        "accepted_source_rows": 12465,
+        "nonpoint_excluded": 34758,
+        "non_public_or_unnamed_excluded": 137,
+        "named_public_points": 12465,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 10576,
+        "ambiguous_candidates": 54,
+        "no_name_near_candidate": 1835
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "GT",
+      "geonames": {
+        "baseline_rows": 17363,
+        "latest_rows": 17363,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 6,
+        "latest_unresolved_parent_rows": 6,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 38,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 36721,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 15368,
+        "accepted_source_rows": 7277,
+        "nonpoint_excluded": 7210,
+        "non_public_or_unnamed_excluded": 881,
+        "named_public_points": 7277,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 5245,
+        "ambiguous_candidates": 34,
+        "no_name_near_candidate": 1998
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "HR",
+      "geonames": {
+        "baseline_rows": 12226,
+        "latest_rows": 12228,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 21,
+        "latest_unresolved_parent_rows": 26,
+        "new_ids": 2,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 113,
+        "name_updates": 2,
+        "coordinate_updates": 3,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 26639,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 66458,
+        "accepted_source_rows": 19859,
+        "nonpoint_excluded": 45853,
+        "non_public_or_unnamed_excluded": 746,
+        "named_public_points": 19859,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 8903,
+        "ambiguous_candidates": 125,
+        "no_name_near_candidate": 10831
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "HT",
+      "geonames": {
+        "baseline_rows": 11716,
+        "latest_rows": 11716,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 617,
+        "latest_unresolved_parent_rows": 617,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 34,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 16608,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 12111,
+        "nonpoint_excluded": 7732,
+        "accepted_source_rows": 3993,
+        "non_public_or_unnamed_excluded": 377,
+        "scope_mismatch_excluded": 9,
+        "named_public_points": 3993,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 2842,
+        "ambiguous_candidates": 27,
+        "no_name_near_candidate": 1124
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "HU",
+      "geonames": {
+        "baseline_rows": 16244,
+        "latest_rows": 16245,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 156,
+        "latest_unresolved_parent_rows": 156,
+        "new_ids": 1,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 175,
+        "name_updates": 3,
+        "coordinate_updates": 3,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 24789,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 12038,
+        "nonpoint_excluded": 7209,
+        "accepted_source_rows": 4753,
+        "non_public_or_unnamed_excluded": 76,
+        "named_public_points": 4753,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3786,
+        "ambiguous_candidates": 11,
+        "no_name_near_candidate": 956
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "IE",
+      "geonames": {
+        "baseline_rows": 12202,
+        "latest_rows": 12300,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 5,
+        "latest_unresolved_parent_rows": 5,
+        "new_ids": 98,
+        "new_locality_ids": 29,
+        "changed_existing_ids": 44,
+        "name_updates": 22,
+        "coordinate_updates": 11,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 29965,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 105331,
+        "nonpoint_excluded": 102687,
+        "accepted_source_rows": 2622,
+        "non_public_or_unnamed_excluded": 22,
+        "named_public_points": 2622,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1585,
+        "ambiguous_candidates": 22,
+        "no_name_near_candidate": 1015
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "IS",
+      "geonames": {
+        "baseline_rows": 439,
+        "latest_rows": 441,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 1,
+        "latest_unresolved_parent_rows": 1,
+        "new_ids": 2,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 38,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 16296,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 801,
+        "nonpoint_excluded": 622,
+        "accepted_source_rows": 127,
+        "non_public_or_unnamed_excluded": 49,
+        "scope_mismatch_excluded": 3,
+        "named_public_points": 127,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 92,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 35
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "IT",
+      "geonames": {
+        "baseline_rows": 71583,
+        "latest_rows": 71603,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 21,
+        "latest_unresolved_parent_rows": 21,
+        "new_ids": 20,
+        "new_locality_ids": 8,
+        "changed_existing_ids": 2370,
+        "name_updates": 12,
+        "coordinate_updates": 3,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 124060,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "deferred_size",
+      "hot_reason": "source ZIP exceeds 40 MB per-region intake cap",
+      "hot_counts": {},
+      "hot_corroboration": {},
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "HOT source not admitted: source ZIP exceeds 40 MB per-region intake cap",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "KE",
+      "geonames": {
+        "baseline_rows": 9381,
+        "latest_rows": 9381,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 71,
+        "latest_unresolved_parent_rows": 71,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 14,
+        "name_updates": 2,
+        "coordinate_updates": 3,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 31490,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 34978,
+        "accepted_source_rows": 9421,
+        "nonpoint_excluded": 24779,
+        "non_public_or_unnamed_excluded": 772,
+        "scope_mismatch_excluded": 6,
+        "named_public_points": 9421,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1832,
+        "ambiguous_candidates": 30,
+        "no_name_near_candidate": 7559
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "LR",
+      "geonames": {
+        "baseline_rows": 7187,
+        "latest_rows": 7187,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 624,
+        "latest_unresolved_parent_rows": 624,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 1,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 8825,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 34711,
+        "nonpoint_excluded": 18987,
+        "accepted_source_rows": 12996,
+        "non_public_or_unnamed_excluded": 2697,
+        "scope_mismatch_excluded": 31,
+        "named_public_points": 12996,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3277,
+        "ambiguous_candidates": 32,
+        "no_name_near_candidate": 9687
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "LS",
+      "geonames": {
+        "baseline_rows": 559,
+        "latest_rows": 560,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 371,
+        "latest_unresolved_parent_rows": 371,
+        "new_ids": 1,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 3,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 1450,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 19976,
+        "nonpoint_excluded": 14298,
+        "accepted_source_rows": 4966,
+        "non_public_or_unnamed_excluded": 712,
+        "named_public_points": 4966,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 112,
+        "ambiguous_candidates": 2,
+        "no_name_near_candidate": 4852
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "LV",
+      "geonames": {
+        "baseline_rows": 8497,
+        "latest_rows": 8500,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 52,
+        "latest_unresolved_parent_rows": 53,
+        "new_ids": 3,
+        "new_locality_ids": 2,
+        "changed_existing_ids": 143,
+        "name_updates": 0,
+        "coordinate_updates": 6,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 30949,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 102549,
+        "nonpoint_excluded": 26695,
+        "accepted_source_rows": 8428,
+        "non_public_or_unnamed_excluded": 67426,
+        "named_public_points": 8428,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 5968,
+        "ambiguous_candidates": 139,
+        "no_name_near_candidate": 2321
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "LY",
+      "geonames": {
+        "baseline_rows": 969,
+        "latest_rows": 969,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 23,
+        "latest_unresolved_parent_rows": 23,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 13,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 22226,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 3117,
+        "nonpoint_excluded": 2178,
+        "accepted_source_rows": 901,
+        "non_public_or_unnamed_excluded": 38,
+        "named_public_points": 901,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 336,
+        "ambiguous_candidates": 4,
+        "no_name_near_candidate": 561
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "MA",
+      "geonames": {
+        "baseline_rows": 49618,
+        "latest_rows": 49618,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 991,
+        "latest_unresolved_parent_rows": 991,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 153873,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 54684,
+        "nonpoint_excluded": 37644,
+        "accepted_source_rows": 12278,
+        "non_public_or_unnamed_excluded": 4759,
+        "scope_mismatch_excluded": 3,
+        "named_public_points": 12278,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3044,
+        "ambiguous_candidates": 13,
+        "no_name_near_candidate": 9221
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "MG",
+      "geonames": {
+        "baseline_rows": 43368,
+        "latest_rows": 43368,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 265,
+        "latest_unresolved_parent_rows": 265,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 50973,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 237738,
+        "nonpoint_excluded": 164162,
+        "accepted_source_rows": 19682,
+        "non_public_or_unnamed_excluded": 53887,
+        "scope_mismatch_excluded": 7,
+        "named_public_points": 19682,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3674,
+        "ambiguous_candidates": 12,
+        "no_name_near_candidate": 15996
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "MK",
+      "geonames": {
+        "baseline_rows": 2869,
+        "latest_rows": 2870,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 127,
+        "latest_unresolved_parent_rows": 128,
+        "new_ids": 1,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 193,
+        "name_updates": 3,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 25482,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 6966,
+        "nonpoint_excluded": 5165,
+        "accepted_source_rows": 1771,
+        "non_public_or_unnamed_excluded": 30,
+        "named_public_points": 1771,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1630,
+        "ambiguous_candidates": 6,
+        "no_name_near_candidate": 135
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "ML",
+      "geonames": {
+        "baseline_rows": 15972,
+        "latest_rows": 16089,
+        "source_absent_ids_retained_in_baseline": 16,
+        "baseline_unresolved_parent_rows": 1217,
+        "latest_unresolved_parent_rows": 1195,
+        "new_ids": 133,
+        "new_locality_ids": 133,
+        "changed_existing_ids": 570,
+        "name_updates": 459,
+        "coordinate_updates": 561,
+        "parent_improved": 23,
+        "parent_regressed": 1,
+        "raw_source_rows": 24827,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 134799,
+        "nonpoint_excluded": 99246,
+        "accepted_source_rows": 17930,
+        "non_public_or_unnamed_excluded": 17601,
+        "scope_mismatch_excluded": 22,
+        "named_public_points": 17930,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 7770,
+        "ambiguous_candidates": 8,
+        "no_name_near_candidate": 10152
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "MR",
+      "geonames": {
+        "baseline_rows": 7726,
+        "latest_rows": 7726,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 194,
+        "latest_unresolved_parent_rows": 194,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 2,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 16224,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 9553,
+        "nonpoint_excluded": 5940,
+        "accepted_source_rows": 1747,
+        "non_public_or_unnamed_excluded": 1857,
+        "scope_mismatch_excluded": 9,
+        "named_public_points": 1747,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 850,
+        "ambiguous_candidates": 7,
+        "no_name_near_candidate": 890
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "MW",
+      "geonames": {
+        "baseline_rows": 8017,
+        "latest_rows": 8017,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 17,
+        "latest_unresolved_parent_rows": 17,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 3,
+        "name_updates": 1,
+        "coordinate_updates": 2,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 13297,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 30540,
+        "nonpoint_excluded": 27701,
+        "accepted_source_rows": 2482,
+        "non_public_or_unnamed_excluded": 357,
+        "named_public_points": 2482,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 530,
+        "ambiguous_candidates": 8,
+        "no_name_near_candidate": 1944
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "MZ",
+      "geonames": {
+        "baseline_rows": 22901,
+        "latest_rows": 22901,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 1487,
+        "latest_unresolved_parent_rows": 1487,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 2,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 49134,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 50039,
+        "nonpoint_excluded": 47237,
+        "accepted_source_rows": 1933,
+        "non_public_or_unnamed_excluded": 866,
+        "scope_mismatch_excluded": 3,
+        "named_public_points": 1933,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 661,
+        "ambiguous_candidates": 12,
+        "no_name_near_candidate": 1260
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "NA",
+      "geonames": {
+        "baseline_rows": 2977,
+        "latest_rows": 2977,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 9,
+        "latest_unresolved_parent_rows": 9,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 4,
+        "name_updates": 0,
+        "coordinate_updates": 2,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 12804,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 6804,
+        "nonpoint_excluded": 5401,
+        "accepted_source_rows": 877,
+        "non_public_or_unnamed_excluded": 526,
+        "named_public_points": 877,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 390,
+        "ambiguous_candidates": 2,
+        "no_name_near_candidate": 485
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "NE",
+      "geonames": {
+        "baseline_rows": 13196,
+        "latest_rows": 13197,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 58,
+        "latest_unresolved_parent_rows": 58,
+        "new_ids": 1,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 2,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 24480,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 110210,
+        "nonpoint_excluded": 84485,
+        "accepted_source_rows": 20265,
+        "non_public_or_unnamed_excluded": 5439,
+        "scope_mismatch_excluded": 21,
+        "named_public_points": 20265,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 10001,
+        "ambiguous_candidates": 6,
+        "no_name_near_candidate": 10258
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "NG",
+      "geonames": {
+        "baseline_rows": 65444,
+        "latest_rows": 65444,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 684,
+        "latest_unresolved_parent_rows": 684,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 76333,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 229896,
+        "nonpoint_excluded": 193239,
+        "accepted_source_rows": 21311,
+        "non_public_or_unnamed_excluded": 15334,
+        "scope_mismatch_excluded": 12,
+        "named_public_points": 21210,
+        "duplicate_identical_points": 101
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 13031,
+        "ambiguous_candidates": 163,
+        "no_name_near_candidate": 8016
+      },
+      "priority_sources": [
+        "grid3_lagos_settlements",
+        "grid3_wards",
+        "ocha_cod_ab",
+        "other_sources"
+      ],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "NI",
+      "geonames": {
+        "baseline_rows": 2817,
+        "latest_rows": 2818,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 3,
+        "latest_unresolved_parent_rows": 3,
+        "new_ids": 1,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 34,
+        "name_updates": 6,
+        "coordinate_updates": 5,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 6514,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 25107,
+        "accepted_source_rows": 6364,
+        "nonpoint_excluded": 15746,
+        "non_public_or_unnamed_excluded": 2993,
+        "scope_mismatch_excluded": 4,
+        "named_public_points": 6364,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1568,
+        "ambiguous_candidates": 6,
+        "no_name_near_candidate": 4790
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "PE",
+      "geonames": {
+        "baseline_rows": 49591,
+        "latest_rows": 49591,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 233,
+        "latest_unresolved_parent_rows": 233,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 4,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 111525,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 69562,
+        "nonpoint_excluded": 16894,
+        "accepted_source_rows": 50440,
+        "non_public_or_unnamed_excluded": 2213,
+        "scope_mismatch_excluded": 15,
+        "named_public_points": 50440,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 17476,
+        "ambiguous_candidates": 164,
+        "no_name_near_candidate": 32800
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "PM",
+      "geonames": {
+        "baseline_rows": 16,
+        "latest_rows": 16,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 8,
+        "latest_unresolved_parent_rows": 8,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 0,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 522,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 53,
+        "nonpoint_excluded": 46,
+        "accepted_source_rows": 7,
+        "named_public_points": 7,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 4
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "PR",
+      "geonames": {
+        "baseline_rows": 3635,
+        "latest_rows": 3635,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 144,
+        "latest_unresolved_parent_rows": 144,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 54,
+        "name_updates": 0,
+        "coordinate_updates": 5,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 8277,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 5241,
+        "accepted_source_rows": 3186,
+        "nonpoint_excluded": 2030,
+        "non_public_or_unnamed_excluded": 25,
+        "named_public_points": 3186,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 150,
+        "ambiguous_candidates": 1,
+        "no_name_near_candidate": 3035
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "RS",
+      "geonames": {
+        "baseline_rows": 9714,
+        "latest_rows": 9716,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 3,
+        "latest_unresolved_parent_rows": 3,
+        "new_ids": 2,
+        "new_locality_ids": 1,
+        "changed_existing_ids": 9,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 24554,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 49403,
+        "accepted_source_rows": 6276,
+        "nonpoint_excluded": 43078,
+        "non_public_or_unnamed_excluded": 46,
+        "scope_mismatch_excluded": 3,
+        "named_public_points": 6276,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3846,
+        "ambiguous_candidates": 75,
+        "no_name_near_candidate": 2355
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "RU",
+      "geonames": {
+        "baseline_rows": 206804,
+        "latest_rows": 206868,
+        "source_absent_ids_retained_in_baseline": 14,
+        "baseline_unresolved_parent_rows": 1052,
+        "latest_unresolved_parent_rows": 1072,
+        "new_ids": 78,
+        "new_locality_ids": 75,
+        "changed_existing_ids": 11422,
+        "name_updates": 75,
+        "coordinate_updates": 252,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 413139,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "deferred_size",
+      "hot_reason": "source ZIP exceeds 40 MB per-region intake cap",
+      "hot_counts": {},
+      "hot_corroboration": {},
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "HOT source not admitted: source ZIP exceeds 40 MB per-region intake cap",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "SD",
+      "geonames": {
+        "baseline_rows": 8269,
+        "latest_rows": 8390,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 68,
+        "latest_unresolved_parent_rows": 68,
+        "new_ids": 121,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 9,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 27232,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 69585,
+        "nonpoint_excluded": 32209,
+        "accepted_source_rows": 13075,
+        "non_public_or_unnamed_excluded": 24241,
+        "scope_mismatch_excluded": 60,
+        "named_public_points": 13075,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 7144,
+        "ambiguous_candidates": 36,
+        "no_name_near_candidate": 5895
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "SE",
+      "geonames": {
+        "baseline_rows": 33003,
+        "latest_rows": 33007,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 2,
+        "latest_unresolved_parent_rows": 2,
+        "new_ids": 4,
+        "new_locality_ids": 2,
+        "changed_existing_ids": 23,
+        "name_updates": 3,
+        "coordinate_updates": 10,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 96594,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 266839,
+        "accepted_source_rows": 42505,
+        "nonpoint_excluded": 125223,
+        "non_public_or_unnamed_excluded": 99111,
+        "named_public_points": 42505,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 18007,
+        "ambiguous_candidates": 55,
+        "no_name_near_candidate": 24443
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "SI",
+      "geonames": {
+        "baseline_rows": 6876,
+        "latest_rows": 6877,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 20,
+        "latest_unresolved_parent_rows": 21,
+        "new_ids": 1,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 210,
+        "name_updates": 3,
+        "coordinate_updates": 1,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 8124,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 16834,
+        "accepted_source_rows": 6860,
+        "nonpoint_excluded": 8521,
+        "non_public_or_unnamed_excluded": 1453,
+        "named_public_points": 6860,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 5359,
+        "ambiguous_candidates": 14,
+        "no_name_near_candidate": 1487
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "SL",
+      "geonames": {
+        "baseline_rows": 14602,
+        "latest_rows": 14602,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 265,
+        "latest_unresolved_parent_rows": 265,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 2,
+        "name_updates": 1,
+        "coordinate_updates": 1,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 17568,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 28853,
+        "nonpoint_excluded": 19023,
+        "accepted_source_rows": 8769,
+        "non_public_or_unnamed_excluded": 1055,
+        "scope_mismatch_excluded": 6,
+        "named_public_points": 8769,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 7005,
+        "ambiguous_candidates": 51,
+        "no_name_near_candidate": 1713
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "SN",
+      "geonames": {
+        "baseline_rows": 11989,
+        "latest_rows": 11991,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 23,
+        "latest_unresolved_parent_rows": 24,
+        "new_ids": 2,
+        "new_locality_ids": 2,
+        "changed_existing_ids": 29,
+        "name_updates": 17,
+        "coordinate_updates": 26,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 14524,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 42086,
+        "accepted_source_rows": 9195,
+        "nonpoint_excluded": 27548,
+        "non_public_or_unnamed_excluded": 5319,
+        "scope_mismatch_excluded": 24,
+        "named_public_points": 9195,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 3610,
+        "ambiguous_candidates": 27,
+        "no_name_near_candidate": 5558
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "SO",
+      "geonames": {
+        "baseline_rows": 4620,
+        "latest_rows": 4620,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 27,
+        "latest_unresolved_parent_rows": 27,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 8,
+        "name_updates": 5,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 17538,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 92112,
+        "non_public_or_unnamed_excluded": 51977,
+        "nonpoint_excluded": 32636,
+        "accepted_source_rows": 7497,
+        "scope_mismatch_excluded": 2,
+        "named_public_points": 7497,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1864,
+        "ambiguous_candidates": 13,
+        "no_name_near_candidate": 5620
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "SS",
+      "geonames": {
+        "baseline_rows": 5416,
+        "latest_rows": 5416,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 6,
+        "latest_unresolved_parent_rows": 6,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 1,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 12249,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 105394,
+        "nonpoint_excluded": 86729,
+        "non_public_or_unnamed_excluded": 17287,
+        "accepted_source_rows": 1325,
+        "scope_mismatch_excluded": 53,
+        "named_public_points": 1325,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 208,
+        "ambiguous_candidates": 1,
+        "no_name_near_candidate": 1116
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "SZ",
+      "geonames": {
+        "baseline_rows": 755,
+        "latest_rows": 755,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 33,
+        "latest_unresolved_parent_rows": 33,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 1,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 1970,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 924,
+        "accepted_source_rows": 437,
+        "nonpoint_excluded": 461,
+        "non_public_or_unnamed_excluded": 26,
+        "named_public_points": 437,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 90,
+        "ambiguous_candidates": 1,
+        "no_name_near_candidate": 346
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "TR",
+      "geonames": {
+        "baseline_rows": 57317,
+        "latest_rows": 57713,
+        "source_absent_ids_retained_in_baseline": 41,
+        "baseline_unresolved_parent_rows": 1492,
+        "latest_unresolved_parent_rows": 1529,
+        "new_ids": 437,
+        "new_locality_ids": 433,
+        "changed_existing_ids": 1981,
+        "name_updates": 678,
+        "coordinate_updates": 196,
+        "parent_improved": 2,
+        "parent_regressed": 32,
+        "raw_source_rows": 102417,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 168289,
+        "accepted_source_rows": 46068,
+        "nonpoint_excluded": 120561,
+        "non_public_or_unnamed_excluded": 1643,
+        "scope_mismatch_excluded": 17,
+        "named_public_points": 46068,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 35027,
+        "ambiguous_candidates": 143,
+        "no_name_near_candidate": 10898
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "TT",
+      "geonames": {
+        "baseline_rows": 512,
+        "latest_rows": 512,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 9,
+        "latest_unresolved_parent_rows": 9,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 10,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 1832,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 567,
+        "nonpoint_excluded": 359,
+        "accepted_source_rows": 204,
+        "non_public_or_unnamed_excluded": 4,
+        "named_public_points": 204,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 121,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 83
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "TZ",
+      "geonames": {
+        "baseline_rows": 11883,
+        "latest_rows": 11883,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 13,
+        "latest_unresolved_parent_rows": 13,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 11,
+        "name_updates": 6,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 19524,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 150495,
+        "nonpoint_excluded": 137423,
+        "accepted_source_rows": 11845,
+        "non_public_or_unnamed_excluded": 1214,
+        "scope_mismatch_excluded": 13,
+        "named_public_points": 11746,
+        "duplicate_identical_points": 99
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 1384,
+        "ambiguous_candidates": 8,
+        "no_name_near_candidate": 10354
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "UA",
+      "geonames": {
+        "baseline_rows": 36409,
+        "latest_rows": 36503,
+        "source_absent_ids_retained_in_baseline": 2,
+        "baseline_unresolved_parent_rows": 192,
+        "latest_unresolved_parent_rows": 192,
+        "new_ids": 96,
+        "new_locality_ids": 22,
+        "changed_existing_ids": 1136,
+        "name_updates": 104,
+        "coordinate_updates": 51,
+        "parent_improved": 1,
+        "parent_regressed": 0,
+        "raw_source_rows": 45764,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "deferred_size",
+      "hot_reason": "source ZIP exceeds 40 MB per-region intake cap",
+      "hot_counts": {},
+      "hot_corroboration": {},
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "HOT source not admitted: source ZIP exceeds 40 MB per-region intake cap",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "UG",
+      "geonames": {
+        "baseline_rows": 15403,
+        "latest_rows": 15403,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 166,
+        "latest_unresolved_parent_rows": 166,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 128,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 26943,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 135053,
+        "nonpoint_excluded": 56755,
+        "accepted_source_rows": 61648,
+        "non_public_or_unnamed_excluded": 16649,
+        "scope_mismatch_excluded": 1,
+        "named_public_points": 59860,
+        "duplicate_identical_points": 1788
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 7759,
+        "ambiguous_candidates": 57,
+        "no_name_near_candidate": 52044
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "UY",
+      "geonames": {
+        "baseline_rows": 1234,
+        "latest_rows": 1234,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 1,
+        "latest_unresolved_parent_rows": 1,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 14,
+        "name_updates": 0,
+        "coordinate_updates": 3,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 8165,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 4395,
+        "nonpoint_excluded": 3460,
+        "accepted_source_rows": 663,
+        "non_public_or_unnamed_excluded": 272,
+        "named_public_points": 663,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 407,
+        "ambiguous_candidates": 3,
+        "no_name_near_candidate": 253
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "VE",
+      "geonames": {
+        "baseline_rows": 26005,
+        "latest_rows": 26005,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 7,
+        "latest_unresolved_parent_rows": 7,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 13,
+        "name_updates": 3,
+        "coordinate_updates": 3,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 71057,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 25643,
+        "nonpoint_excluded": 11066,
+        "scope_mismatch_excluded": 11953,
+        "non_public_or_unnamed_excluded": 2624,
+        "named_public_points": 0,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 0,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 0
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "ZM",
+      "geonames": {
+        "baseline_rows": 13422,
+        "latest_rows": 13422,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 26,
+        "latest_unresolved_parent_rows": 26,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 2,
+        "name_updates": 0,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 29233,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 16860,
+        "nonpoint_excluded": 15103,
+        "non_public_or_unnamed_excluded": 472,
+        "accepted_source_rows": 1283,
+        "scope_mismatch_excluded": 2,
+        "named_public_points": 1283,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 354,
+        "ambiguous_candidates": 0,
+        "no_name_near_candidate": 929
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    },
+    {
+      "code": "ZW",
+      "geonames": {
+        "baseline_rows": 2188,
+        "latest_rows": 2188,
+        "source_absent_ids_retained_in_baseline": 0,
+        "baseline_unresolved_parent_rows": 5,
+        "latest_unresolved_parent_rows": 5,
+        "new_ids": 0,
+        "new_locality_ids": 0,
+        "changed_existing_ids": 2,
+        "name_updates": 1,
+        "coordinate_updates": 0,
+        "parent_improved": 0,
+        "parent_regressed": 0,
+        "raw_source_rows": 25019,
+        "source_license": "CC-BY-4.0"
+      },
+      "hot_status": "passed",
+      "hot_reason": null,
+      "hot_counts": {
+        "raw_features": 16160,
+        "accepted_source_rows": 649,
+        "nonpoint_excluded": 15218,
+        "non_public_or_unnamed_excluded": 292,
+        "scope_mismatch_excluded": 1,
+        "named_public_points": 649,
+        "duplicate_identical_points": 0
+      },
+      "hot_corroboration": {
+        "unique_name_near_candidates": 189,
+        "ambiguous_candidates": 1,
+        "no_name_near_candidate": 459
+      },
+      "priority_sources": [],
+      "offline_verification": "passed",
+      "open_issues": [
+        "unresolved source parent relationships",
+        "official hierarchy, address-level precision and delivery not certified"
+      ]
+    }
+  ]
+}
