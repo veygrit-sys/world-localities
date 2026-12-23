@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "code": "RU",
+  "baseline_metadata": "registries/europe/countries/RU/metadata.json",
+  "baseline_metadata_sha256": "4917e33887dad11e4609022c48e94bb9a31a37db29d193ab6e2413bd8e0eb107",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/RU.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 01:16:37 GMT",
+    "last_modified": "Tue, 22 Dec 2026 03:00:03 GMT",
+    "bytes": 15264809,
+    "sha256": "4a99b6bb218b5d838b70a73816888d10a531f67d1a45880654b52d70610dc041",
+    "reused_same_day_verified_snapshot": false
+  },
+  "geonames": {
+    "baseline_rows": 206804,
+    "latest_rows": 206868,
+    "source_absent_ids_retained_in_baseline": 14,
+    "baseline_unresolved_parent_rows": 1052,
+    "latest_unresolved_parent_rows": 1072,
+    "new_ids": 78,
+    "new_locality_ids": 75,
+    "changed_existing_ids": 11422,
+    "name_updates": 75,
+    "coordinate_updates": 252,
+    "parent_improved": 0,
+    "parent_regressed": 0,
+    "raw_source_rows": 413139,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 889785,
+      "sha256": "d67912abf553f0adf8a6bbc372886f67b804b411e97d001aa2be3097c1547124",
+      "projection_sha256": "a48da6ecf2d58a10b1e9b3a8b20eb8cc7c424eac829357d38b72c1c77e54ab0e"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "processing": "streaming_admin_index_and_ordered_merge",
+  "hotosm": {
+    "code": "RU",
+    "alpha3": "RUS",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/RUS/populated_places/hotosm_rus_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_rus_populated_places",
+    "dataset_date": "[2026-10-17T00:00:00 TO 2026-10-17T23:59:59]",
+    "published_resource_size": 184106734,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "deferred_size",
+    "reason": "source ZIP exceeds 40 MB per-region intake cap"
+  }
+}

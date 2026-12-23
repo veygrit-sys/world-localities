@@ -17,7 +17,7 @@ class RepositoryLayout(unittest.TestCase):
     def test_catalog_matches_existing_registry_boundaries(self):
         report = validate_catalog(ROOT)
         self.assertEqual(report["status"], "passed")
-        self.assertEqual(report["registry_count"], 11)
+        self.assertEqual(report["registry_count"], 12)
         self.assertEqual(report["shared_component_count"], 3)
         self.assertEqual(report["exact_duplicate_python_files"], 0)
         self.assertEqual(

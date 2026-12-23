@@ -21,10 +21,10 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 KINDS = {'gazetteer_directory', 'country_archive', 'split_archive', 'official_overlay',
-         'shared_records', 'address_format', 'reference_csv', 'geonames_snapshot'}
+         'shared_records', 'address_format', 'reference_csv', 'geonames_snapshot', 'locality_enrichment'}
 ADAPTERS = {'metadata_integrity', 'europe_replay', 'asia_archive_replay',
             'oceania_archive_integrity', 'official_integrity', 'shared_admin_selection',
-            'profile_selection', 'reference_csv_integrity', 'geonames_snapshot_replay'}
+            'profile_selection', 'reference_csv_integrity', 'geonames_snapshot_replay', 'locality_enrichment_integrity'}
 MAX_ARCHIVE_BYTES = 100_000_000
 
 
@@ -216,6 +216,11 @@ def inspect_country(code, root=ROOT):
             report['counts'] = {'records': source['rows']}
             report['source_dates'] = {'vintage_year': source['vintage_year']}
             report['known_issues'] = [meta.get('caveat', 'historical boundary reference only')]
+        if layer['kind'] == 'locality_enrichment':
+            report['counts'] = {'geonames': meta['geonames'], 'hotosm': meta['hotosm'].get('counts', {}),
+                                'hotosm_corroboration': meta['hotosm'].get('corroboration', {})}
+            report['known_issues'] = [meta['hotosm']['reason']] if meta['hotosm']['status'] != 'passed' else []
+            report['priority_sources'] = meta.get('priority_sources', {})
         if layer['kind'] == 'official_overlay':
             report['recorded_quality'] = {k: v for k, v in meta.items() if k not in {'files', 'columns', 'country'}}
             sourcepath = _path(root, layer['data'] + '/sources.json')
@@ -359,6 +364,10 @@ def _verify_layer(layer, code, root):
         result.update(source_integrity='passed', row_integrity='passed',
                       rows=summary['counts']['projected_rows'],
                       scope='pinned GeoNames archive and exact locality projection replay; not official or deliverable address evidence')
+    elif adapter == 'locality_enrichment_integrity':
+        from .locality_enrichment import verify_overlay
+        summary = verify_overlay(_path(root, layer['data']), _path(root, layer['metadata']), code, root)
+        result.update(source_integrity='passed', row_integrity='passed', **summary)
     elif adapter == 'reference_csv_integrity':
         if layer['kind'] != 'reference_csv':
             raise ValueError('reference_csv_integrity requires reference_csv kind')
@@ -464,7 +473,7 @@ def restore_country(code, output, root=ROOT):
                     destination_root=stage / 'registries/asia/countries')
                 for part in archive_entry['parts']:
                     copy('registries/asia/' + part['path'])
-            elif layer['kind'] in {'gazetteer_directory', 'official_overlay'}:
+            elif layer['kind'] in {'gazetteer_directory', 'official_overlay', 'locality_enrichment'}:
                 folder = _path(root, layer['data'])
                 for path in folder.rglob('*'):
                     if path.is_file() and not path.is_symlink() and '__pycache__' not in path.parts:

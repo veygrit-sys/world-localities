@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "code": "SN",
+  "baseline_metadata": "registries/africa/countries/SN/metadata.json",
+  "baseline_metadata_sha256": "de6627888a8774417e05a9015a6352003f920644a3c884dc053c135391a086cf",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/SN.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 01:16:37 GMT",
+    "last_modified": "Tue, 22 Dec 2026 03:00:11 GMT",
+    "bytes": 414249,
+    "sha256": "b4750ced00093da391a841f3f8d4b844c14ac893ab4b22c31ccf07cc88b0120e",
+    "reused_same_day_verified_snapshot": false
+  },
+  "geonames": {
+    "baseline_rows": 11989,
+    "latest_rows": 11991,
+    "source_absent_ids_retained_in_baseline": 0,
+    "baseline_unresolved_parent_rows": 23,
+    "latest_unresolved_parent_rows": 24,
+    "new_ids": 2,
+    "new_locality_ids": 2,
+    "changed_existing_ids": 29,
+    "name_updates": 17,
+    "coordinate_updates": 26,
+    "parent_improved": 0,
+    "parent_regressed": 0,
+    "raw_source_rows": 14524,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 5454,
+      "sha256": "6b324a90e7c6926bcbfd02d2dd44eb39e2b9318e3202ac6ac7bf38747ba47d9e",
+      "projection_sha256": "6e3fe27fe853b2750c99ea4c045e2f3eddecb7de0e41ea913cf9ff396cd7fe2a"
+    },
+    "hotosm-points.json.gz": {
+      "bytes": 275817,
+      "sha256": "a0294d8bc9efe0342a20ecf023c3db94391d00d9ab882e49342ef637015c6cfd",
+      "projection_sha256": "1bd2a7f9ac24273c2f54560514331a6e14cd0784f15f489154e12f164d9e373a"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "hotosm": {
+    "code": "SN",
+    "alpha3": "SEN",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/SEN/populated_places/hotosm_sen_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_sen_populated_places",
+    "dataset_date": "[2026-12-01T00:00:00 TO 2026-12-01T23:59:59]",
+    "published_resource_size": 5253808,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "passed",
+    "retrieved_at": "Wed, 23 Dec 2026 01:24:24 GMT",
+    "last_modified": "Thu, 03 Dec 2026 05:55:15 GMT",
+    "source_bytes": 5253808,
+    "source_sha256": "69e2137752e7c5d6bb44c90f080c5df3df58691b7a05a5bb1706f5f4f66a91d7",
+    "snapshot": "2026-12-01",
+    "source_boundary": "FieldMaps, U.S. Department of State, OpenStreetMap (adm0 intl, 2025-07-29) (buffered +2000m, simplified 500m)",
+    "counts": {
+      "raw_features": 42086,
+      "accepted_source_rows": 9195,
+      "nonpoint_excluded": 27548,
+      "non_public_or_unnamed_excluded": 5319,
+      "scope_mismatch_excluded": 24,
+      "named_public_points": 9195,
+      "duplicate_identical_points": 0
+    },
+    "corroboration": {
+      "unique_name_near_candidates": 3610,
+      "ambiguous_candidates": 27,
+      "no_name_near_candidate": 5558
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "code": "UA",
+  "baseline_metadata": "registries/europe/countries/UA/metadata.json",
+  "baseline_metadata_sha256": "de6544b3640e2a7ca54800deb98fb03420d5e4115abf4b9cc5b5770dd27f2a9d",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/UA.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 01:16:48 GMT",
+    "last_modified": "Tue, 22 Dec 2026 03:00:39 GMT",
+    "bytes": 2397459,
+    "sha256": "af5e8d0443dd7cefc28abd1a7827b1cafdcc2940236b2b482bb10137168b8036",
+    "reused_same_day_verified_snapshot": false
+  },
+  "geonames": {
+    "baseline_rows": 36409,
+    "latest_rows": 36503,
+    "source_absent_ids_retained_in_baseline": 2,
+    "baseline_unresolved_parent_rows": 192,
+    "latest_unresolved_parent_rows": 192,
+    "new_ids": 96,
+    "new_locality_ids": 22,
+    "changed_existing_ids": 1136,
+    "name_updates": 104,
+    "coordinate_updates": 51,
+    "parent_improved": 1,
+    "parent_regressed": 0,
+    "raw_source_rows": 45764,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 179304,
+      "sha256": "37986f82c057be8080ad4d0952b1f461e921ef5d95ad1a3e5e36fc0729e77c59",
+      "projection_sha256": "bc66c02ace1d3d494ed2fdb7b1bf75b28c641473fe3e1f34c2805f5a19a73dbb"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "hotosm": {
+    "code": "UA",
+    "alpha3": "UKR",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/UKR/populated_places/hotosm_ukr_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_ukr_populated_places",
+    "dataset_date": "[2026-12-02T00:00:00 TO 2026-12-02T23:59:59]",
+    "published_resource_size": 66429952,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "deferred_size",
+    "reason": "source ZIP exceeds 40 MB per-region intake cap"
+  }
+}

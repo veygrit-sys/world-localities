@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "code": "GB",
+  "baseline_metadata": "registries/europe/countries/GB/metadata.json",
+  "baseline_metadata_sha256": "67f326d8676256823d6dcd39f000bc4bdcaf54392ccdad5c79e3bd41e9f115e4",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/GB.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 01:16:13 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:56:53 GMT",
+    "bytes": 3640344,
+    "sha256": "18ae81a344ec69b315b78e7b3ff4ec31e6c035feb3361c4340c6db4bae0b1ab8",
+    "reused_same_day_verified_snapshot": false
+  },
+  "geonames": {
+    "baseline_rows": 55594,
+    "latest_rows": 55626,
+    "source_absent_ids_retained_in_baseline": 0,
+    "baseline_unresolved_parent_rows": 19,
+    "latest_unresolved_parent_rows": 19,
+    "new_ids": 32,
+    "new_locality_ids": 19,
+    "changed_existing_ids": 126,
+    "name_updates": 18,
+    "coordinate_updates": 8,
+    "parent_improved": 0,
+    "parent_regressed": 0,
+    "raw_source_rows": 109204,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 26558,
+      "sha256": "f59c4dad62572b523a3444f1aa2d522543c725271885fe0f5b19056fd845cc9b",
+      "projection_sha256": "cb2cb0040bef943b7a10a94bea9b5ee993591f9fdb6d18b910387a4232bd8a1e"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "hotosm": {
+    "code": "GB",
+    "alpha3": "GBR",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/GBR/populated_places/hotosm_gbr_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_gbr_populated_places",
+    "dataset_date": "[2026-10-09T00:00:00 TO 2026-10-09T23:59:59]",
+    "published_resource_size": 88129494,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "deferred_size",
+    "reason": "source ZIP exceeds 40 MB per-region intake cap"
+  }
+}

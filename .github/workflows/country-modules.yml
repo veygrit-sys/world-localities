@@ -24,4 +24,5 @@ jobs:
       - run: python -m localities country validate-catalog
       - run: python -m unittest discover -s tests -p 'test_country_modules.py' -v
       - run: python -m unittest discover -s tests -p 'test_geonames_supplement.py' -v
+      - run: python -m unittest discover -s tests -p 'test_locality_enrichment.py' -v
       - run: python -m localities layout

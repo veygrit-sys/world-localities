@@ -159,6 +159,19 @@
       "test_refs": [
         "tests/test_geonames_supplement.py"
       ]
+    },
+    "locality-enrichment": {
+      "path": "registries/locality-enrichment",
+      "source_refs": [
+        "registries/locality-enrichment/quality-queue.json"
+      ],
+      "notice_refs": [
+        "registries/locality-enrichment/README.md",
+        "registries/locality-enrichment/NOTICE.md"
+      ],
+      "test_refs": [
+        "tests/test_locality_enrichment.py"
+      ]
     }
   },
   "countries": [
@@ -342,6 +355,18 @@
             "key": "AL"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/AL",
+          "metadata": "registries/locality-enrichment/countries/AL/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "AL"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -383,6 +408,18 @@
             "key": "AM"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/AM",
+          "metadata": "registries/locality-enrichment/countries/AM/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "AM"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -414,6 +451,18 @@
             "key": "AO"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/AO",
+          "metadata": "registries/locality-enrichment/countries/AO/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "AO"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -477,6 +526,18 @@
             "key": "AR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/AR",
+          "metadata": "registries/locality-enrichment/countries/AR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "AR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -538,6 +599,18 @@
             "key": "AT"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/AT",
+          "metadata": "registries/locality-enrichment/countries/AT/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "AT"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -671,6 +744,18 @@
             "key": "AZ"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/AZ",
+          "metadata": "registries/locality-enrichment/countries/AZ/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "AZ"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -702,6 +787,18 @@
             "key": "BA"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BA",
+          "metadata": "registries/locality-enrichment/countries/BA/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BA"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -825,6 +922,18 @@
             "key": "BF"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BF",
+          "metadata": "registries/locality-enrichment/countries/BF/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BF"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -856,6 +965,18 @@
             "key": "BG"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BG",
+          "metadata": "registries/locality-enrichment/countries/BG/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BG"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -917,6 +1038,18 @@
             "key": "BI"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BI",
+          "metadata": "registries/locality-enrichment/countries/BI/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BI"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -948,6 +1081,18 @@
             "key": "BJ"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BJ",
+          "metadata": "registries/locality-enrichment/countries/BJ/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BJ"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1024,6 +1169,18 @@
             "key": "BM"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BM",
+          "metadata": "registries/locality-enrichment/countries/BM/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BM"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1085,6 +1242,18 @@
             "key": "BO"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BO",
+          "metadata": "registries/locality-enrichment/countries/BO/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BO"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1158,6 +1327,18 @@
             "key": "BR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BR",
+          "metadata": "registries/locality-enrichment/countries/BR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1189,6 +1370,18 @@
             "key": "BS"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BS",
+          "metadata": "registries/locality-enrichment/countries/BS/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BS"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1312,6 +1505,18 @@
             "key": "BY"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/BY",
+          "metadata": "registries/locality-enrichment/countries/BY/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "BY"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1436,6 +1641,18 @@
             "key": "CD"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CD",
+          "metadata": "registries/locality-enrichment/countries/CD/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CD"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1467,6 +1684,18 @@
             "key": "CF"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CF",
+          "metadata": "registries/locality-enrichment/countries/CF/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CF"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1560,6 +1789,18 @@
             "key": "CI"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CI",
+          "metadata": "registries/locality-enrichment/countries/CI/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CI"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1652,6 +1893,18 @@
             "key": "CM"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CM",
+          "metadata": "registries/locality-enrichment/countries/CM/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CM"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1713,6 +1966,18 @@
             "key": "CO"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CO",
+          "metadata": "registries/locality-enrichment/countries/CO/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CO"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1745,6 +2010,18 @@
             "key": "CR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CR",
+          "metadata": "registries/locality-enrichment/countries/CR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1777,6 +2054,18 @@
             "key": "CU"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CU",
+          "metadata": "registries/locality-enrichment/countries/CU/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CU"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1808,6 +2097,18 @@
             "key": "CV"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CV",
+          "metadata": "registries/locality-enrichment/countries/CV/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CV"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1910,6 +2211,18 @@
             "key": "CY"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/CY",
+          "metadata": "registries/locality-enrichment/countries/CY/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "CY"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -1972,6 +2285,18 @@
             "key": "DE"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/DE",
+          "metadata": "registries/locality-enrichment/countries/DE/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "DE"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2127,6 +2452,18 @@
             "key": "DZ"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/DZ",
+          "metadata": "registries/locality-enrichment/countries/DZ/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "DZ"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2158,6 +2495,18 @@
             "key": "EC"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/EC",
+          "metadata": "registries/locality-enrichment/countries/EC/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "EC"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2220,6 +2569,18 @@
             "key": "EG"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/EG",
+          "metadata": "registries/locality-enrichment/countries/EG/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "EG"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2251,6 +2612,18 @@
             "key": "EH"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/EH",
+          "metadata": "registries/locality-enrichment/countries/EH/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "EH"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2313,6 +2686,18 @@
             "key": "ES"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/ES",
+          "metadata": "registries/locality-enrichment/countries/ES/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "ES"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2344,6 +2729,18 @@
             "key": "ET"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/ET",
+          "metadata": "registries/locality-enrichment/countries/ET/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "ET"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2375,6 +2772,18 @@
             "key": "FI"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/FI",
+          "metadata": "registries/locality-enrichment/countries/FI/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "FI"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2497,6 +2906,18 @@
             "key": "FO"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/FO",
+          "metadata": "registries/locality-enrichment/countries/FO/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "FO"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2559,6 +2980,18 @@
             "key": "GA"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GA",
+          "metadata": "registries/locality-enrichment/countries/GA/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GA"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2590,6 +3023,18 @@
             "key": "GB"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GB",
+          "metadata": "registries/locality-enrichment/countries/GB/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GB"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2662,6 +3107,18 @@
             "key": "GE"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GE",
+          "metadata": "registries/locality-enrichment/countries/GE/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GE"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2724,6 +3181,18 @@
             "key": "GG"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GG",
+          "metadata": "registries/locality-enrichment/countries/GG/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GG"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2781,6 +3250,18 @@
             "key": "GH"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GH",
+          "metadata": "registries/locality-enrichment/countries/GH/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GH"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2857,6 +3338,18 @@
             "key": "GL"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GL",
+          "metadata": "registries/locality-enrichment/countries/GL/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GL"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2919,6 +3412,18 @@
             "key": "GN"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GN",
+          "metadata": "registries/locality-enrichment/countries/GN/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GN"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -2981,6 +3486,18 @@
             "key": "GQ"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GQ",
+          "metadata": "registries/locality-enrichment/countries/GQ/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GQ"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3012,6 +3529,18 @@
             "key": "GR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GR",
+          "metadata": "registries/locality-enrichment/countries/GR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3074,6 +3603,18 @@
             "key": "GT"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/GT",
+          "metadata": "registries/locality-enrichment/countries/GT/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "GT"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3288,6 +3829,18 @@
             "key": "HR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/HR",
+          "metadata": "registries/locality-enrichment/countries/HR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "HR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3319,6 +3872,18 @@
             "key": "HT"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/HT",
+          "metadata": "registries/locality-enrichment/countries/HT/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "HT"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3350,6 +3915,18 @@
             "key": "HU"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/HU",
+          "metadata": "registries/locality-enrichment/countries/HU/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "HU"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3411,6 +3988,18 @@
             "key": "IE"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/IE",
+          "metadata": "registries/locality-enrichment/countries/IE/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "IE"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3624,6 +4213,18 @@
             "key": "IS"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/IS",
+          "metadata": "registries/locality-enrichment/countries/IS/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "IS"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3655,6 +4256,18 @@
             "key": "IT"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/IT",
+          "metadata": "registries/locality-enrichment/countries/IT/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "IT"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -3846,6 +4459,18 @@
             "key": "KE"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/KE",
+          "metadata": "registries/locality-enrichment/countries/KE/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "KE"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4332,6 +4957,18 @@
             "key": "LR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/LR",
+          "metadata": "registries/locality-enrichment/countries/LR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "LR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4363,6 +5000,18 @@
             "key": "LS"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/LS",
+          "metadata": "registries/locality-enrichment/countries/LS/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "LS"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4456,6 +5105,18 @@
             "key": "LV"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/LV",
+          "metadata": "registries/locality-enrichment/countries/LV/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "LV"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4487,6 +5148,18 @@
             "key": "LY"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/LY",
+          "metadata": "registries/locality-enrichment/countries/LY/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "LY"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4519,6 +5192,18 @@
             "key": "MA"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/MA",
+          "metadata": "registries/locality-enrichment/countries/MA/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "MA"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4675,6 +5360,18 @@
             "key": "MG"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/MG",
+          "metadata": "registries/locality-enrichment/countries/MG/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "MG"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4736,6 +5433,18 @@
             "key": "MK"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/MK",
+          "metadata": "registries/locality-enrichment/countries/MK/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "MK"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4767,6 +5476,18 @@
             "key": "ML"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/ML",
+          "metadata": "registries/locality-enrichment/countries/ML/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "ML"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -4949,6 +5670,18 @@
             "key": "MR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/MR",
+          "metadata": "registries/locality-enrichment/countries/MR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "MR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5103,6 +5836,18 @@
             "key": "MW"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/MW",
+          "metadata": "registries/locality-enrichment/countries/MW/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "MW"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5195,6 +5940,18 @@
             "key": "MZ"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/MZ",
+          "metadata": "registries/locality-enrichment/countries/MZ/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "MZ"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5226,6 +5983,18 @@
             "key": "NA"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/NA",
+          "metadata": "registries/locality-enrichment/countries/NA/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "NA"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5287,6 +6056,18 @@
             "key": "NE"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/NE",
+          "metadata": "registries/locality-enrichment/countries/NE/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "NE"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5349,6 +6130,18 @@
             "key": "NG"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/NG",
+          "metadata": "registries/locality-enrichment/countries/NG/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "NG"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5380,6 +6173,18 @@
             "key": "NI"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/NI",
+          "metadata": "registries/locality-enrichment/countries/NI/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "NI"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5654,6 +6459,18 @@
             "key": "PE"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/PE",
+          "metadata": "registries/locality-enrichment/countries/PE/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "PE"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5850,6 +6667,18 @@
             "key": "PM"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/PM",
+          "metadata": "registries/locality-enrichment/countries/PM/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "PM"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -5911,6 +6740,18 @@
             "key": "PR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/PR",
+          "metadata": "registries/locality-enrichment/countries/PR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "PR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6156,6 +6997,18 @@
             "key": "RS"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/RS",
+          "metadata": "registries/locality-enrichment/countries/RS/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "RS"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6197,6 +7050,18 @@
             "key": "RU"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/RU",
+          "metadata": "registries/locality-enrichment/countries/RU/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "RU"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6350,6 +7215,18 @@
             "key": "SD"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/SD",
+          "metadata": "registries/locality-enrichment/countries/SD/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "SD"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6381,6 +7258,18 @@
             "key": "SE"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/SE",
+          "metadata": "registries/locality-enrichment/countries/SE/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "SE"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6473,6 +7362,18 @@
             "key": "SI"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/SI",
+          "metadata": "registries/locality-enrichment/countries/SI/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "SI"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6566,6 +7467,18 @@
             "key": "SL"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/SL",
+          "metadata": "registries/locality-enrichment/countries/SL/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "SL"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6628,6 +7541,18 @@
             "key": "SN"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/SN",
+          "metadata": "registries/locality-enrichment/countries/SN/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "SN"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6659,6 +7584,18 @@
             "key": "SO"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/SO",
+          "metadata": "registries/locality-enrichment/countries/SO/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "SO"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6721,6 +7658,18 @@
             "key": "SS"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/SS",
+          "metadata": "registries/locality-enrichment/countries/SS/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "SS"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -6875,6 +7824,18 @@
             "key": "SZ"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/SZ",
+          "metadata": "registries/locality-enrichment/countries/SZ/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "SZ"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -7251,6 +8212,18 @@
             "key": "TR"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/TR",
+          "metadata": "registries/locality-enrichment/countries/TR/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "TR"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -7282,6 +8255,18 @@
             "key": "TT"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/TT",
+          "metadata": "registries/locality-enrichment/countries/TT/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "TT"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -7384,6 +8369,18 @@
             "key": "TZ"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/TZ",
+          "metadata": "registries/locality-enrichment/countries/TZ/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "TZ"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -7415,6 +8412,18 @@
             "key": "UA"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/UA",
+          "metadata": "registries/locality-enrichment/countries/UA/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "UA"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -7446,6 +8455,18 @@
             "key": "UG"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/UG",
+          "metadata": "registries/locality-enrichment/countries/UG/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "UG"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -7538,6 +8559,18 @@
             "key": "UY"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/UY",
+          "metadata": "registries/locality-enrichment/countries/UY/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "UY"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -7661,6 +8694,18 @@
             "key": "VE"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/VE",
+          "metadata": "registries/locality-enrichment/countries/VE/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "VE"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -7997,6 +9042,18 @@
             "key": "ZM"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/ZM",
+          "metadata": "registries/locality-enrichment/countries/ZM/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "ZM"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"
@@ -8028,6 +9085,18 @@
             "key": "ZW"
           },
           "scope": "format rules only; not address existence"
+        },
+        {
+          "id": "locality-enrichment-20261223",
+          "registry": "locality-enrichment",
+          "kind": "locality_enrichment",
+          "data": "registries/locality-enrichment/countries/ZW",
+          "metadata": "registries/locality-enrichment/countries/ZW/metadata.json",
+          "verifier": "locality_enrichment_integrity",
+          "selector": {
+            "country": "ZW"
+          },
+          "scope": "source-qualified observations and candidates, not authoritative addresses"
         }
       ],
       "next_action": "review_recorded_parent_gaps_and_source_vintages"

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "code": "EH",
+  "baseline_metadata": "registries/africa/countries/EH/metadata.json",
+  "baseline_metadata_sha256": "146f7b336a415527fcdccebf14c85b46b73375584f15bc68ea965bbcae1bcdda",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/EH.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 01:15:30 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:56:18 GMT",
+    "bytes": 70069,
+    "sha256": "966fa9c252f9aaa99c006cd1f4722a5d593cba0226101b4130a89dcc37545372",
+    "reused_same_day_verified_snapshot": false
+  },
+  "geonames": {
+    "baseline_rows": 51,
+    "latest_rows": 51,
+    "source_absent_ids_retained_in_baseline": 0,
+    "baseline_unresolved_parent_rows": 50,
+    "latest_unresolved_parent_rows": 50,
+    "new_ids": 0,
+    "new_locality_ids": 0,
+    "changed_existing_ids": 1,
+    "name_updates": 0,
+    "coordinate_updates": 0,
+    "parent_improved": 0,
+    "parent_regressed": 0,
+    "raw_source_rows": 2286,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 544,
+      "sha256": "0fc90c103a0827b3ee7403d92cf43e6c19d402f5b0c996d5ba2d67eee2c1ce2b",
+      "projection_sha256": "7b3da10ba502e5043e458bd762335ae6ab8160cdc57e05e798b3afefa555c05e"
+    },
+    "EH.zip": {
+      "sha256": "966fa9c252f9aaa99c006cd1f4722a5d593cba0226101b4130a89dcc37545372",
+      "bytes": 70069
+    },
+    "hotosm-points.json.gz": {
+      "bytes": 4465,
+      "sha256": "cf848a36664b614d2c9c3edb976836d5fefbae2639fbc3ce05a721f54d3b99d7",
+      "projection_sha256": "a066110714fb1ae11c534c80ad4d4196c64cbc8e25c6f7a66ad3f0be88467c71"
+    },
+    "EH-hotosm.zip": {
+      "bytes": 117906,
+      "sha256": "9c2af83c66e3d5745212e31c915999472db8c6a516450c27a9c3c38aff7c8da1"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "hotosm": {
+    "code": "EH",
+    "alpha3": "ESH",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/ESH/populated_places/hotosm_esh_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_esh_populated_places",
+    "dataset_date": "[2026-12-02T00:00:00 TO 2026-12-02T23:59:59]",
+    "published_resource_size": 117906,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "passed",
+    "retrieved_at": "Wed, 23 Dec 2026 01:16:15 GMT",
+    "last_modified": "Thu, 03 Dec 2026 00:22:47 GMT",
+    "source_bytes": 117906,
+    "source_sha256": "9c2af83c66e3d5745212e31c915999472db8c6a516450c27a9c3c38aff7c8da1",
+    "snapshot": "2026-12-02",
+    "source_boundary": "FieldMaps, U.S. Department of State, OpenStreetMap (adm0 intl, 2025-07-29) (buffered +2000m, simplified 500m)",
+    "counts": {
+      "raw_features": 994,
+      "accepted_source_rows": 77,
+      "nonpoint_excluded": 814,
+      "non_public_or_unnamed_excluded": 103,
+      "named_public_points": 77,
+      "duplicate_identical_points": 0
+    },
+    "corroboration": {
+      "unique_name_near_candidates": 24,
+      "ambiguous_candidates": 0,
+      "no_name_near_candidate": 53
+    }
+  }
+}

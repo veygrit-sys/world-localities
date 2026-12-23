@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "code": "CR",
+  "baseline_metadata": "registries/geonames-supplement/countries/CR/metadata.json",
+  "baseline_metadata_sha256": "3d5e89c35ae8069db1d69d6a3e7b6d3817ac0db6db2992f61fe14ffffb7255cd",
+  "source_file": {
+    "url": "https://download.geonames.org/export/dump/CR.zip",
+    "retrieved_at": "Wed, 23 Dec 2026 00:46:06 GMT",
+    "last_modified": "Tue, 22 Dec 2026 02:55:58 GMT",
+    "http_status": 200,
+    "bytes": 586242,
+    "sha256": "7711e7dda00a227b605cc2648f31eb0608d84979857d5efdf7d44b47f2cf8823",
+    "reused_same_day_verified_snapshot": true
+  },
+  "geonames": {
+    "baseline_rows": 6466,
+    "latest_rows": 6466,
+    "source_absent_ids_retained_in_baseline": 0,
+    "baseline_unresolved_parent_rows": 1,
+    "latest_unresolved_parent_rows": 1,
+    "new_ids": 0,
+    "new_locality_ids": 0,
+    "changed_existing_ids": 0,
+    "name_updates": 0,
+    "coordinate_updates": 0,
+    "parent_improved": 0,
+    "parent_regressed": 0,
+    "raw_source_rows": 21428,
+    "source_license": "CC-BY-4.0"
+  },
+  "files": {
+    "geonames-delta.json.gz": {
+      "bytes": 67,
+      "sha256": "089712e8e017e6019e7272cb086770355fe81e2dce3264663ec3a49aa1a8c3ce",
+      "projection_sha256": "0789f18c92e3c9961efc3d393da5b57a3771538972702e3685491e6c276e6a72"
+    },
+    "hotosm-points.json.gz": {
+      "bytes": 122037,
+      "sha256": "93d1138baae6aad2bf4cad472e1ab19d555a441a61f9864b47f62ec3e989c05c",
+      "projection_sha256": "d5a7782bda1cea65b977af770d277fbef538dc36e6a96e70b6827a14b45c97ba"
+    },
+    "canton-crosswalk.json.gz": {
+      "bytes": 428,
+      "sha256": "bda59c600443bf9a5c10ada64ea397b794a867c307eec236f1867fd3c2457431",
+      "projection_sha256": "0d1763caa463593daed0c19195de17d807161ff2fd14b78dbc517809bf950ecc"
+    }
+  },
+  "national_completeness_verified": false,
+  "deliverability_verified": false,
+  "current_official_hierarchy_verified": false,
+  "hotosm": {
+    "code": "CR",
+    "alpha3": "CRI",
+    "source_url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/CRI/populated_places/hotosm_cri_populated_places_osm_geojson.zip",
+    "package_url": "https://data.humdata.org/dataset/hotosm_cri_populated_places",
+    "dataset_date": "[2026-11-03T00:00:00 TO 2026-11-03T23:59:59]",
+    "published_resource_size": 1288092,
+    "publisher": "Humanitarian OpenStreetMap Team; OpenStreetMap contributors",
+    "license": "ODbL-1.0",
+    "status": "passed",
+    "retrieved_at": "Wed, 23 Dec 2026 01:22:45 GMT",
+    "last_modified": "Tue, 03 Nov 2026 11:23:02 GMT",
+    "source_bytes": 1288092,
+    "source_sha256": "1e4328e64b59f796a664f3f8be98dffa2d760ecc52facdc0faba1a7585972633",
+    "snapshot": "2026-11-03",
+    "source_boundary": "geoBoundaries gbOpen ADM0 (buffered +10000m, simplified 1000m)",
+    "counts": {
+      "raw_features": 8943,
+      "nonpoint_excluded": 5405,
+      "accepted_source_rows": 3477,
+      "non_public_or_unnamed_excluded": 61,
+      "named_public_points": 3477,
+      "duplicate_identical_points": 0
+    },
+    "corroboration": {
+      "unique_name_near_candidates": 2122,
+      "ambiguous_candidates": 4,
+      "no_name_near_candidate": 1351
+    }
+  },
+  "priority_sources": {
+    "canton_crosswalk": {
+      "scope": "three documented canton creations; not a full historical national crosswalk",
+      "license": "Factual code mapping transcribed from public official sources; no source documents redistributed",
+      "sources": {
+        "inec_old": "https://inec.cr/wwwisis/documentos/Clasificacion_Industrial/Codigos_Territorial_CR_07.pdf",
+        "rio_law": "https://www.imprentanacional.go.cr/pub/2018/04/20/COMP_20_04_2018.html",
+        "districts": "https://www.tse.go.cr/infoconsuladostse/Normativa/Divisi%C3%B3n%20Territorial%20Electoral%202026.pdf",
+        "sugef": "https://www.sugef.fi.cr/informacion_relevante/noticias/Codigos.pdf",
+        "current_dta": "https://www.snitcr.go.cr/pdfs/ign_repositorio/DTA-TABLA%20POR%20PROVINCIA-CANT%C3%93N-DISTRITO%202026.pdf",
+        "current_law": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/DTE/2020-2029/2020-2024/2023/18527/15C8FC.HTML"
+      },
+      "note": "SUGEF numeric old code 60702 used; inconsistent prose label CENTRAL not copied. 20306 splits: never map automatically to 21601. Distinct from postal-code validity."
+    }
+  }
+}
