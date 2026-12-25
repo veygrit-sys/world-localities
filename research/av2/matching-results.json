@@ -5,7 +5,7 @@
    "source": "research/geo-refresh-questions-100.md",
    "blob": "4590e26d310ac7796554be9dc13c6d79edda6dcb",
    "A": "A1",
-   "V": "V5",
+   "V": "V6",
    "base": {
     "gap": 0,
     "greedy": "ABCD-",
@@ -32,6 +32,24 @@
     [
      "ABCD-"
     ]
+   ],
+   "distinct_review": [
+    {
+     "distinct_edges": [
+      "1A 2B 3C 4D"
+     ],
+     "labelled_count": 1,
+     "maximum": 4
+    },
+    {
+     "distinct_edges": [
+      "1A 2B 3C 4D",
+      "1A 2C 4D 5B",
+      "1A 3C 4D 5B"
+     ],
+     "labelled_count": 3,
+     "maximum": 4
+    }
    ]
   },
   "V14-042": {
